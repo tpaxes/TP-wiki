@@ -1720,5 +1720,281 @@ window.TP_PAGES = [
     url: "miscmovements/white-swastika-patriots.html",
     cat: "Associated Movements",
     keywords: ["White Swastika Patriots", "Altankhuugiin Ariunbold"]
+  },
+  {
+    title: "Agrarian Socialism",
+    url: "tpideologies/agrarian-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Agrarian Socialism"]
+  },
+  {
+    title: "Arab Socialism",
+    url: "tpideologies/arab-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Arab Socialism", "الاشتراكية العربية"]
+  },
+  {
+    title: "Ba'athism",
+    url: "tpideologies/baathism.html",
+    cat: "Ideologies",
+    keywords: ["Ba'athism", "البعثية", "Baathism", "Michel Aflaq"]
+  },
+  {
+    title: "Big Tent",
+    url: "tpideologies/big-tent.html",
+    cat: "Ideologies",
+    keywords: ["Big Tent", "Catch-all"]
+  },
+  {
+    title: "Brazilian Integralism",
+    url: "tpideologies/brazilian-integralism.html",
+    cat: "Ideologies",
+    keywords: ["Brazilian Integralism", "Integralismo", "Plínio Salgado"]
+  },
+  {
+    title: "Catholic Integralism",
+    url: "tpideologies/catholic-integralism.html",
+    cat: "Ideologies",
+    keywords: ["Catholic Integralism", "Integralism"]
+  },
+  {
+    title: "Christian Corporatism",
+    url: "tpideologies/christian-corporatism.html",
+    cat: "Ideologies",
+    keywords: ["Christian Corporatism"]
+  },
+  {
+    title: "Christian Socialism",
+    url: "tpideologies/christian-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Christian Socialism"]
+  },
+  {
+    title: "Corporatism",
+    url: "tpideologies/corporatism.html",
+    cat: "Ideologies",
+    keywords: ["Corporatism", "Corporativism"]
+  },
+  {
+    title: "Croatian Socialism",
+    url: "tpideologies/croatian-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Croatian Socialism", "Hrvatski socijalizam"]
+  },
+  {
+    title: "Distributism",
+    url: "tpideologies/distributism.html",
+    cat: "Ideologies",
+    keywords: ["Distributism", "G. K. Chesterton", "Hilaire Belloc"]
+  },
+  {
+    title: "Falangism",
+    url: "tpideologies/falangism.html",
+    cat: "Ideologies",
+    keywords: ["Falangism", "Falangismo", "José Antonio Primo de Rivera"]
+  },
+  {
+    title: "Fascism",
+    url: "tpideologies/fascism.html",
+    cat: "Ideologies",
+    keywords: ["Fascism", "Fascismo", "Benito Mussolini"]
+  },
+  {
+    title: "Fiumanism",
+    url: "tpideologies/fiumanism.html",
+    cat: "Ideologies",
+    keywords: ["Fiumanism", "Fiumanesimo", "Gabriele D'Annunzio"]
+  },
+  {
+    title: "Georgism",
+    url: "tpideologies/georgism.html",
+    cat: "Ideologies",
+    keywords: ["Georgism", "Henry George"]
+  },
+  {
+    title: "Getulism",
+    url: "tpideologies/getulism.html",
+    cat: "Ideologies",
+    keywords: ["Getulism", "Getulismo", "Getúlio Vargas"]
+  },
+  {
+    title: "Guild Socialism",
+    url: "tpideologies/guild-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Guild Socialism", "G. D. H. Cole"]
+  },
+  {
+    title: "Ivan Ilyin Thought",
+    url: "tpideologies/ivan-ilyin-thought.html",
+    cat: "Ideologies",
+    keywords: ["Ivan Ilyin Thought", "Иван Ильин"]
+  },
+  {
+    title: "Jonsism",
+    url: "tpideologies/jonsism.html",
+    cat: "Ideologies",
+    keywords: ["Jonsism", "JONS", "Ramiro Ledesma Ramos"]
+  },
+  {
+    title: "Maurrassisme",
+    url: "tpideologies/maurrassisme.html",
+    cat: "Ideologies",
+    keywords: ["Maurrassisme", "Maurrassism", "Charles Maurras"]
+  },
+  {
+    title: "Monarchism",
+    url: "tpideologies/monarchism.html",
+    cat: "Ideologies",
+    keywords: ["Monarchism"]
+  },
+  {
+    title: "Nacionalismo",
+    url: "tpideologies/nacionalismo.html",
+    cat: "Ideologies",
+    keywords: ["Nacionalismo"]
+  },
+  {
+    title: "Nasserism",
+    url: "tpideologies/nasserism.html",
+    cat: "Ideologies",
+    keywords: ["Nasserism", "الناصرية", "Gamal Abdel Nasser"]
+  },
+  {
+    title: "National Democracy",
+    url: "tpideologies/national-democracy.html",
+    cat: "Ideologies",
+    keywords: ["National Democracy", "Endecja", "Narodowa Demokracja"]
+  },
+  {
+    title: "National Solidarism",
+    url: "tpideologies/national-solidarism.html",
+    cat: "Ideologies",
+    keywords: ["National Solidarism", "Solidarism"]
+  },
+  {
+    title: "National Synarchism",
+    url: "tpideologies/national-synarchism.html",
+    cat: "Ideologies",
+    keywords: ["National Synarchism", "Sinarquismo", "Sinarchism"]
+  },
+  {
+    title: "National Syndicalism",
+    url: "tpideologies/national-syndicalism.html",
+    cat: "Ideologies",
+    keywords: ["National Syndicalism", "Nacionalsindicalismo"]
+  },
+  {
+    title: "Neosocialism",
+    url: "tpideologies/neosocialism.html",
+    cat: "Ideologies",
+    keywords: ["Neosocialism", "Néo-socialisme", "Marcel Déat"]
+  },
+  {
+    title: "Nichirenism",
+    url: "tpideologies/nichirenism.html",
+    cat: "Ideologies",
+    keywords: ["Nichirenism", "日蓮主義", "Tanaka Chigaku"]
+  },
+  {
+    title: "Niekischism",
+    url: "tpideologies/niekischism.html",
+    cat: "Ideologies",
+    keywords: ["Niekischism", "Ernst Niekisch"]
+  },
+  {
+    title: "Nouvelle Droite",
+    url: "tpideologies/nouvelle-droite.html",
+    cat: "Ideologies",
+    keywords: ["Nouvelle Droite", "New Right", "Alain de Benoist"]
+  },
+  {
+    title: "Para-Fascism",
+    url: "tpideologies/para-fascism.html",
+    cat: "Ideologies",
+    keywords: ["Para-Fascism", "Parafascism"]
+  },
+  {
+    title: "Per\u00f3nism",
+    url: "tpideologies/peronism.html",
+    cat: "Ideologies",
+    keywords: ["Perónism", "Peronism", "Peronismo", "Juan Perón"]
+  },
+  {
+    title: "Phibunism",
+    url: "tpideologies/phibunism.html",
+    cat: "Ideologies",
+    keywords: ["Phibunism", "Plaek Phibunsongkhram"]
+  },
+  {
+    title: "Popular Socialism",
+    url: "tpideologies/popular-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Popular Socialism"]
+  },
+  {
+    title: "Pseudo-Fascism",
+    url: "tpideologies/pseudo-fascism.html",
+    cat: "Ideologies",
+    keywords: ["Pseudo-Fascism"]
+  },
+  {
+    title: "Quasimism",
+    url: "tpideologies/quasimism.html",
+    cat: "Ideologies",
+    keywords: ["Quasimism"]
+  },
+  {
+    title: "Rexism",
+    url: "tpideologies/rexism.html",
+    cat: "Ideologies",
+    keywords: ["Rexism", "Rex", "Léon Degrelle"]
+  },
+  {
+    title: "Social Corporatism",
+    url: "tpideologies/social-corporatism.html",
+    cat: "Ideologies",
+    keywords: ["Social Corporatism"]
+  },
+  {
+    title: "Social Nationalism",
+    url: "tpideologies/social-nationalism.html",
+    cat: "Ideologies",
+    keywords: ["Social Nationalism"]
+  },
+  {
+    title: "Socialism",
+    url: "tpideologies/socialism.html",
+    cat: "Ideologies",
+    keywords: ["Socialism"]
+  },
+  {
+    title: "Sosism",
+    url: "tpideologies/sosism.html",
+    cat: "Ideologies",
+    keywords: ["Sosism"]
+  },
+  {
+    title: "Strasserism",
+    url: "tpideologies/strasserism.html",
+    cat: "Ideologies",
+    keywords: ["Strasserism", "Strasserismus", "Otto Strasser"]
+  },
+  {
+    title: "Valoisism",
+    url: "tpideologies/valoisism.html",
+    cat: "Ideologies",
+    keywords: ["Valoisism", "Georges Valois"]
+  },
+  {
+    title: "Wang Jingwei Thought",
+    url: "tpideologies/wang-jingwei-thought.html",
+    cat: "Ideologies",
+    keywords: ["Wang Jingwei Thought", "汪精衛", "Wang Jingwei"]
+  },
+  {
+    title: "Yellow Socialism",
+    url: "tpideologies/yellow-socialism.html",
+    cat: "Ideologies",
+    keywords: ["Yellow Socialism", "Socialisme jaune", "Pierre Biétry"]
   }
 ];
