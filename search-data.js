@@ -1420,5 +1420,305 @@ window.TP_PAGES = [
     url: "tpmovements/yugoslav-radical-union.html",
     cat: "TP Movements",
     keywords: ["Yugoslav Radical Union", "Југословенска Радикална Заједница", "Milan Stojadinović", "JRZ"]
+  },
+  {
+    title: "Endocommunism",
+    url: "miscmovements/endocommunism.html",
+    cat: "Associated Movements",
+    keywords: ["Endocommunism", "Endokomuna", "Mieczysław Moczar", "Grzegorz Korczyński", "Moczarism"]
+  },
+  {
+    title: "Eurasianism",
+    url: "miscmovements/eurasianism.html",
+    cat: "Associated Movements",
+    keywords: ["Eurasianism", "Евразийство", "Aleksandr Dugin", "Duginism"]
+  },
+  {
+    title: "Franco Freda Thought",
+    url: "miscmovements/franco-freda-thought.html",
+    cat: "Associated Movements",
+    keywords: ["Franco Freda Thought", "Franco Freda"]
+  },
+  {
+    title: "Jucheism",
+    url: "miscmovements/jucheism.html",
+    cat: "Associated Movements",
+    keywords: ["Jucheism", "주체사상", "Kim Il Sung", "Juche", "Kimilsungism"]
+  },
+  {
+    title: "Kahanism",
+    url: "miscmovements/kahanism.html",
+    cat: "Associated Movements",
+    keywords: ["Kahanism", "כהניזם", "Meir Kahane", "Kach"]
+  },
+  {
+    title: "Kemalism",
+    url: "miscmovements/kemalism.html",
+    cat: "Associated Movements",
+    keywords: ["Kemalism", "Kemalizm", "Mustafa Kemal Atatürk", "Atatürkism"]
+  },
+  {
+    title: "Limonovism",
+    url: "miscmovements/limonovism.html",
+    cat: "Associated Movements",
+    keywords: ["Limonovism", "Лимоновщина", "Eduard Limonov", "National Bolshevism"]
+  },
+  {
+    title: "Maoism",
+    url: "miscmovements/maoism.html",
+    cat: "Associated Movements",
+    keywords: ["Maoism", "毛泽东思想", "Mao Zedong", "Mao Zedong Thought"]
+  },
+  {
+    title: "Mutualism",
+    url: "miscmovements/mutualism.html",
+    cat: "Associated Movements",
+    keywords: ["Mutualism", "Pierre-Joseph Proudhon"]
+  },
+  {
+    title: "National Bolshevism",
+    url: "miscmovements/national-bolshevism.html",
+    cat: "Associated Movements",
+    keywords: ["National Bolshevism", "Nationalbolschewismus", "Ernst Niekisch", "Karl Otto Paetel", "Nazbol"]
+  },
+  {
+    title: "National Communism",
+    url: "miscmovements/national-communism.html",
+    cat: "Associated Movements",
+    keywords: ["National Communism", "Serhii Mazlakh", "Vasyl' Shakhrai"]
+  },
+  {
+    title: "Nazism",
+    url: "miscmovements/nazism.html",
+    cat: "Associated Movements",
+    keywords: ["Nazism", "Nationalsozialismus", "Adolf Hitler", "Anton Drexler", "Hitlerism", "National Socialism"]
+  },
+  {
+    title: "Paetelism",
+    url: "miscmovements/paetelism.html",
+    cat: "Associated Movements",
+    keywords: ["Paetelism", "Karl Otto Paetel"]
+  },
+  {
+    title: "Piłsudskism",
+    url: "miscmovements/pilsudskism.html",
+    cat: "Associated Movements",
+    keywords: ["Piłsudskism", "Piłsudczyzna", "Józef Piłsudski", "Sanacja"]
+  },
+  {
+    title: "Pinochetism",
+    url: "miscmovements/pinochetism.html",
+    cat: "Associated Movements",
+    keywords: ["Pinochetism", "Augusto Pinochet"]
+  },
+  {
+    title: "Red Fascism",
+    url: "miscmovements/red-fascism.html",
+    cat: "Associated Movements",
+    keywords: ["Red Fascism", "Otto Rühle", "Wilhelm Reich"]
+  },
+  {
+    title: "Titoism",
+    url: "miscmovements/titoism.html",
+    cat: "Associated Movements",
+    keywords: ["Titoism", "Titoizam", "Josip Broz Tito"]
+  },
+  {
+    title: "Tseghakronism",
+    url: "miscmovements/tseghakronism.html",
+    cat: "Associated Movements",
+    keywords: ["Tseghakronism", "Ցեղակրոն", "Garegin Nzhdeh", "Nzhdehism"]
+  },
+  {
+    title: "Dirigisme",
+    url: "miscmovements/dirigisme.html",
+    cat: "Associated Movements",
+    keywords: ["Dirigisme", "Jean-Baptiste Colbert", "Charles de Gaulle"]
+  },
+  {
+    title: "Gaullism",
+    url: "miscmovements/gaullism.html",
+    cat: "Associated Movements",
+    keywords: ["Gaullism", "Charles de Gaulle"]
+  },
+  {
+    title: "Guevarism",
+    url: "miscmovements/guevarism.html",
+    cat: "Associated Movements",
+    keywords: ["Guevarism", "Guevarismo", "Che Guevara"]
+  },
+  {
+    title: "Americanism",
+    url: "miscmovements/americanism.html",
+    cat: "Associated Movements",
+    keywords: ["Americanism", "John Witherspoon"]
+  },
+  {
+    title: "MAGA",
+    url: "miscmovements/maga.html",
+    cat: "Associated Movements",
+    keywords: ["MAGA", "Make America Great Again", "Donald Trump", "Trumpism"]
+  },
+  {
+    title: "Putinism",
+    url: "miscmovements/putinism.html",
+    cat: "Associated Movements",
+    keywords: ["Putinism", "Vladimir Putin"]
+  },
+  {
+    title: "Francoism",
+    url: "miscmovements/francoism.html",
+    cat: "Associated Movements",
+    keywords: ["Francoism", "Franquismo", "Francisco Franco"]
+  },
+  {
+    title: "State Capitalism",
+    url: "miscmovements/state-capitalism.html",
+    cat: "Associated Movements",
+    keywords: ["State Capitalism", "Johan van Oldenbarnevelt"]
+  },
+  {
+    title: "Absolute Monarchism",
+    url: "miscmovements/absolute-monarchism.html",
+    cat: "Associated Movements",
+    keywords: ["Absolute Monarchism", "Jean Bodin", "Thomas Hobbes"]
+  },
+  {
+    title: "Lehi",
+    url: "miscmovements/lehi.html",
+    cat: "Associated Movements",
+    keywords: ["Lehi", "לח\"י", "Avraham Stern", "Stern Gang"]
+  },
+  {
+    title: "Yockeyism",
+    url: "miscmovements/yockeyism.html",
+    cat: "Associated Movements",
+    keywords: ["Yockeyism", "Francis Parker Yockey"]
+  },
+  {
+    title: "Komfut",
+    url: "miscmovements/komfut.html",
+    cat: "Associated Movements",
+    keywords: ["Komfut", "Комфут", "Vladimir Mayakovsky", "Communist Futurism"]
+  },
+  {
+    title: "Khomeinism",
+    url: "miscmovements/khomeinism.html",
+    cat: "Associated Movements",
+    keywords: ["Khomeinism", "خمینی‌گرایی", "Ruhollah Khomeini"]
+  },
+  {
+    title: "Michael Koth Thought",
+    url: "miscmovements/michael-koth-thought.html",
+    cat: "Associated Movements",
+    keywords: ["Michael Koth Thought", "Michael Koth"]
+  },
+  {
+    title: "Stalinism",
+    url: "miscmovements/stalinism.html",
+    cat: "Associated Movements",
+    keywords: ["Stalinism", "Сталинизм", "Joseph Stalin"]
+  },
+  {
+    title: "Golden Dawn",
+    url: "miscmovements/golden-dawn.html",
+    cat: "Associated Movements",
+    keywords: ["Golden Dawn", "Χρυσή Αυγή", "Nikolaos Michaloliakos"]
+  },
+  {
+    title: "Organization of Ukrainian Nationalists",
+    url: "miscmovements/organization-of-ukrainian-nationalists.html",
+    cat: "Associated Movements",
+    keywords: ["Organization of Ukrainian Nationalists", "Організація Українських Націоналістів", "Yevhen Konovalets", "Stepan Bandera", "Andriy Melnyk", "OUN", "Banderism"]
+  },
+  {
+    title: "Ulmanism",
+    url: "miscmovements/ulmanism.html",
+    cat: "Associated Movements",
+    keywords: ["Ulmanism", "Kārlis Ulmanis"]
+  },
+  {
+    title: "Patriot Front",
+    url: "miscmovements/patriot-front.html",
+    cat: "Associated Movements",
+    keywords: ["Patriot Front", "Thomas Rousseau"]
+  },
+  {
+    title: "British Fascists (British Fascisti)",
+    url: "miscmovements/british-fascists-british-fascisti.html",
+    cat: "Associated Movements",
+    keywords: ["British Fascists (British Fascisti)", "British Fascisti", "Rotha Lintorn-Orman", "BF"]
+  },
+  {
+    title: "Scottish Protestant League",
+    url: "miscmovements/scottish-protestant-league.html",
+    cat: "Associated Movements",
+    keywords: ["Scottish Protestant League", "Alexander Ratcliffe", "SPL"]
+  },
+  {
+    title: "Longism",
+    url: "miscmovements/longism.html",
+    cat: "Associated Movements",
+    keywords: ["Longism", "Huey Pierce Long Jr."]
+  },
+  {
+    title: "Traditionalist Communion",
+    url: "miscmovements/traditionalist-communion.html",
+    cat: "Associated Movements",
+    keywords: ["Traditionalist Communion", "Comunión Tradicionalista", "Manuel Fal Conde", "CT", "Carlism"]
+  },
+  {
+    title: "Patriotic Union",
+    url: "miscmovements/patriotic-union.html",
+    cat: "Associated Movements",
+    keywords: ["Patriotic Union", "Unión Patriótica", "Miguel Primo de Rivera", "UP"]
+  },
+  {
+    title: "White Movement",
+    url: "miscmovements/white-movement.html",
+    cat: "Associated Movements",
+    keywords: ["White Movement", "Белое движение", "Alexander Kolchak"]
+  },
+  {
+    title: "Bukharinism",
+    url: "miscmovements/bukharinism.html",
+    cat: "Associated Movements",
+    keywords: ["Bukharinism", "Бухаринизм", "Nikolai Ivanovich Bukharin"]
+  },
+  {
+    title: "Green Armies",
+    url: "miscmovements/green-armies.html",
+    cat: "Associated Movements",
+    keywords: ["Green Armies", "Alexander Antonov", "Nykyfor Hryhoriv"]
+  },
+  {
+    title: "Hindutva",
+    url: "miscmovements/hindutva.html",
+    cat: "Associated Movements",
+    keywords: ["Hindutva", "हिन्दुत्व", "Vinayak Damodar Savarkar"]
+  },
+  {
+    title: "Ion Dragoumis Thought",
+    url: "miscmovements/ion-dragoumis-thought.html",
+    cat: "Associated Movements",
+    keywords: ["Ion Dragoumis Thought", "Ion Dragoumis"]
+  },
+  {
+    title: "Chavismo",
+    url: "miscmovements/chavismo.html",
+    cat: "Associated Movements",
+    keywords: ["Chavismo", "Hugo Chávez", "Nicolás Maduro"]
+  },
+  {
+    title: "Sankarism",
+    url: "miscmovements/sankarism.html",
+    cat: "Associated Movements",
+    keywords: ["Sankarism", "Sankarisme", "Thomas Sankara"]
+  },
+  {
+    title: "White Swastika Patriots",
+    url: "miscmovements/white-swastika-patriots.html",
+    cat: "Associated Movements",
+    keywords: ["White Swastika Patriots", "Altankhuugiin Ariunbold"]
   }
 ];
