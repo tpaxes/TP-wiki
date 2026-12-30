@@ -1,2000 +1,624 @@
-window.TP_PAGES = [
-  {
-    title: "Justicialist Party",
-    url: "tpmovements/justicialist-party.html",
-    cat: "TP Movements",
-    keywords: ["justicialist party", "partido justicialista", "pj", "peronism", "perónism", "peronist", "juan perón", "juan peron", "eva perón", "eva peron"]
-  },
-  {
-    title: "Le Faisceau",
-    url: "tpmovements/le-faisceau.html",
-    cat: "TP Movements",
-    keywords: ["le faisceau", "faisceau", "georges valois", "valois", "the fasces", "fasces"]
-  },
-  {
-    title: "4th of August Party",
-    url: "tpmovements/4th-of-august-party.html",
-    cat: "TP Movements",
-    keywords: ["4th of August Party", "Κόμμα 4ης Αυγούστου", "Konstantinos Plevris", "Metaxism"]
-  },
-  {
-    title: "All-Russian Fascist Organization",
-    url: "tpmovements/all-russian-fascist-organization.html",
-    cat: "TP Movements",
-    keywords: ["All-Russian Fascist Organization", "Всероссийская Фашистская Организация", "All-Russian National Revolutionary Party", "Всероссийская Национал-Революционная Партия", "Donat Yosifovich-Kunle", "Anastasy Vonsiatsky", "VFO"]
-  },
-  {
-    title: "Carlist Party of Euskal Herria",
-    url: "tpmovements/euskadi-carlism.html",
-    cat: "TP Movements",
-    keywords: ["Carlist Party of Euskal Herria", "Euskalherriko Karlista Alderdia", "EKA", "Carlos Hugo, Duke of Parma", "Basque Federalism"]
-  },
-  {
-    title: "All-Russian Fascist Party",
-    url: "tpmovements/all-russian-fascist-party.html",
-    cat: "TP Movements",
-    keywords: ["All-Russian Fascist Party", "Russian Fascist Union", "Всероссийская Фашистская Партия", "Российский Фашистский Союз", "VFP", "Nikolai Nikiforov", "Konstantin Rodzaevsky"]
-  },
-  {
-    title: "French Action",
-    url: "tpmovements/action-francaise.html",
-    cat: "TP Movements",
-    keywords: ["French Action", "Action Française", "Charles Maurras", "Maurice Pujo", "Henri Vaugeois", "George de Villebois-Mareuil", "Maurrassisme"]
-  },
-  {
-    title: "National Party",
-    url: "tpmovements/national-party.html",
-    cat: "TP Movements",
-    keywords: ["National Party", "Stronnictwo Narodowe", "Endencja", "Obóz Wielkiej Polski", "Roman Dmowski", "Tadeusz Bielecki"]
-  },
-  {
-    title: "Union of Participants in the Estonian War of Independence",
-    url: "tpmovements/VAPS.html",
-    cat: "TP Movements",
-    keywords: ["Union of Participants in the Estonian War of Independence", "VAPS", "vapsid", "Andres Larka", "Artur Sirk", "Eesti Vabadussõjalaste Liit"]
-  },
-  {
-    title: "National Gathering",
-    url: "tpmovements/nasjonal-samling.html",
-    cat: "TP Movements",
-    keywords: ["National Gathering", "Nasjonal Samling", "Vidkun Quisling", "Quisling", "Norway", "Nordisk Folkereisning"]
-  },
-  {
-    title: "Hlinka's Slovak People's Party",
-    url: "tpmovements/HSLS.html",
-    cat: "TP Movements",
-    keywords: ["Hlinka's Slovak People's Party", "HSLS", "SLS", "Andrej Hlinka", "Jozef Tiso", "Hlinkova slovenská ľudová strana"]
-  },
-  {
-    title: "National Fascist Community",
-    url: "tpmovements/national-fascist-community.html",
-    cat: "TP Movements",
-    keywords: ["National Fascist Community", "Národní Obec Fašistická", "NOF", "Radola Gajda", "Gajdism", "Zapadoslavia"]
-  },
-  {
-    title: "Kataeb Party - Lebanese Social Democratic Party",
-    url: "tpmovements/kataeb.html",
-    cat: "TP Movements",
-    keywords: ["Kataeb Party", "Lebanese Phalanx Party", "Pinetree", "Pierre Gemayel", "Lebanon", "Lebanese Social Democratic Party", "حزب الكتائب اللبنانية - الحزب الديمقراطي الاجتماعي اللبناني"]
-  },
-  {
-    title: "Bolivian Socialist Falange",
-    url: "tpmovements/falange-socialista-boliviana.html",
-    cat: "TP Movements",
-    keywords: ["Bolivian Socialist Falange", "Falange Socialista Boliviana", "Falange", "Óscar Únzaga de la Vega", "Bolivia", "FSB"]
-  },
-  {
-    title: "Lithuanian Nationalist Union",
-    url: "tpmovements/lithuanian-nationalist-union.html",
-    cat: "TP Movements",
-    keywords: ["Lithuanian Nationalist Union", "Lietuvių Tautininkų Sąjunga", "LTS", "Antanas Smetona", "Augustinas Voldemaras", "Juozas Tumas-Vaižgantas"]
-  },
-  {
-    title: "British Union of Fascists",
-    url: "tpmovements/BUF.html",
-    cat: "TP Movements",
-    keywords: ["British Union of Fascists", "BUF", "Oswald Mosley", "Mosleyism", "New Party", "Union Movement"]
-  },
-  {
-    title: "Fatherland Front",
-    url: "tpmovements/fatherland-front.html",
-    cat: "TP Movements",
-    keywords: ["Fatherland Front", "Engelbert Dollfuß", "Engelbert Dollfuss", "Austrofascism", "Vaterländische Front", "Dollfuss", "Heimwehr"]
-  },
-  {
-    title: "Yugoslav National Movement",
-    url: "tpmovements/zbor.html",
-    cat: "TP Movements",
-    keywords: ["ZBOR", "Yugoslav National Movement", "Dimitrije Ljotić", "Yugoslavia", "Ljotić", "Југословенски Народни Покрет"]
-  },
-  {
-    title: "National Radical Movement 'Falanga'",
-    url: "tpmovements/onr-falanga.html",
-    cat: "TP Movements",
-    keywords: ["ONR", "Falanga", "Bolesław Piasecki", "National Radical Movement", "RNR-Falanga", "Obóz Narodowo Radykalny"]
-  },
-  {
-    title: "Swedish Socialist Gathering",
-    url: "tpmovements/SSS.html",
-    cat: "TP Movements",
-    keywords: ["SSS", "Lindholm", "Swedish Socialist Gathering", "Sven Olov Lindholm", "Svensk Socialistisk Samling", "SNSP"]
-  },
-  {
-    title: "German Social Union",
-    url: "tpmovements/german-social-union.html",
-    cat: "TP Movements",
-    keywords: ["German Social Union", "Deutsch-Soziale Union", "Otto Strasser", "Strasserism", "Black Front", "DSU"]
-  },
-  {
-    title: "Brazilian Labour Party",
-    url: "tpmovements/brazilian-labour-party.html",
-    cat: "TP Movements",
-    keywords: ["Brazilian Labour Party", "Partido Trabalhista Brasileiro", "PTB", "Getúlio Vargas", "Getulism", "Democratic Labour Party"]
-  },
-  {
-    title: "National Radical Camp 'ABC'",
-    url: "tpmovements/onr-abc.html",
-    cat: "TP Movements",
-    keywords: ["ONR", "ABC", "Rossman", "National Radical Camp ABC", "Henryk Rossman", "Obóz Narodowo Radykalny"]
-  },
-  {
-    title: "Democratic Nationalist Party",
-    url: "tpmovements/democratic-nationalist-party.html",
-    cat: "TP Movements",
-    keywords: ["Democratic Nationalist Party", "Partidul Naționalist Democrat", "PND", "Nicolae Iorga", "Moldavia", "Alexandru C. Cuza"]
-  },
-  {
-    title: "Christian Social Party",
-    url: "tpmovements/christian-social-party.html",
-    cat: "TP Movements",
-    keywords: ["csp", "dollfuss", "christian social party", "christlichsoziale partei", "karl lueger", "lueger"]
-  },
-  {
-    title: "Socialist Party of France - Jean Jaurès Union",
-    url: "tpmovements/jean-jaurès-union.html",
-    cat: "TP Movements",
-    keywords: ["Socialist Party of France - Jean Jaurès Union", "Jean Jaurès", "Marcel Déat", "Paul Ramadier", "Adrien Marquet", "Neosocialism"]
-  },
-  {
-    title: "Iron Guard",
-    url: "tpmovements/iron-guard.html",
-    cat: "TP Movements",
-    keywords: ["iron guard", "legionarism", "corneliu zelea codreanu", "horia sima", "codreanu", "garda de fier"]
-  },
-  {
-    title: "National Radical Camp",
-    url: "tpmovements/onr.html",
-    cat: "TP Movements",
-    keywords: ["onr", "national radical camp", "rnr", "mosdorf", "piasecki", "rossman", "obóz narodowo radykalny"]
-  },
-  {
-    title: "Japan Socialist Party",
-    url: "tpmovements/japan-socialist-party.html",
-    cat: "TP Movements",
-    keywords: ["Japan Socialist Party", "日本社会党", "JSP", "Asanuma", "Inejirō Asanuma", "Tetsu Katayama", "Right Socialist Party of Japan"]
-  },
-  {
-    title: "Spanish Phalanx",
-    url: "tpmovements/falangaesp.html",
-    cat: "TP Movements",
-    keywords: ["JAPDR", "Falange Española", "Spanish Phalanx", "José Antonio Primo de Rivera", "Jose Antonio Primo de Rivera", "Primo de Rivera", "Falangism", "Alfonso García Valdecasas", "Julio Ruiz de Alda"]
-  },
-  {
-    title: "Lusitanian Integralism",
-    url: "tpmovements/integralismo-lusitano.html",
-    cat: "TP Movements",
-    keywords: ["Lusitanian Integralism", "Integralismo Lusitano", "José Hipólito Vaz Raposo", "Luís de Almeida Braga", "António de Sousa Sardinha", "Alberto de Monsaraz", "Francisco Rolão Preto", "National Syndicalist Movement"]
-  },
-  {
-    title: "Councils of National-Syndicalist Offensive",
-    url: "tpmovements/JONS.html",
-    cat: "TP Movements",
-    keywords: ["JONS", "jonsism", "Onésimo Redondo", "Ramiro Ledesma Ramos", "National Syndicalist", "JCAH", "Falangism"]
-  },
-  {
-    title: "Danish People's Party",
-    url: "tpmovements/DA.html",
-    cat: "TP Movements",
-    keywords: ["Danish People's Party", "Dansk Folkeparti", "Victor Pürschel", "Denmark", "National Socialist Workers' Party of Denmark"]
-  },
-  {
-    title: "Fatherland League",
-    url: "tpmovements/fatherland-league.html",
-    cat: "TP Movements",
-    keywords: ["Fatherland League", "Fedrelandslaget", "Joakim Lehmkuhl", "Fridtjof Nansen", "Christian Michelsen"]
-  },
-  {
-    title: "Independent Spanish Phalanx",
-    url: "tpmovements/independent-spanish-phalanx.html",
-    cat: "TP Movements",
-    keywords: ["Independent Spanish Phalanx", "Falange Española Independiente", "FEI", "Sigfredo Hillers de Luque", "Norberto Pedro Pico Sanabria"]
-  },
-  {
-    title: "The National Legion",
-    url: "tpmovements/DNL.html",
-    cat: "TP Movements",
-    keywords: ["The National Legion", "Den Nasjonale Legion", "National Legion", "Nasjonale Legion", "Karl Meyer"]
-  },
-  {
-    title: "Scottish Democratic Fascist Party",
-    url: "tpmovements/SDFP.html",
-    cat: "TP Movements",
-    keywords: ["SDFP", "Scottish Democratic Fascist Party", "William Weir Gilmour", "Hume Sleigh", "Scotland"]
-  },
-  {
-    title: "National Socialist Workers' Party",
-    url: "tpmovements/NSPR.html",
-    cat: "TP Movements",
-    keywords: ["National Socialist Workers' Party", "NSPR", "Wacław Kozielski", "Józef Grałła", "Narodowo Socjalistyczna Partia Robotnicza", "NatSoc"]
-  },
-  {
-    title: "Ustashe - Croatian Revolutionary Movement",
-    url: "tpmovements/ustase.html",
-    cat: "TP Movements",
-    keywords: ["Ustashe - Croatian Revolutionary Movement", "Ustaša – Hrvatski Revolucionarni Pokret", "Ustase", "Ustasa", "Croatian Socialism", "Ante Pavelić"]
-  },
-  {
-    title: "Independent Workers' Party (German Socialists)",
-    url: "tpmovements/UAP.html",
-    cat: "TP Movements",
-    keywords: ["Independent Workers' Party", "UAP", "German Socialists", "Strasserism", "Neue Rechte", "German Social Union", "Unabhängige Arbeiter-Partei"]
-  },
-  {
-    title: "National Union for Social Justice",
-    url: "tpmovements/NUSJ.html",
-    cat: "TP Movements",
-    keywords: ["National Union for Social Justice", "NUSJ", "Charles Edward Coughlin", "Coughlin", "Father Coughlin", "Catholicism", "Distributism"]
-  },
-  {
-    title: "Carlist Party",
-    url: "tpmovements/carlist-party.html",
-    cat: "TP Movements",
-    keywords: ["Carlist Party", "Partido Carlista", "Carlos Hugo, Duke of Parma", "Traditionalist Communion"]
-  },
-  {
-    title: "United National Independence Party",
-    url: "tpmovements/UNIP.html",
-    cat: "TP Movements",
-    keywords: ["United National Independence Party", "UNIP", "Mainza Chona", "Trevor Mwamba", "Protestant", "Zambia", "Kenneth Kaunda"]
-  },
-  {
-    title: "Arrow Cross Party - Hungarist Movement",
-    url: "tpmovements/hungarist-movement.html",
-    cat: "TP Movements",
-    keywords: ["Arrow Cross Party", "Hungarist Movement", "Ferenc Szálasi", "Nyilaskeresztes Párt", "Hungarista Mozgalom", "Szalasi", "Hungarism"]
-  },
-  {
-    title: "Agrarian Labor Party",
-    url: "tpmovements/PAL.html",
-    cat: "TP Movements",
-    keywords: ["Agrarian Labor Party", "PAL", "Partido Agrario Laborista", "Carlos Ibáñez del Campo", "Ibañismo", "Ibanismo", "Popular Freedom Alliance"]
-  },
-  {
-    title: "Authentic Phalanx",
-    url: "tpmovements/authentic-phalanx.html",
-    cat: "TP Movements",
-    keywords: ["Authentic Phalanx", "Falange Auténtica", "Antonio Pérez Bencomo", "Falangism"]
-  },
-  {
-    title: "Union for the Defense of Tradesmen and Artisans",
-    url: "tpmovements/UDCA.html",
-    cat: "TP Movements",
-    keywords: ["Union for the Defense of Tradesmen and Artisans", "Union de Défense des Commerçants et Artisans", "Pierre Poujade", "Poujadism"]
-  },
-  {
-    title: "Architects of the Resurrection",
-    url: "tpmovements/architects-of-the-resurrection.html",
-    cat: "TP Movements",
-    keywords: ["Architects of the Resurrection", "Ailtirí na hAiséirghe", "Gearóid Ó Cuinneagáin", "Ireland", "Irish Fascism"]
-  },
-  {
-    title: "Movement of Polish Nationalists Zadruga",
-    url: "tpmovements/zadruga.html",
-    cat: "TP Movements",
-    keywords: ["Movement of Polish Nationalists Zadruga", "Zadruga", "Jan Stachniuk", "Paganism", "Niklot"]
-  },
-  {
-    title: "Self-Defence of the Republic of Poland",
-    url: "tpmovements/samoobrona.html",
-    cat: "TP Movements",
-    keywords: ["Self-Defence of the Republic of Poland", "Samoobrona Rzeczpospolitej Polskiej", "SRP", "Andrzej Lepper", "Lepper"]
-  },
-  {
-    title: "Czech National Social Party",
-    url: "tpmovements/czech-national-social-party.html",
-    cat: "TP Movements",
-    keywords: ["Czech National Social Party", "Česká Strana Národně Sociální", "ČSNS", "CSNS", "Josef Klečák", "Alois Simonides", "Edvard Beneš"]
-  },
-  {
-    title: "Political Circle \"Zveno\"",
-    url: "tpmovements/zveno.html",
-    cat: "TP Movements",
-    keywords: ["zveno", "political circle zveno", "kimon georgiev", "damyan velchev", "dimo kazasov", "people's union zveno"]
-  },
-  {
-    title: "Balli Kombëtar",
-    url: "tpmovements/balli-kombetar.html",
-    cat: "TP Movements",
-    keywords: ["Balli Kombëtar", "National Front", "Mid'hat Frashëri", "Ali Këlcyra"]
-  },
-  {
-    title: "National Fascist Party",
-    url: "tpmovements/PNF.html",
-    cat: "TP Movements",
-    keywords: ["National Fascist Party", "Partito Nazionale Fascista", "Benito Mussolini", "PNF", "Mussolinism"]
-  },
-  {
-    title: "Kuomintang",
-    url: "tpmovements/kuomitang.html",
-    cat: "TP Movements",
-    keywords: ["Kuomintang", "中國國民黨", "Chiang Kai-shek", "KMT", "Chiangism"]
-  },
-  {
-    title: "Kuomintang (Wang Jingwei)",
-    url: "tpmovements/left-kuomitang.html",
-    cat: "TP Movements",
-    keywords: ["Kuomintang (Wang Jingwei)", "國民黨（汪精衛）", "Wang Jingwei", "KMT"]
-  },
-  {
-    title: "Zikist Movement",
-    url: "tpmovements/zikist-movement.html",
-    cat: "TP Movements",
-    keywords: ["Zikist Movement", "Kolawole Balogun", "M.C.K. Ajuluchukwu", "Abiodun Aloba", "Nduka Eze", "Zikism"]
-  },
-  {
-    title: "Brazilian Integralist Action",
-    url: "tpmovements/brazilian-integralist-action.html",
-    cat: "TP Movements",
-    keywords: ["Brazilian Integralist Action", "Ação Integralista Brasileira", "Plínio Salgado", "AIB", "Brazilian Integralism"]
-  },
-  {
-    title: "Futurist Political Party",
-    url: "tpmovements/futurist-political-party.html",
-    cat: "TP Movements",
-    keywords: ["Futurist Political Party", "Partito Politico Futurista", "Filippo Tommaso Marinetti", "Futurism"]
-  },
-  {
-    title: "Argentine Fascist Party",
-    url: "tpmovements/argentine-fascist-party.html",
-    cat: "TP Movements",
-    keywords: ["Argentine Fascist Party", "Partido Fascista Argentino", "Ottavio Dinale", "PFA"]
-  },
-  {
-    title: "Labour Party (Argentina)",
-    url: "tpmovements/labour-party-argentina.html",
-    cat: "TP Movements",
-    keywords: ["Labour Party (Argentina)", "Partido Laborista", "Juan Perón", "PL", "Peronism"]
-  },
-  {
-    title: "National Fascist Party (Argentina)",
-    url: "tpmovements/national-fascist-party-argentina.html",
-    cat: "TP Movements",
-    keywords: ["National Fascist Party (Argentina)", "Partido Nacional Fascista", "Ottavio Dinale", "PNF"]
-  },
-  {
-    title: "National Fascist Union",
-    url: "tpmovements/national-fascist-union.html",
-    cat: "TP Movements",
-    keywords: ["National Fascist Union", "Unión Nacional Fascista", "Nimio de Anquín", "UNF"]
-  },
-  {
-    title: "Tacuara Nationalist Movement",
-    url: "tpmovements/tacuara-nationalist-movement.html",
-    cat: "TP Movements",
-    keywords: ["Tacuara Nationalist Movement", "Movimiento Nacionalista Tacuara", "José Joe Baxter", "Alberto Ezcurra Uriburu", "Eduardo Rosa", "Óscar Denovi", "MNT"]
-  },
-  {
-    title: "Centre Party",
-    url: "tpmovements/centre-party.html",
-    cat: "TP Movements",
-    keywords: ["Centre Party", "Eric Campbell"]
-  },
-  {
-    title: "Home Guard",
-    url: "tpmovements/home-guard.html",
-    cat: "TP Movements",
-    keywords: ["Home Guard", "Heimwehr", "Richard Steidle"]
-  },
-  {
-    title: "Flemish National Union",
-    url: "tpmovements/flemish-national-union.html",
-    cat: "TP Movements",
-    keywords: ["Flemish National Union", "Vlaamsch Nationaal Verbond", "Staf De Clercq", "VNV"]
-  },
-  {
-    title: "Front Party",
-    url: "tpmovements/front-party.html",
-    cat: "TP Movements",
-    keywords: ["Front Party", "Frontpartij", "Adiel de Beuckelaere"]
-  },
-  {
-    title: "Rexist Party",
-    url: "tpmovements/rexist-party.html",
-    cat: "TP Movements",
-    keywords: ["Rexist Party", "Parti Rexiste", "Léon Degrelle", "Rex", "Rexism"]
-  },
-  {
-    title: "Union of Dutch National Solidarists",
-    url: "tpmovements/union-of-dutch-national-solidarists.html",
-    cat: "TP Movements",
-    keywords: ["Union of Dutch National Solidarists", "Verbond van Dietsche Nationaal Solidaristen", "Joris Van Severen", "Verdinaso"]
-  },
-  {
-    title: "Party of Popular Representation",
-    url: "tpmovements/party-of-popular-representation.html",
-    cat: "TP Movements",
-    keywords: ["Party of Popular Representation", "Partido de Representação Popular", "Plínio Salgado", "PRP", "Brazilian Integralism"]
-  },
-  {
-    title: "Breton National Party",
-    url: "tpmovements/breton-national-party.html",
-    cat: "TP Movements",
-    keywords: ["Breton National Party", "Strollad Broadel Breizh", "Olier Mordrel", "PNB"]
-  },
-  {
-    title: "Democratic Alliance",
-    url: "tpmovements/democratic-alliance.html",
-    cat: "TP Movements",
-    keywords: ["Democratic Alliance", "Демократически Сговор", "Aleksandar Tsankov", "Naroden Sgovor"]
-  },
-  {
-    title: "National Social Movement",
-    url: "tpmovements/national-social-movement.html",
-    cat: "TP Movements",
-    keywords: ["National Social Movement", "Народно Социално Движение", "Aleksandar Tsankov", "NSD", "Tsankovism"]
-  },
-  {
-    title: "Union of Bulgarian National Legions",
-    url: "tpmovements/union-of-bulgarian-national-legions.html",
-    cat: "TP Movements",
-    keywords: ["Union of Bulgarian National Legions", "Съюз на Българските Национални Легиони", "Hristo Lukov", "SBNL"]
-  },
-  {
-    title: "Catalan Patriotic Movement",
-    url: "tpmovements/catalan-patriotic-movement.html",
-    cat: "TP Movements",
-    keywords: ["Catalan Patriotic Movement", "Moviment Patriòtic Català", "Carlos Francisoud"]
-  },
-  {
-    title: "Fatherland and Liberty Nationalist Front",
-    url: "tpmovements/fatherland-and-liberty-nationalist-front.html",
-    cat: "TP Movements",
-    keywords: ["Fatherland and Liberty Nationalist Front", "Frente Nacionalista Patria y Libertad", "Pablo Rodríguez Grez", "FNPL"]
-  },
-  {
-    title: "National Advance",
-    url: "tpmovements/national-advance.html",
-    cat: "TP Movements",
-    keywords: ["National Advance", "Avanzada Nacional", "Pablo Rodríguez Grez", "AN", "Pinochetism"]
-  },
-  {
-    title: "National Socialist Movement of Chile",
-    url: "tpmovements/national-socialist-movement-of-chile.html",
-    cat: "TP Movements",
-    keywords: ["National Socialist Movement of Chile", "Movimiento Nacional Socialista de Chile", "Jorge González von Marées", "Carlos Keller", "Francisco Javier Díaz Valderrama", "MNS", "Nacismo"]
-  },
-  {
-    title: "Popular Freedom Alliance",
-    url: "tpmovements/popular-freedom-alliance.html",
-    cat: "TP Movements",
-    keywords: ["Popular Freedom Alliance", "Alianza Popular Libertadora", "Supporters of Carlos Ibáñez del Campo", "APL", "Ibañism"]
-  },
-  {
-    title: "Popular Socialist Vanguard",
-    url: "tpmovements/popular-socialist-vanguard.html",
-    cat: "TP Movements",
-    keywords: ["Popular Socialist Vanguard", "Vanguardia Popular Socialista", "Jorge González von Marées", "VPS", "Ibañism"]
-  },
-  {
-    title: "Revolutionary National Syndicalist Movement",
-    url: "tpmovements/revolutionary-national-syndicalist-movement.html",
-    cat: "TP Movements",
-    keywords: ["Revolutionary National Syndicalist Movement", "Movimiento Revolucionario Nacional Sindicalista", "Ramón Callís Arrigorriaga", "Osvaldo Lira", "MRNS"]
-  },
-  {
-    title: "Authentic Party",
-    url: "tpmovements/authentic-party.html",
-    cat: "TP Movements",
-    keywords: ["Authentic Party", "Partido Auténtico", "Ramón Grau", "Carlos Prío Socarrás", "PA"]
-  },
-  {
-    title: "Party of the Cuban People - Orthodox",
-    url: "tpmovements/party-of-the-cuban-people-orthodox.html",
-    cat: "TP Movements",
-    keywords: ["Party of the Cuban People - Orthodox", "Partido del Pueblo Cubano - Ortodoxos", "Eduardo Chibás", "Emilio Ochoa"]
-  },
-  {
-    title: "Czech National Socialist Party",
-    url: "tpmovements/czech-national-socialist-party.html",
-    cat: "TP Movements",
-    keywords: ["Czech National Socialist Party", "Česká Strana Národně Socialistická", "Jiří Stanislav"]
-  },
-  {
-    title: "National Socialists - Left of the 21st Century",
-    url: "tpmovements/national-socialists-left-of-the-21st-century.html",
-    cat: "TP Movements",
-    keywords: ["National Socialists - Left of the 21st Century", "Národní Socialisté – Levice 21. Století", "Jiří Paroubek"]
-  },
-  {
-    title: "Party of National Unity",
-    url: "tpmovements/party-of-national-unity.html",
-    cat: "TP Movements",
-    keywords: ["Party of National Unity", "Strana Národní Jednoty", "Rudolf Beran", "Karel Kramář", "Radola Gajda"]
-  },
-  {
-    title: "Ecuadorian Nationalist Revolutionary Action",
-    url: "tpmovements/ecuadorian-nationalist-revolutionary-action.html",
-    cat: "TP Movements",
-    keywords: ["Ecuadorian Nationalist Revolutionary Action", "Acción Revolucionaria Nacionalista Ecuatoriana", "Vicente Haro"]
-  },
-  {
-    title: "Arab Socialist Union (Egypt)",
-    url: "tpmovements/arab-socialist-union-egypt.html",
-    cat: "TP Movements",
-    keywords: ["Arab Socialist Union (Egypt)", "الاتحاد الاشتراكى العربى", "Gamal Abdel Nasser", "ASU", "Nasserism"]
-  },
-  {
-    title: "Liberation Rally",
-    url: "tpmovements/liberation-rally.html",
-    cat: "TP Movements",
-    keywords: ["Liberation Rally", "هيئة التحرير", "Gamal Abdel Nasser", "Revolutionary Command Council", "Nasserism"]
-  },
-  {
-    title: "Young Egypt Party",
-    url: "tpmovements/young-egypt-party.html",
-    cat: "TP Movements",
-    keywords: ["Young Egypt Party", "حزب مصر الفتاة", "Ahmed Hussein", "Fathi Radwan"]
-  },
-  {
-    title: "National Distributist Party",
-    url: "tpmovements/national-distributist-party.html",
-    cat: "TP Movements",
-    keywords: ["National Distributist Party", "Fraser Hill"]
-  },
-  {
-    title: "National Guilds League",
-    url: "tpmovements/national-guilds-league.html",
-    cat: "TP Movements",
-    keywords: ["National Guilds League", "G. D. H. Cole"]
-  },
-  {
-    title: "New Party",
-    url: "tpmovements/new-party.html",
-    cat: "TP Movements",
-    keywords: ["New Party", "Oswald Mosley", "Mosleyism"]
-  },
-  {
-    title: "New Right Committee",
-    url: "tpmovements/new-right-committee.html",
-    cat: "TP Movements",
-    keywords: ["New Right Committee", "Jonathan Bowden", "Troy Southgate", "Jonothon Boulter"]
-  },
-  {
-    title: "Union Movement",
-    url: "tpmovements/union-movement.html",
-    cat: "TP Movements",
-    keywords: ["Union Movement", "Oswald Mosley", "UM", "Mosleyism"]
-  },
-  {
-    title: "European Social Movement",
-    url: "tpmovements/european-social-movement.html",
-    cat: "TP Movements",
-    keywords: ["European Social Movement", "Europäische Soziale Bewegung", "Per Engdahl", "ESM"]
-  },
-  {
-    title: "Identitarian Movement",
-    url: "tpmovements/identitarian-movement.html",
-    cat: "TP Movements",
-    keywords: ["Identitarian Movement", "Fabrice Robert", "Guillaume Luyt", "Philippe Vardon"]
-  },
-  {
-    title: "National Party of Europe",
-    url: "tpmovements/national-party-of-europe.html",
-    cat: "TP Movements",
-    keywords: ["National Party of Europe", "Oswald Mosley", "NPE", "Mosleyism"]
-  },
-  {
-    title: "Lapua Movement",
-    url: "tpmovements/lapua-movement.html",
-    cat: "TP Movements",
-    keywords: ["Lapua Movement", "Lapuanliike", "Vihtori Kosola", "Iivari Koivisto", "Vihtori Herttua", "Lapua"]
-  },
-  {
-    title: "National Socialist Union of Finland",
-    url: "tpmovements/national-socialist-union-of-finland.html",
-    cat: "TP Movements",
-    keywords: ["National Socialist Union of Finland", "Suomen Kansallissosialistinen Liitto", "Yrjö Oskar Ruutu", "SKSL"]
-  },
-  {
-    title: "Patriotic People's Movement",
-    url: "tpmovements/patriotic-peoples-movement.html",
-    cat: "TP Movements",
-    keywords: ["Patriotic People's Movement", "Isänmaallinen Kansanliike", "Erkki Räikkönen", "Vilho Annala", "Bruno Salmiala", "Herman Gummerus", "IKL"]
-  },
-  {
-    title: "Patriotic People's Movement (1993)",
-    url: "tpmovements/patriotic-peoples-movement-1993.html",
-    cat: "TP Movements",
-    keywords: ["Patriotic People's Movement (1993)", "Isänmaallinen Kansallis-Liitto", "Matti Järviharju", "IKL"]
-  },
-  {
-    title: "Black Lily",
-    url: "tpmovements/black-lily.html",
-    cat: "TP Movements",
-    keywords: ["Black Lily", "Lys Noir", "Rodolphe Crevelle"]
-  },
-  {
-    title: "Cross of Fire",
-    url: "tpmovements/cross-of-fire.html",
-    cat: "TP Movements",
-    keywords: ["Cross of Fire", "Croix de Feu", "François de La Rocque", "CF"]
-  },
-  {
-    title: "Francist Movement",
-    url: "tpmovements/francist-movement.html",
-    cat: "TP Movements",
-    keywords: ["Francist Movement", "Mouvement Franciste", "Marcel Bucard", "Francism"]
-  },
-  {
-    title: "French Popular Party",
-    url: "tpmovements/french-popular-party.html",
-    cat: "TP Movements",
-    keywords: ["French Popular Party", "Parti Populaire Français", "Jacques Doriot", "Paul Marion", "Henri Barbé", "PPF", "Doriotism"]
-  },
-  {
-    title: "French Renewal",
-    url: "tpmovements/french-renewal.html",
-    cat: "TP Movements",
-    keywords: ["French Renewal", "Renouveau Français", "Thibaut de Chassey"]
-  },
-  {
-    title: "French Social Party",
-    url: "tpmovements/french-social-party.html",
-    cat: "TP Movements",
-    keywords: ["French Social Party", "Parti Social Français", "François de La Rocque", "PSF"]
-  },
-  {
-    title: "National Federation of the Yellows of France",
-    url: "tpmovements/national-federation-of-the-yellows-of-france.html",
-    cat: "TP Movements",
-    keywords: ["National Federation of the Yellows of France", "Fédération nationale des Jaunes de France", "Pierre Biétry"]
-  },
-  {
-    title: "National Popular Rally",
-    url: "tpmovements/national-popular-rally.html",
-    cat: "TP Movements",
-    keywords: ["National Popular Rally", "Rassemblement National Populaire", "Marcel Déat", "RNP", "Neosocialism"]
-  },
-  {
-    title: "New Order (France)",
-    url: "tpmovements/new-order-france.html",
-    cat: "TP Movements",
-    keywords: ["New Order (France)", "Ordre Nouveau", "Jean-François Galvaire"]
-  },
-  {
-    title: "Occident",
-    url: "tpmovements/occident.html",
-    cat: "TP Movements",
-    keywords: ["Occident", "Pierre Sidos"]
-  },
-  {
-    title: "Proudhon Circle",
-    url: "tpmovements/proudhon-circle.html",
-    cat: "TP Movements",
-    keywords: ["Proudhon Circle", "Cercle Proudhon", "Georges Valois", "Édouard Berth"]
-  },
-  {
-    title: "Republican Syndicalist Party",
-    url: "tpmovements/republican-syndicalist-party.html",
-    cat: "TP Movements",
-    keywords: ["Republican Syndicalist Party", "Parti Républicain Syndicaliste", "Georges Valois"]
-  },
-  {
-    title: "Research and Study Group for European Civilization (GRECE)",
-    url: "tpmovements/research-and-study-group-for-european-civilization-grece.html",
-    cat: "TP Movements",
-    keywords: ["Research and Study Group for European Civilization (GRECE)", "Groupement de Recherche et d'Études pour la Civilisation Européenne", "Alain de Benoist", "Dominique Venner", "Giorgio Locchi", "Maurice Rollet", "Pierre Vial", "Jean-Claude Valla", "and 34 others", "GRECE", "Nouvelle Droite"]
-  },
-  {
-    title: "Socialist Republican Union",
-    url: "tpmovements/socialist-republican-union.html",
-    cat: "TP Movements",
-    keywords: ["Socialist Republican Union", "Union Socialiste Républicaine", "Marcel Déat"]
-  },
-  {
-    title: "The French Work",
-    url: "tpmovements/the-french-work.html",
-    cat: "TP Movements",
-    keywords: ["The French Work", "L'Œuvre Française", "Pierre Sidos"]
-  },
-  {
-    title: "The Identitarians (Identitarian Bloc)",
-    url: "tpmovements/the-identitarians-identitarian-bloc.html",
-    cat: "TP Movements",
-    keywords: ["The Identitarians (Identitarian Bloc)", "Les Identitaires (Bloc identitaire)", "Fabrice Robert", "Guillaume Luyt", "Philippe Vardon"]
-  },
-  {
-    title: "Young Nation",
-    url: "tpmovements/young-nation.html",
-    cat: "TP Movements",
-    keywords: ["Young Nation", "Jeune Nation", "Pierre Sidos"]
-  },
-  {
-    title: "Young Patriots",
-    url: "tpmovements/young-patriots.html",
-    cat: "TP Movements",
-    keywords: ["Young Patriots", "Jeunesses Patriotes", "Pierre-Charles Taittinger"]
-  },
-  {
-    title: "Black Front",
-    url: "tpmovements/black-front.html",
-    cat: "TP Movements",
-    keywords: ["Black Front", "Schwarze Front", "Otto Strasser", "Strasserism"]
-  },
-  {
-    title: "German National People's Party",
-    url: "tpmovements/german-national-peoples-party.html",
-    cat: "TP Movements",
-    keywords: ["German National People's Party", "Deutschnationale Volkspartei", "Oskar Hergt", "DNVP"]
-  },
-  {
-    title: "National Socialist German Workers' Party",
-    url: "tpmovements/national-socialist-german-workers-party.html",
-    cat: "TP Movements",
-    keywords: ["National Socialist German Workers' Party", "Nationalsozialistische Deutsche Arbeiterpartei", "Anton Drexler", "Dietrich Eckart", "Gottfried Feder", "Karl Harrer", "NSDAP", "Hitlerism"]
-  },
-  {
-    title: "National Party - Greeks",
-    url: "tpmovements/national-party-greeks.html",
-    cat: "TP Movements",
-    keywords: ["National Party - Greeks", "Εθνικό Κόμμα – Έλληνες", "Ilias Kasidiaris"]
-  },
-  {
-    title: "Athens Autonomous",
-    url: "tpmovements/athens-autonomous.html",
-    cat: "TP Movements",
-    keywords: ["Athens Autonomous", "Αθήνα Αυτόνομη"]
-  },
-  {
-    title: "Eternal Europe",
-    url: "tpmovements/eternal-europe.html",
-    cat: "TP Movements",
-    keywords: ["Eternal Europe", "Αιώνια Ευρώπη"]
-  },
-  {
-    title: "Freethinkers' Party",
-    url: "tpmovements/freethinkers-party.html",
-    cat: "TP Movements",
-    keywords: ["Freethinkers' Party", "Κόμμα των Ελευθεροφρόνων", "Ioannis Metaxas", "Metaxism"]
-  },
-  {
-    title: "Front Line",
-    url: "tpmovements/front-line.html",
-    cat: "TP Movements",
-    keywords: ["Front Line", "Πρώτη Γραμμή", "Konstantinos Plevris"]
-  },
-  {
-    title: "National Political Movement \"Sacred Band\"",
-    url: "tpmovements/national-political-movement-sacred-band.html",
-    cat: "TP Movements",
-    keywords: ["National Political Movement \"Sacred Band\"", "Εθνικό Πολιτικό Κίνημα Ιερός Λόχος"]
-  },
-  {
-    title: "National Political Union",
-    url: "tpmovements/national-political-union.html",
-    cat: "TP Movements",
-    keywords: ["National Political Union", "Εθνική Πολιτική Ένωσις", "Georgios Papadopoulos"]
-  },
-  {
-    title: "National Union of Greece",
-    url: "tpmovements/national-union-of-greece.html",
-    cat: "TP Movements",
-    keywords: ["National Union of Greece", "Εθνική Ένωσις Ελλάδος", "Georgios Kosmidis", "EEE"]
-  },
-  {
-    title: "Patriotic Alliance",
-    url: "tpmovements/patriotic-alliance.html",
-    cat: "TP Movements",
-    keywords: ["Patriotic Alliance", "Πατριωτική Συμμαχία", "Dimitrios Zaphiropoulos"]
-  },
-  {
-    title: "Popular Association - Golden Dawn",
-    url: "tpmovements/popular-association-golden-dawn.html",
-    cat: "TP Movements",
-    keywords: ["Popular Association - Golden Dawn", "Λαϊκός Σύνδεσμος – Χρυσή Αυγή", "Nikolaos Michaloliakos", "XA", "Golden Dawn"]
-  },
-  {
-    title: "National Radical Party",
-    url: "tpmovements/national-radical-party.html",
-    cat: "TP Movements",
-    keywords: ["National Radical Party", "Nemzeti Radikális Párt", "Endre Bajcsy-Zsilinszky"]
-  },
-  {
-    title: "Unity Party",
-    url: "tpmovements/unity-party.html",
-    cat: "TP Movements",
-    keywords: ["Unity Party", "Egységes Párt", "István Bethlen"]
-  },
-  {
-    title: "Pan-Iranist Party",
-    url: "tpmovements/pan-iranist-party.html",
-    cat: "TP Movements",
-    keywords: ["Pan-Iranist Party", "حزب پان‌ایرانیست", "Mohsen Pezeshkpour", "Dariush Forouhar", "Pan-Iranism"]
-  },
-  {
-    title: "Party of the Iranian Nation",
-    url: "tpmovements/party-of-the-iranian-nation.html",
-    cat: "TP Movements",
-    keywords: ["Party of the Iranian Nation", "حزب ملت ایران", "Dariush Forouhar"]
-  },
-  {
-    title: "Golden Square",
-    url: "tpmovements/golden-square.html",
-    cat: "TP Movements",
-    keywords: ["Golden Square", "المربع الذهبي", "Salah al-Din al-Sabbagh", "Kamil Shabib", "Fahmi Said", "Mahmud Salman"]
-  },
-  {
-    title: "Army Comrades Association",
-    url: "tpmovements/army-comrades-association.html",
-    cat: "TP Movements",
-    keywords: ["Army Comrades Association", "Cumann Chomrádaithe an Airm", "Ned Cronin", "ACA", "Blueshirts"]
-  },
-  {
-    title: "CasaPound",
-    url: "tpmovements/casapound.html",
-    cat: "TP Movements",
-    keywords: ["CasaPound", "CasaPound Italia", "Gianluca Iannone", "CPI"]
-  },
-  {
-    title: "Italian Fasces of Combat",
-    url: "tpmovements/italian-fasces-of-combat.html",
-    cat: "TP Movements",
-    keywords: ["Italian Fasces of Combat", "Fasci Italiani di Combattimento", "Benito Mussolini", "Giuseppe Ungaretti", "Filippo Tommaso Marinetti", "FIC", "Mussolinism"]
-  },
-  {
-    title: "Italian Nationalist Association",
-    url: "tpmovements/italian-nationalist-association.html",
-    cat: "TP Movements",
-    keywords: ["Italian Nationalist Association", "Associazione Nazionalista Italiana", "Enrico Corradini", "ANI"]
-  },
-  {
-    title: "Italian Social Movement",
-    url: "tpmovements/italian-social-movement.html",
-    cat: "TP Movements",
-    keywords: ["Italian Social Movement", "Movimento Sociale Italiano", "Giorgio Almirante", "MSI", "Almirantism"]
-  },
-  {
-    title: "Leagues of Revolutionary Action",
-    url: "tpmovements/leagues-of-revolutionary-action.html",
-    cat: "TP Movements",
-    keywords: ["Leagues of Revolutionary Action", "Fasci d'Azione Rivoluzionaria", "Benito Mussolini", "FAR"]
-  },
-  {
-    title: "National Fasces",
-    url: "tpmovements/national-fasces.html",
-    cat: "TP Movements",
-    keywords: ["National Fasces", "Fasci Nazionali", "Cesare Forni"]
-  },
-  {
-    title: "National Front (Italy)",
-    url: "tpmovements/national-front-italy.html",
-    cat: "TP Movements",
-    keywords: ["National Front (Italy)", "Fronte Nazionale", "Junio Valerio Borghese", "FN"]
-  },
-  {
-    title: "New Force",
-    url: "tpmovements/new-force.html",
-    cat: "TP Movements",
-    keywords: ["New Force", "Forza Nuova", "Roberto Fiore", "Massimo Morsello", "FN"]
-  },
-  {
-    title: "New Order Scholarship Center",
-    url: "tpmovements/new-order-scholarship-center.html",
-    cat: "TP Movements",
-    keywords: ["New Order Scholarship Center", "Centro Studi Ordine Nuovo", "Pino Rauti", "CSON", "Rautism"]
-  },
-  {
-    title: "Republican Fascist Party",
-    url: "tpmovements/republican-fascist-party.html",
-    cat: "TP Movements",
-    keywords: ["Republican Fascist Party", "Partito Fascista Repubblicano", "Benito Mussolini", "PFR", "Mussolinism"]
-  },
-  {
-    title: "Third Position",
-    url: "tpmovements/third-position.html",
-    cat: "TP Movements",
-    keywords: ["Third Position", "Terza Posizione", "Giuseppe Dimitri", "Roberto Fiore", "Gabriele Adinolfi", "TP"]
-  },
-  {
-    title: "Tricolour Flame",
-    url: "tpmovements/tricolour-flame.html",
-    cat: "TP Movements",
-    keywords: ["Tricolour Flame", "Fiamma Tricolore", "Pino Rauti", "MSFT", "Rautism"]
-  },
-  {
-    title: "Imperial Rule Assistance Association",
-    url: "tpmovements/imperial-rule-assistance-association.html",
-    cat: "TP Movements",
-    keywords: ["Imperial Rule Assistance Association", "大政翼贊會", "Fumimaro Konoe", "IRAA", "Taisei Yokusankai"]
-  },
-  {
-    title: "Kodoha",
-    url: "tpmovements/kodoha.html",
-    cat: "TP Movements",
-    keywords: ["Kodoha", "皇道派", "Sadao Araki", "Kōdōha", "Imperial Way Faction"]
-  },
-  {
-    title: "Kokumin Domei",
-    url: "tpmovements/kokumin-domei.html",
-    cat: "TP Movements",
-    keywords: ["Kokumin Domei", "国民同盟", "Adachi Kenzō", "Seigō Nakano", "Akira Kazami", "Kokumin Dōmei"]
-  },
-  {
-    title: "Pillar of the Nation Society",
-    url: "tpmovements/pillar-of-the-nation-society.html",
-    cat: "TP Movements",
-    keywords: ["Pillar of the Nation Society", "国柱会", "Tanaka Chigaku", "Kokuchūkai", "Nichirenism"]
-  },
-  {
-    title: "Tatenokai (Shield Society)",
-    url: "tpmovements/tatenokai-shield-society.html",
-    cat: "TP Movements",
-    keywords: ["Tatenokai (Shield Society)", "楯の会", "Yukio Mishima", "Shield Society"]
-  },
-  {
-    title: "Tohokai",
-    url: "tpmovements/tohokai.html",
-    cat: "TP Movements",
-    keywords: ["Tohokai", "東方会", "Seigō Nakano", "Tōhōkai"]
-  },
-  {
-    title: "Thunder Cross",
-    url: "tpmovements/thunder-cross.html",
-    cat: "TP Movements",
-    keywords: ["Thunder Cross", "Pērkonkrusts", "Gustavs Celmiņš"]
-  },
-  {
-    title: "Libyan Arab Socialist Union",
-    url: "tpmovements/libyan-arab-socialist-union.html",
-    cat: "TP Movements",
-    keywords: ["Libyan Arab Socialist Union", "الإتحاد الإشتراكي العربي الليبي", "Muammar Gaddafi", "ASU", "Gaddafism"]
-  },
-  {
-    title: "Concordia Association of Manchukuo",
-    url: "tpmovements/concordia-association-of-manchukuo.html",
-    cat: "TP Movements",
-    keywords: ["Concordia Association of Manchukuo", "ᠮᠠᠨᠵᡠᡤᡠᡵᡠᠨᠰᡳᡝᡥᠣᡥᡠᡳ", "Yamaguchi Juji", "Ozawa Kaisaku", "Kyōwakai"]
-  },
-  {
-    title: "Mexican Democratic Party",
-    url: "tpmovements/mexican-democratic-party.html",
-    cat: "TP Movements",
-    keywords: ["Mexican Democratic Party", "Partido Demócrata Mexicano", "Ignacio González Gollaz", "PDM", "Sinarchism"]
-  },
-  {
-    title: "National Synarchist Union",
-    url: "tpmovements/national-synarchist-union.html",
-    cat: "TP Movements",
-    keywords: ["National Synarchist Union", "Unión Nacional Sinarquista", "José Antonio Urquiza", "UNS", "Sinarchism"]
-  },
-  {
-    title: "Nationalist Front of Mexico",
-    url: "tpmovements/nationalist-front-of-mexico.html",
-    cat: "TP Movements",
-    keywords: ["Nationalist Front of Mexico", "Frente Nacionalista de México", "Juan Carlos López Lee", "FNM"]
-  },
-  {
-    title: "Popular Force Party",
-    url: "tpmovements/popular-force-party.html",
-    cat: "TP Movements",
-    keywords: ["Popular Force Party", "Partido Fuerza Popular", "Gildardo González Sánchez", "Jesús A. Castro", "PFP"]
-  },
-  {
-    title: "Revolutionary Mexicanist Action",
-    url: "tpmovements/revolutionary-mexicanist-action.html",
-    cat: "TP Movements",
-    keywords: ["Revolutionary Mexicanist Action", "Acción Revolucionaria Mexicanista", "Nicolás Rodríguez Carrasco", "ARM", "Gold Shirts", "Camisas Doradas"]
-  },
-  {
-    title: "National Socialist Movement in the Netherlands",
-    url: "tpmovements/national-socialist-movement-in-the-netherlands.html",
-    cat: "TP Movements",
-    keywords: ["National Socialist Movement in the Netherlands", "Nationaal Socialistische Beweging in Nederland", "Anton Mussert", "Cornelis van Geelkerken", "NSB", "Mussertism"]
-  },
-  {
-    title: "Fatherland Socialist Party",
-    url: "tpmovements/fatherland-socialist-party.html",
-    cat: "TP Movements",
-    keywords: ["Fatherland Socialist Party", "Фыдыбӕстӕ", "Vadim Baskayev"]
-  },
-  {
-    title: "Ragnarok Circle",
-    url: "tpmovements/ragnarok-circle.html",
-    cat: "TP Movements",
-    keywords: ["Ragnarok Circle"]
-  },
-  {
-    title: "Red Banner",
-    url: "tpmovements/red-banner.html",
-    cat: "TP Movements",
-    keywords: ["Red Banner", "Guión Rojo", "Juan Natalicio González"]
-  },
-  {
-    title: "Ethnocacerist Movement",
-    url: "tpmovements/ethnocacerist-movement.html",
-    cat: "TP Movements",
-    keywords: ["Ethnocacerist Movement", "Movimiento Etnocacerista", "Isaac Humala", "Antauro Humala", "Ollanta Humala", "Ethnocacerism"]
-  },
-  {
-    title: "Association \"Third Way\"",
-    url: "tpmovements/association-third-way.html",
-    cat: "TP Movements",
-    keywords: ["Association \"Third Way\"", "Stowarzyszenie \"Trzecia Droga\"", "Filip Marcin Paluch"]
-  },
-  {
-    title: "Association for Tradition and Culture \"Niklot\"",
-    url: "tpmovements/association-for-tradition-and-culture-niklot.html",
-    cat: "TP Movements",
-    keywords: ["Association for Tradition and Culture \"Niklot\"", "Stowarzyszenie na rzecz Tradycji i Kultury „Niklot”", "Tomasz Szczepański", "Niklot"]
-  },
-  {
-    title: "Camp of Great Poland",
-    url: "tpmovements/camp-of-great-poland.html",
-    cat: "TP Movements",
-    keywords: ["Camp of Great Poland", "Obóz Wielkiej Polski", "Roman Dmowski", "OWP", "Dmowskism"]
-  },
-  {
-    title: "Falanga",
-    url: "tpmovements/falanga.html",
-    cat: "TP Movements",
-    keywords: ["Falanga", "Bartosz Bekier"]
-  },
-  {
-    title: "National Democratic Party",
-    url: "tpmovements/national-democratic-party.html",
-    cat: "TP Movements",
-    keywords: ["National Democratic Party", "Stronnictwo Narodowo Demokratyczne", "Roman Dmowski", "Jan Ludwik Popławski", "Zygmunt Balicki", "SND", "Endecja", "Dmowskism"]
-  },
-  {
-    title: "National Radical Camp (1993)",
-    url: "tpmovements/national-radical-camp-1993.html",
-    cat: "TP Movements",
-    keywords: ["National Radical Camp (1993)", "Obóz Narodowo Radykalny (1993)", "Artur Gawroński", "ONR"]
-  },
-  {
-    title: "National Radical Movement for Renewal",
-    url: "tpmovements/national-radical-movement-for-renewal.html",
-    cat: "TP Movements",
-    keywords: ["National Radical Movement for Renewal", "Narodowo Radykalny Ruch Uzdrowienia", "Józef Kowal-Lipiński", "NRRU"]
-  },
-  {
-    title: "National Rebirth of Poland",
-    url: "tpmovements/national-rebirth-of-poland.html",
-    cat: "TP Movements",
-    keywords: ["National Rebirth of Poland", "Narodowe Odrodzenie Polski", "Bogdan Byrzykowski", "NOP"]
-  },
-  {
-    title: "National Workers' Party",
-    url: "tpmovements/national-workers-party.html",
-    cat: "TP Movements",
-    keywords: ["National Workers' Party", "Narodowa Partia Robotnicza", "Karol Popiel", "Ludwik Waszkiewicz", "Adam Chądzyński", "NPR"]
-  },
-  {
-    title: "Party of National Socialists",
-    url: "tpmovements/party-of-national-socialists.html",
-    cat: "TP Movements",
-    keywords: ["Party of National Socialists", "Partia Narodowych Socjalistów", "Kazimierz Dagnan", "PNS"]
-  },
-  {
-    title: "Popular National Union",
-    url: "tpmovements/popular-national-union.html",
-    cat: "TP Movements",
-    keywords: ["Popular National Union", "Związek Ludowo Narodowy", "Roman Dmowski", "Stanisław Grabski", "ZLN"]
-  },
-  {
-    title: "Stormtroopers",
-    url: "tpmovements/stormtroopers.html",
-    cat: "TP Movements",
-    keywords: ["Stormtroopers", "Szturmowcy", "Grzegorz Ćwik"]
-  },
-  {
-    title: "National League",
-    url: "tpmovements/national-league.html",
-    cat: "TP Movements",
-    keywords: ["National League", "Liga Narodowa", "Roman Dmowski", "Jan Ludwik Popławski", "Zygmunt Balicki", "LN"]
-  },
-  {
-    title: "National Party \"Fatherland\"",
-    url: "tpmovements/national-party-fatherland.html",
-    cat: "TP Movements",
-    keywords: ["National Party \"Fatherland\"", "Stronnictwo Narodowe „Ojczyzna”", "Bogusław Rybicki", "Bogusław Jeznach", "SN"]
-  },
-  {
-    title: "National Party (1989)",
-    url: "tpmovements/national-party-1989.html",
-    cat: "TP Movements",
-    keywords: ["National Party (1989)", "Stronnictwo Narodowe (1989)", "Jan Ostoja Matłachowski", "SN"]
-  },
-  {
-    title: "National Syndicalist Movement",
-    url: "tpmovements/national-syndicalist-movement.html",
-    cat: "TP Movements",
-    keywords: ["National Syndicalist Movement", "Movimento Nacional Sindicalista", "Francisco Rolão Preto", "MNS"]
-  },
-  {
-    title: "National Union (Portugal)",
-    url: "tpmovements/national-union-portugal.html",
-    cat: "TP Movements",
-    keywords: ["National Union (Portugal)", "União Nacional", "António de Oliveira Salazar", "UN", "Salazarism"]
-  },
-  {
-    title: "Portuguese Socialist Party",
-    url: "tpmovements/portuguese-socialist-party.html",
-    cat: "TP Movements",
-    keywords: ["Portuguese Socialist Party", "Partido Socialista Português", "Azedo Gneco", "PSP"]
-  },
-  {
-    title: "New Order (Portugal)",
-    url: "tpmovements/new-order-portugal.html",
-    cat: "TP Movements",
-    keywords: ["New Order (Portugal)", "Ordem Nova", "Gilberto Santos e Castro"]
-  },
-  {
-    title: "Crusade of Romanianism",
-    url: "tpmovements/crusade-of-romanianism.html",
-    cat: "TP Movements",
-    keywords: ["Crusade of Romanianism", "Cruciada Românismului", "Mihai Stelescu"]
-  },
-  {
-    title: "Guard of the National Conscience",
-    url: "tpmovements/guard-of-the-national-conscience.html",
-    cat: "TP Movements",
-    keywords: ["Guard of the National Conscience", "Garda Conștiinței Naționale", "Constantin Pancu", "GCN"]
-  },
-  {
-    title: "National Agrarian Party",
-    url: "tpmovements/national-agrarian-party.html",
-    cat: "TP Movements",
-    keywords: ["National Agrarian Party", "Partidul Național Agrar", "Octavian Goga", "PNA"]
-  },
-  {
-    title: "National Christian Defense League",
-    url: "tpmovements/national-christian-defense-league.html",
-    cat: "TP Movements",
-    keywords: ["National Christian Defense League", "Liga Apărării Național Creștine", "A. C. Cuza", "Corneliu Zelea Codreanu", "Corneliu Șumuleanu", "Ion Tarnoschi", "Ion Zelea Codreanu", "Nicolae Paulescu", "LANC", "Cuzism"]
-  },
-  {
-    title: "National Christian Party",
-    url: "tpmovements/national-christian-party.html",
-    cat: "TP Movements",
-    keywords: ["National Christian Party", "Partidul Național Creștin", "Octavian Goga", "Alexandru C. Cuza", "PNC"]
-  },
-  {
-    title: "National Renaissance Front",
-    url: "tpmovements/national-renaissance-front.html",
-    cat: "TP Movements",
-    keywords: ["National Renaissance Front", "Frontul Renașterii Naționale", "Carol II of Romania", "FRN"]
-  },
-  {
-    title: "Romanian Front",
-    url: "tpmovements/romanian-front.html",
-    cat: "TP Movements",
-    keywords: ["Romanian Front", "Frontul Românesc", "Alexandru Vaida-Voevod", "FR"]
-  },
-  {
-    title: "Socialist Peasants' Party",
-    url: "tpmovements/socialist-peasants-party.html",
-    cat: "TP Movements",
-    keywords: ["Socialist Peasants' Party", "Partidul Socialist Țărănesc", "Mihai Ralea", "PSȚ"]
-  },
-  {
-    title: "Mladorossy",
-    url: "tpmovements/mladorossy.html",
-    cat: "TP Movements",
-    keywords: ["Mladorossy", "Младороссы", "Alexander Kazembek", "Young Russians"]
-  },
-  {
-    title: "National Alliance of Russian Solidarists",
-    url: "tpmovements/national-alliance-of-russian-solidarists.html",
-    cat: "TP Movements",
-    keywords: ["National Alliance of Russian Solidarists", "Народно-Трудовой Союз Российских Солидаристов", "Duke Sergei of Leuchtenberg", "NTS", "Solidarism"]
-  },
-  {
-    title: "Labourist Popular Socialist Party",
-    url: "tpmovements/labourist-popular-socialist-party.html",
-    cat: "TP Movements",
-    keywords: ["Labourist Popular Socialist Party", "Трудовая Народно Социалистическая Партия", "Alexey Peshekhonov", "Nikolai Annensky", "Venedikt Miakotin", "Trudoviks", "NSP"]
-  },
-  {
-    title: "Jewish Socialist Workers Party",
-    url: "tpmovements/jewish-socialist-workers-party.html",
-    cat: "TP Movements",
-    keywords: ["Jewish Socialist Workers Party", "Социалистическая еврейская рабочая партия", "Chaim Zhitlowsky", "SERP"]
-  },
-  {
-    title: "United Jewish Socialist Workers Party",
-    url: "tpmovements/united-jewish-socialist-workers-party.html",
-    cat: "TP Movements",
-    keywords: ["United Jewish Socialist Workers Party", "פֿאַראײניקטע ייִדישע סאָציאַליסטישע אַרבעטער־פּאַרטיי", "Chaim Zhitlowsky", "Fareynikte"]
-  },
-  {
-    title: "Democratic Justice Party",
-    url: "tpmovements/democratic-justice-party.html",
-    cat: "TP Movements",
-    keywords: ["Democratic Justice Party", "민주정의당", "Chun Doo-hwan", "DJP"]
-  },
-  {
-    title: "Democratic Republican Party",
-    url: "tpmovements/democratic-republican-party.html",
-    cat: "TP Movements",
-    keywords: ["Democratic Republican Party", "민주공화당", "Kim Jong-pil", "DRP"]
-  },
-  {
-    title: "Castilian Boards of Hispanic Action",
-    url: "tpmovements/castilian-boards-of-hispanic-action.html",
-    cat: "TP Movements",
-    keywords: ["Castilian Boards of Hispanic Action", "Juntas Castellanas de Actuación Hispánica", "Onésimo Redondo", "JCAH"]
-  },
-  {
-    title: "Spanish Falange of the CNSO (1976)",
-    url: "tpmovements/spanish-falange-of-the-cnso-1976.html",
-    cat: "TP Movements",
-    keywords: ["Spanish Falange of the CNSO (1976)", "Falange Española de las JONS (1976)", "Raimundo Fernández-Cuesta", "FE-JONS"]
-  },
-  {
-    title: "Spanish Phalanx of the CNSO (Authentic)",
-    url: "tpmovements/spanish-phalanx-of-the-cnso-authentic.html",
-    cat: "TP Movements",
-    keywords: ["Spanish Phalanx of the CNSO (Authentic)", "Falange Española de las JONS (Auténtica)", "Narciso Perales", "Pedro Conde Soladana", "Enrique Antigüedad", "FE-JONS(A)"]
-  },
-  {
-    title: "Spanish Phalanx of the CNSO",
-    url: "tpmovements/spanish-phalanx-of-the-cnso.html",
-    cat: "TP Movements",
-    keywords: ["Spanish Phalanx of the CNSO", "Falange Española de las Juntas de Ofensiva Nacional Sindicalista", "José Antonio Primo de Rivera", "Ramiro Ledesma", "Onésimo Redondo", "FE de las JONS", "Falangism"]
-  },
-  {
-    title: "The Phalanx",
-    url: "tpmovements/the-phalanx.html",
-    cat: "TP Movements",
-    keywords: ["The Phalanx", "La Falange", "Gustavo Morales", "FE"]
-  },
-  {
-    title: "Traditionalist Spanish Phalanx",
-    url: "tpmovements/traditionalist-spanish-phalanx.html",
-    cat: "TP Movements",
-    keywords: ["Traditionalist Spanish Phalanx", "Falange Española Tradicionalista y de las JONS", "Francisco Franco", "FET y de las JONS", "Francoism"]
-  },
-  {
-    title: "New Galician Left",
-    url: "tpmovements/new-galician-left.html",
-    cat: "TP Movements",
-    keywords: ["New Galician Left", "Nova Esquerda Galega", "NEG"]
-  },
-  {
-    title: "Movement for the Grassroots",
-    url: "tpmovements/movement-for-the-grassroots.html",
-    cat: "TP Movements",
-    keywords: ["Movement for the Grassroots", "Movemento Pola Base"]
-  },
-  {
-    title: "Galician Nationalist Vanguard",
-    url: "tpmovements/galician-nationalist-vanguard.html",
-    cat: "TP Movements",
-    keywords: ["Galician Nationalist Vanguard", "Vangarda Nazonalista Galega", "VNG"]
-  },
-  {
-    title: "Galiza Ceibe-National Liberation Organization",
-    url: "tpmovements/galiza-ceibe-national-liberation-organization.html",
-    cat: "TP Movements",
-    keywords: ["Galiza Ceibe-National Liberation Organization", "Galiza Ceibe-Organización de Liberación Nacional", "Xosé Luís Méndez Ferrín", "GC-OLN"]
-  },
-  {
-    title: "Galician Workers' Front",
-    url: "tpmovements/galician-workers-front.html",
-    cat: "TP Movements",
-    keywords: ["Galician Workers' Front", "Fronte Obreira Galega", "FOGA"]
-  },
-  {
-    title: "Galician Nationalist Bloc",
-    url: "tpmovements/galician-nationalist-bloc.html",
-    cat: "TP Movements",
-    keywords: ["Galician Nationalist Bloc", "Bloque Nacionalista Galego", "BNG"]
-  },
-  {
-    title: "Galician National-Popular Bloc",
-    url: "tpmovements/galician-national-popular-bloc.html",
-    cat: "TP Movements",
-    keywords: ["Galician National-Popular Bloc", "Bloque Nacional-Popular Galego", "BNPG"]
-  },
-  {
-    title: "Galician National-Popular Assembly",
-    url: "tpmovements/galician-national-popular-assembly.html",
-    cat: "TP Movements",
-    keywords: ["Galician National-Popular Assembly", "Asemblea Nacional-Popular Galega", "AN-PG"]
-  },
-  {
-    title: "Galicianist Youth Federation",
-    url: "tpmovements/galicianist-youth-federation.html",
-    cat: "TP Movements",
-    keywords: ["Galicianist Youth Federation", "Federación de Mocedades Galeguistas", "FMG"]
-  },
-  {
-    title: "Renewal-Nationalist Brotherhood",
-    url: "tpmovements/renewal-nationalist-brotherhood.html",
-    cat: "TP Movements",
-    keywords: ["Renewal-Nationalist Brotherhood", "Anova-Irmandade Nacionalista", "Anova"]
-  },
-  {
-    title: "Valencian Regional Right",
-    url: "tpmovements/valencian-regional-right.html",
-    cat: "TP Movements",
-    keywords: ["Valencian Regional Right", "Derecha Regional Valenciana", "José Duato Chapa", "Manuel Simó Marín", "Ignasi Villalonga", "DRV"]
-  },
-  {
-    title: "National League of Sweden",
-    url: "tpmovements/national-league-of-sweden.html",
-    cat: "TP Movements",
-    keywords: ["National League of Sweden", "Sveriges Nationella Förbund", "Archibald Douglas", "Rickman von der Lancken", "SNF"]
-  },
-  {
-    title: "New Swedish Movement",
-    url: "tpmovements/new-swedish-movement.html",
-    cat: "TP Movements",
-    keywords: ["New Swedish Movement", "Nysvenska Rörelsen", "Per Engdahl", "NSR"]
-  },
-  {
-    title: "National Front (Switzerland)",
-    url: "tpmovements/national-front-switzerland.html",
-    cat: "TP Movements",
-    keywords: ["National Front (Switzerland)", "Nationale Front", "Hans Vonwyl", "Ernst Biedermann", "Robert Tobler", "NF"]
-  },
-  {
-    title: "Arab Socialist Ba'ath Party",
-    url: "tpmovements/arab-socialist-baath-party.html",
-    cat: "TP Movements",
-    keywords: ["Arab Socialist Ba'ath Party", "حزب البعث العربي الاشتراكي", "Michel Aflaq", "Salah al-Din al-Bitar", "Ba'athism"]
-  },
-  {
-    title: "Syrian Social Nationalist Party",
-    url: "tpmovements/syrian-social-nationalist-party.html",
-    cat: "TP Movements",
-    keywords: ["Syrian Social Nationalist Party", "الحزب السوري القومي الاجتماعي", "Antoun Saadeh", "SSNP", "Saadism"]
-  },
-  {
-    title: "Syrian Social Nationalist Party - Intifada Wing",
-    url: "tpmovements/syrian-social-nationalist-party-intifada-wing.html",
-    cat: "TP Movements",
-    keywords: ["Syrian Social Nationalist Party - Intifada Wing", "الحزب السوري القومي الاجتماعي – جناح الانتفاضة", "George Abd al-Masih", "SSNP"]
-  },
-  {
-    title: "Carpatho-Ruthenian Labour Party of Small Peasants and Landless",
-    url: "tpmovements/carpatho-ruthenian-labour-party-of-small-peasants-and-landless.html",
-    cat: "TP Movements",
-    keywords: ["Carpatho-Ruthenian Labour Party of Small Peasants and Landless", "Карпаторусская Трудовая Партия Малоземельных и Безземельных", "Andrey Gagatko"]
-  },
-  {
-    title: "Ruthenian National Autonomous Party",
-    url: "tpmovements/ruthenian-national-autonomous-party.html",
-    cat: "TP Movements",
-    keywords: ["Ruthenian National Autonomous Party", "Руська Національно-Автономна Партія", "Stefan Fentsyk"]
-  },
-  {
-    title: "National Corps",
-    url: "tpmovements/national-corps.html",
-    cat: "TP Movements",
-    keywords: ["National Corps", "Національний Корпус", "Andriy Biletsky"]
-  },
-  {
-    title: "Ukrainian National Party",
-    url: "tpmovements/ukrainian-national-party.html",
-    cat: "TP Movements",
-    keywords: ["Ukrainian National Party", "Українська Національна Партія", "Volodymyr Zalozetsky-Sas", "UNP"]
-  },
-  {
-    title: "National Union (United Arab Republic)",
-    url: "tpmovements/national-union-united-arab-republic.html",
-    cat: "TP Movements",
-    keywords: ["National Union (United Arab Republic)", "الاتحاد القومي", "Gamal Abdel Nasser", "NU", "Nasserism"]
-  },
-  {
-    title: "Union Party",
-    url: "tpmovements/union-party.html",
-    cat: "TP Movements",
-    keywords: ["Union Party", "William Lemke", "Francis Townsend", "Charles Coughlin", "Gerald L. K. Smith", "Coughlinism"]
-  },
-  {
-    title: "People's Socialist Party",
-    url: "tpmovements/peoples-socialist-party.html",
-    cat: "TP Movements",
-    keywords: ["People's Socialist Party", "Narodno Socialistična Stranka", "Anton Pesek", "NSS"]
-  },
-  {
-    title: "Organisation of Yugoslav Nationalists",
-    url: "tpmovements/organisation-of-yugoslav-nationalists.html",
-    cat: "TP Movements",
-    keywords: ["Organisation of Yugoslav Nationalists", "Organizacija Jugoslavenskih Nacionalista", "Niko Bartulović", "Ljubo Leontić", "Milan Pribićević", "ORJUNA"]
-  },
-  {
-    title: "Yugoslav Radical Union",
-    url: "tpmovements/yugoslav-radical-union.html",
-    cat: "TP Movements",
-    keywords: ["Yugoslav Radical Union", "Југословенска Радикална Заједница", "Milan Stojadinović", "JRZ"]
-  },
-  {
-    title: "Endocommunism",
-    url: "miscmovements/endocommunism.html",
-    cat: "Associated Movements",
-    keywords: ["Endocommunism", "Endokomuna", "Mieczysław Moczar", "Grzegorz Korczyński", "Moczarism"]
-  },
-  {
-    title: "Eurasianism",
-    url: "miscmovements/eurasianism.html",
-    cat: "Associated Movements",
-    keywords: ["Eurasianism", "Евразийство", "Aleksandr Dugin", "Duginism"]
-  },
-  {
-    title: "Franco Freda Thought",
-    url: "miscmovements/franco-freda-thought.html",
-    cat: "Associated Movements",
-    keywords: ["Franco Freda Thought", "Franco Freda"]
-  },
-  {
-    title: "Jucheism",
-    url: "miscmovements/jucheism.html",
-    cat: "Associated Movements",
-    keywords: ["Jucheism", "주체사상", "Kim Il Sung", "Juche", "Kimilsungism"]
-  },
-  {
-    title: "Kahanism",
-    url: "miscmovements/kahanism.html",
-    cat: "Associated Movements",
-    keywords: ["Kahanism", "כהניזם", "Meir Kahane", "Kach"]
-  },
-  {
-    title: "Kemalism",
-    url: "miscmovements/kemalism.html",
-    cat: "Associated Movements",
-    keywords: ["Kemalism", "Kemalizm", "Mustafa Kemal Atatürk", "Atatürkism"]
-  },
-  {
-    title: "Limonovism",
-    url: "miscmovements/limonovism.html",
-    cat: "Associated Movements",
-    keywords: ["Limonovism", "Лимоновщина", "Eduard Limonov", "National Bolshevism"]
-  },
-  {
-    title: "Maoism",
-    url: "miscmovements/maoism.html",
-    cat: "Associated Movements",
-    keywords: ["Maoism", "毛泽东思想", "Mao Zedong", "Mao Zedong Thought"]
-  },
-  {
-    title: "Mutualism",
-    url: "miscmovements/mutualism.html",
-    cat: "Associated Movements",
-    keywords: ["Mutualism", "Pierre-Joseph Proudhon"]
-  },
-  {
-    title: "National Bolshevism",
-    url: "miscmovements/national-bolshevism.html",
-    cat: "Associated Movements",
-    keywords: ["National Bolshevism", "Nationalbolschewismus", "Ernst Niekisch", "Karl Otto Paetel", "Nazbol"]
-  },
-  {
-    title: "National Communism",
-    url: "miscmovements/national-communism.html",
-    cat: "Associated Movements",
-    keywords: ["National Communism", "Serhii Mazlakh", "Vasyl' Shakhrai"]
-  },
-  {
-    title: "Nazism",
-    url: "miscmovements/nazism.html",
-    cat: "Associated Movements",
-    keywords: ["Nazism", "Nationalsozialismus", "Adolf Hitler", "Anton Drexler", "Hitlerism", "National Socialism"]
-  },
-  {
-    title: "Paetelism",
-    url: "miscmovements/paetelism.html",
-    cat: "Associated Movements",
-    keywords: ["Paetelism", "Karl Otto Paetel"]
-  },
-  {
-    title: "Piłsudskism",
-    url: "miscmovements/pilsudskism.html",
-    cat: "Associated Movements",
-    keywords: ["Piłsudskism", "Piłsudczyzna", "Józef Piłsudski", "Sanacja"]
-  },
-  {
-    title: "Pinochetism",
-    url: "miscmovements/pinochetism.html",
-    cat: "Associated Movements",
-    keywords: ["Pinochetism", "Augusto Pinochet"]
-  },
-  {
-    title: "Red Fascism",
-    url: "miscmovements/red-fascism.html",
-    cat: "Associated Movements",
-    keywords: ["Red Fascism", "Otto Rühle", "Wilhelm Reich"]
-  },
-  {
-    title: "Titoism",
-    url: "miscmovements/titoism.html",
-    cat: "Associated Movements",
-    keywords: ["Titoism", "Titoizam", "Josip Broz Tito"]
-  },
-  {
-    title: "Tseghakronism",
-    url: "miscmovements/tseghakronism.html",
-    cat: "Associated Movements",
-    keywords: ["Tseghakronism", "Ցեղակրոն", "Garegin Nzhdeh", "Nzhdehism"]
-  },
-  {
-    title: "Dirigisme",
-    url: "miscmovements/dirigisme.html",
-    cat: "Associated Movements",
-    keywords: ["Dirigisme", "Jean-Baptiste Colbert", "Charles de Gaulle"]
-  },
-  {
-    title: "Gaullism",
-    url: "miscmovements/gaullism.html",
-    cat: "Associated Movements",
-    keywords: ["Gaullism", "Charles de Gaulle"]
-  },
-  {
-    title: "Guevarism",
-    url: "miscmovements/guevarism.html",
-    cat: "Associated Movements",
-    keywords: ["Guevarism", "Guevarismo", "Che Guevara"]
-  },
-  {
-    title: "Americanism",
-    url: "miscmovements/americanism.html",
-    cat: "Associated Movements",
-    keywords: ["Americanism", "John Witherspoon"]
-  },
-  {
-    title: "MAGA",
-    url: "miscmovements/maga.html",
-    cat: "Associated Movements",
-    keywords: ["MAGA", "Make America Great Again", "Donald Trump", "Trumpism"]
-  },
-  {
-    title: "Putinism",
-    url: "miscmovements/putinism.html",
-    cat: "Associated Movements",
-    keywords: ["Putinism", "Vladimir Putin"]
-  },
-  {
-    title: "Francoism",
-    url: "miscmovements/francoism.html",
-    cat: "Associated Movements",
-    keywords: ["Francoism", "Franquismo", "Francisco Franco"]
-  },
-  {
-    title: "State Capitalism",
-    url: "miscmovements/state-capitalism.html",
-    cat: "Associated Movements",
-    keywords: ["State Capitalism", "Johan van Oldenbarnevelt"]
-  },
-  {
-    title: "Absolute Monarchism",
-    url: "miscmovements/absolute-monarchism.html",
-    cat: "Associated Movements",
-    keywords: ["Absolute Monarchism", "Jean Bodin", "Thomas Hobbes"]
-  },
-  {
-    title: "Lehi",
-    url: "miscmovements/lehi.html",
-    cat: "Associated Movements",
-    keywords: ["Lehi", "לח\"י", "Avraham Stern", "Stern Gang"]
-  },
-  {
-    title: "Yockeyism",
-    url: "miscmovements/yockeyism.html",
-    cat: "Associated Movements",
-    keywords: ["Yockeyism", "Francis Parker Yockey"]
-  },
-  {
-    title: "Komfut",
-    url: "miscmovements/komfut.html",
-    cat: "Associated Movements",
-    keywords: ["Komfut", "Комфут", "Vladimir Mayakovsky", "Communist Futurism"]
-  },
-  {
-    title: "Khomeinism",
-    url: "miscmovements/khomeinism.html",
-    cat: "Associated Movements",
-    keywords: ["Khomeinism", "خمینی‌گرایی", "Ruhollah Khomeini"]
-  },
-  {
-    title: "Michael Koth Thought",
-    url: "miscmovements/michael-koth-thought.html",
-    cat: "Associated Movements",
-    keywords: ["Michael Koth Thought", "Michael Koth"]
-  },
-  {
-    title: "Stalinism",
-    url: "miscmovements/stalinism.html",
-    cat: "Associated Movements",
-    keywords: ["Stalinism", "Сталинизм", "Joseph Stalin"]
-  },
-  {
-    title: "Golden Dawn",
-    url: "miscmovements/golden-dawn.html",
-    cat: "Associated Movements",
-    keywords: ["Golden Dawn", "Χρυσή Αυγή", "Nikolaos Michaloliakos"]
-  },
-  {
-    title: "Organization of Ukrainian Nationalists",
-    url: "miscmovements/organization-of-ukrainian-nationalists.html",
-    cat: "Associated Movements",
-    keywords: ["Organization of Ukrainian Nationalists", "Організація Українських Націоналістів", "Yevhen Konovalets", "Stepan Bandera", "Andriy Melnyk", "OUN", "Banderism"]
-  },
-  {
-    title: "Ulmanism",
-    url: "miscmovements/ulmanism.html",
-    cat: "Associated Movements",
-    keywords: ["Ulmanism", "Kārlis Ulmanis"]
-  },
-  {
-    title: "Patriot Front",
-    url: "miscmovements/patriot-front.html",
-    cat: "Associated Movements",
-    keywords: ["Patriot Front", "Thomas Rousseau"]
-  },
-  {
-    title: "British Fascists (British Fascisti)",
-    url: "miscmovements/british-fascists-british-fascisti.html",
-    cat: "Associated Movements",
-    keywords: ["British Fascists (British Fascisti)", "British Fascisti", "Rotha Lintorn-Orman", "BF"]
-  },
-  {
-    title: "Scottish Protestant League",
-    url: "miscmovements/scottish-protestant-league.html",
-    cat: "Associated Movements",
-    keywords: ["Scottish Protestant League", "Alexander Ratcliffe", "SPL"]
-  },
-  {
-    title: "Longism",
-    url: "miscmovements/longism.html",
-    cat: "Associated Movements",
-    keywords: ["Longism", "Huey Pierce Long Jr."]
-  },
-  {
-    title: "Traditionalist Communion",
-    url: "miscmovements/traditionalist-communion.html",
-    cat: "Associated Movements",
-    keywords: ["Traditionalist Communion", "Comunión Tradicionalista", "Manuel Fal Conde", "CT", "Carlism"]
-  },
-  {
-    title: "Patriotic Union",
-    url: "miscmovements/patriotic-union.html",
-    cat: "Associated Movements",
-    keywords: ["Patriotic Union", "Unión Patriótica", "Miguel Primo de Rivera", "UP"]
-  },
-  {
-    title: "White Movement",
-    url: "miscmovements/white-movement.html",
-    cat: "Associated Movements",
-    keywords: ["White Movement", "Белое движение", "Alexander Kolchak"]
-  },
-  {
-    title: "Bukharinism",
-    url: "miscmovements/bukharinism.html",
-    cat: "Associated Movements",
-    keywords: ["Bukharinism", "Бухаринизм", "Nikolai Ivanovich Bukharin"]
-  },
-  {
-    title: "Green Armies",
-    url: "miscmovements/green-armies.html",
-    cat: "Associated Movements",
-    keywords: ["Green Armies", "Alexander Antonov", "Nykyfor Hryhoriv"]
-  },
-  {
-    title: "Hindutva",
-    url: "miscmovements/hindutva.html",
-    cat: "Associated Movements",
-    keywords: ["Hindutva", "हिन्दुत्व", "Vinayak Damodar Savarkar"]
-  },
-  {
-    title: "Ion Dragoumis Thought",
-    url: "miscmovements/ion-dragoumis-thought.html",
-    cat: "Associated Movements",
-    keywords: ["Ion Dragoumis Thought", "Ion Dragoumis"]
-  },
-  {
-    title: "Chavismo",
-    url: "miscmovements/chavismo.html",
-    cat: "Associated Movements",
-    keywords: ["Chavismo", "Hugo Chávez", "Nicolás Maduro"]
-  },
-  {
-    title: "Sankarism",
-    url: "miscmovements/sankarism.html",
-    cat: "Associated Movements",
-    keywords: ["Sankarism", "Sankarisme", "Thomas Sankara"]
-  },
-  {
-    title: "White Swastika Patriots",
-    url: "miscmovements/white-swastika-patriots.html",
-    cat: "Associated Movements",
-    keywords: ["White Swastika Patriots", "Altankhuugiin Ariunbold"]
-  },
-  {
-    title: "Agrarian Socialism",
-    url: "tpideologies/agrarian-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Agrarian Socialism"]
-  },
-  {
-    title: "Arab Socialism",
-    url: "tpideologies/arab-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Arab Socialism", "الاشتراكية العربية"]
-  },
-  {
-    title: "Ba'athism",
-    url: "tpideologies/baathism.html",
-    cat: "Ideologies",
-    keywords: ["Ba'athism", "البعثية", "Baathism", "Michel Aflaq"]
-  },
-  {
-    title: "Big Tent",
-    url: "tpideologies/big-tent.html",
-    cat: "Ideologies",
-    keywords: ["Big Tent", "Catch-all"]
-  },
-  {
-    title: "Brazilian Integralism",
-    url: "tpideologies/brazilian-integralism.html",
-    cat: "Ideologies",
-    keywords: ["Brazilian Integralism", "Integralismo", "Plínio Salgado"]
-  },
-  {
-    title: "Catholic Integralism",
-    url: "tpideologies/catholic-integralism.html",
-    cat: "Ideologies",
-    keywords: ["Catholic Integralism", "Integralism"]
-  },
-  {
-    title: "Christian Corporatism",
-    url: "tpideologies/christian-corporatism.html",
-    cat: "Ideologies",
-    keywords: ["Christian Corporatism"]
-  },
-  {
-    title: "Christian Socialism",
-    url: "tpideologies/christian-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Christian Socialism"]
-  },
-  {
-    title: "Corporatism",
-    url: "tpideologies/corporatism.html",
-    cat: "Ideologies",
-    keywords: ["Corporatism", "Corporativism"]
-  },
-  {
-    title: "Croatian Socialism",
-    url: "tpideologies/croatian-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Croatian Socialism", "Hrvatski socijalizam"]
-  },
-  {
-    title: "Distributism",
-    url: "tpideologies/distributism.html",
-    cat: "Ideologies",
-    keywords: ["Distributism", "G. K. Chesterton", "Hilaire Belloc"]
-  },
-  {
-    title: "Falangism",
-    url: "tpideologies/falangism.html",
-    cat: "Ideologies",
-    keywords: ["Falangism", "Falangismo", "José Antonio Primo de Rivera"]
-  },
-  {
-    title: "Fascism",
-    url: "tpideologies/fascism.html",
-    cat: "Ideologies",
-    keywords: ["Fascism", "Fascismo", "Benito Mussolini"]
-  },
-  {
-    title: "Fiumanism",
-    url: "tpideologies/fiumanism.html",
-    cat: "Ideologies",
-    keywords: ["Fiumanism", "Fiumanesimo", "Gabriele D'Annunzio"]
-  },
-  {
-    title: "Georgism",
-    url: "tpideologies/georgism.html",
-    cat: "Ideologies",
-    keywords: ["Georgism", "Henry George"]
-  },
-  {
-    title: "Getulism",
-    url: "tpideologies/getulism.html",
-    cat: "Ideologies",
-    keywords: ["Getulism", "Getulismo", "Getúlio Vargas"]
-  },
-  {
-    title: "Guild Socialism",
-    url: "tpideologies/guild-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Guild Socialism", "G. D. H. Cole"]
-  },
-  {
-    title: "Ivan Ilyin Thought",
-    url: "tpideologies/ivan-ilyin-thought.html",
-    cat: "Ideologies",
-    keywords: ["Ivan Ilyin Thought", "Иван Ильин"]
-  },
-  {
-    title: "Jonsism",
-    url: "tpideologies/jonsism.html",
-    cat: "Ideologies",
-    keywords: ["Jonsism", "JONS", "Ramiro Ledesma Ramos"]
-  },
-  {
-    title: "Maurrassisme",
-    url: "tpideologies/maurrassisme.html",
-    cat: "Ideologies",
-    keywords: ["Maurrassisme", "Maurrassism", "Charles Maurras"]
-  },
-  {
-    title: "Monarchism",
-    url: "tpideologies/monarchism.html",
-    cat: "Ideologies",
-    keywords: ["Monarchism"]
-  },
-  {
-    title: "Nacionalismo",
-    url: "tpideologies/nacionalismo.html",
-    cat: "Ideologies",
-    keywords: ["Nacionalismo"]
-  },
-  {
-    title: "Nasserism",
-    url: "tpideologies/nasserism.html",
-    cat: "Ideologies",
-    keywords: ["Nasserism", "الناصرية", "Gamal Abdel Nasser"]
-  },
-  {
-    title: "National Democracy",
-    url: "tpideologies/national-democracy.html",
-    cat: "Ideologies",
-    keywords: ["National Democracy", "Endecja", "Narodowa Demokracja"]
-  },
-  {
-    title: "National Solidarism",
-    url: "tpideologies/national-solidarism.html",
-    cat: "Ideologies",
-    keywords: ["National Solidarism", "Solidarism"]
-  },
-  {
-    title: "National Synarchism",
-    url: "tpideologies/national-synarchism.html",
-    cat: "Ideologies",
-    keywords: ["National Synarchism", "Sinarquismo", "Sinarchism"]
-  },
-  {
-    title: "National Syndicalism",
-    url: "tpideologies/national-syndicalism.html",
-    cat: "Ideologies",
-    keywords: ["National Syndicalism", "Nacionalsindicalismo"]
-  },
-  {
-    title: "Neosocialism",
-    url: "tpideologies/neosocialism.html",
-    cat: "Ideologies",
-    keywords: ["Neosocialism", "Néo-socialisme", "Marcel Déat"]
-  },
-  {
-    title: "Nichirenism",
-    url: "tpideologies/nichirenism.html",
-    cat: "Ideologies",
-    keywords: ["Nichirenism", "日蓮主義", "Tanaka Chigaku"]
-  },
-  {
-    title: "Niekischism",
-    url: "tpideologies/niekischism.html",
-    cat: "Ideologies",
-    keywords: ["Niekischism", "Ernst Niekisch"]
-  },
-  {
-    title: "Nouvelle Droite",
-    url: "tpideologies/nouvelle-droite.html",
-    cat: "Ideologies",
-    keywords: ["Nouvelle Droite", "New Right", "Alain de Benoist"]
-  },
-  {
-    title: "Para-Fascism",
-    url: "tpideologies/para-fascism.html",
-    cat: "Ideologies",
-    keywords: ["Para-Fascism", "Parafascism"]
-  },
-  {
-    title: "Per\u00f3nism",
-    url: "tpideologies/peronism.html",
-    cat: "Ideologies",
-    keywords: ["Perónism", "Peronism", "Peronismo", "Juan Perón"]
-  },
-  {
-    title: "Phibunism",
-    url: "tpideologies/phibunism.html",
-    cat: "Ideologies",
-    keywords: ["Phibunism", "Plaek Phibunsongkhram"]
-  },
-  {
-    title: "Popular Socialism",
-    url: "tpideologies/popular-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Popular Socialism"]
-  },
-  {
-    title: "Pseudo-Fascism",
-    url: "tpideologies/pseudo-fascism.html",
-    cat: "Ideologies",
-    keywords: ["Pseudo-Fascism"]
-  },
-  {
-    title: "Quasimism",
-    url: "tpideologies/quasimism.html",
-    cat: "Ideologies",
-    keywords: ["Quasimism"]
-  },
-  {
-    title: "Rexism",
-    url: "tpideologies/rexism.html",
-    cat: "Ideologies",
-    keywords: ["Rexism", "Rex", "Léon Degrelle"]
-  },
-  {
-    title: "Social Corporatism",
-    url: "tpideologies/social-corporatism.html",
-    cat: "Ideologies",
-    keywords: ["Social Corporatism"]
-  },
-  {
-    title: "Social Nationalism",
-    url: "tpideologies/social-nationalism.html",
-    cat: "Ideologies",
-    keywords: ["Social Nationalism"]
-  },
-  {
-    title: "Socialism",
-    url: "tpideologies/socialism.html",
-    cat: "Ideologies",
-    keywords: ["Socialism"]
-  },
-  {
-    title: "Sosism",
-    url: "tpideologies/sosism.html",
-    cat: "Ideologies",
-    keywords: ["Sosism"]
-  },
-  {
-    title: "Strasserism",
-    url: "tpideologies/strasserism.html",
-    cat: "Ideologies",
-    keywords: ["Strasserism", "Strasserismus", "Otto Strasser"]
-  },
-  {
-    title: "Valoisism",
-    url: "tpideologies/valoisism.html",
-    cat: "Ideologies",
-    keywords: ["Valoisism", "Georges Valois"]
-  },
-  {
-    title: "Wang Jingwei Thought",
-    url: "tpideologies/wang-jingwei-thought.html",
-    cat: "Ideologies",
-    keywords: ["Wang Jingwei Thought", "汪精衛", "Wang Jingwei"]
-  },
-  {
-    title: "Yellow Socialism",
-    url: "tpideologies/yellow-socialism.html",
-    cat: "Ideologies",
-    keywords: ["Yellow Socialism", "Socialisme jaune", "Pierre Biétry"]
-  }
-];
+// Site search index: [title, url, keywords], grouped by category.
+(function () {
+  const groups = {
+    "TP Movements": [
+      ["4th of August Party","tpmovements/4th-of-august-party.html",["4th of August Party","Κόμμα 4ης Αυγούστου","Konstantinos Plevris","Metaxism"]],
+      ["Agrarian Labor Party","tpmovements/PAL.html",["Agrarian Labor Party","PAL","Partido Agrario Laborista","Carlos Ibáñez del Campo","Ibañismo","Ibanismo","Popular Freedom Alliance"]],
+      ["All-Russian Fascist Organization","tpmovements/all-russian-fascist-organization.html",["All-Russian Fascist Organization","Всероссийская Фашистская Организация","All-Russian National Revolutionary Party","Всероссийская Национал-Революционная Партия","Donat Yosifovich-Kunle","Anastasy Vonsiatsky","VFO"]],
+      ["All-Russian Fascist Party","tpmovements/all-russian-fascist-party.html",["All-Russian Fascist Party","Russian Fascist Union","Всероссийская Фашистская Партия","Российский Фашистский Союз","VFP","Nikolai Nikiforov","Konstantin Rodzaevsky"]],
+      ["Arab Socialist Ba'ath Party","tpmovements/arab-socialist-baath-party.html",["Arab Socialist Ba'ath Party","حزب البعث العربي الاشتراكي","Michel Aflaq","Salah al-Din al-Bitar","Ba'athism"]],
+      ["Arab Socialist Union (Egypt)","tpmovements/arab-socialist-union-egypt.html",["Arab Socialist Union (Egypt)","الاتحاد الاشتراكى العربى","Gamal Abdel Nasser","ASU","Nasserism"]],
+      ["Architects of the Resurrection","tpmovements/architects-of-the-resurrection.html",["Architects of the Resurrection","Ailtirí na hAiséirghe","Gearóid Ó Cuinneagáin","Ireland","Irish Fascism"]],
+      ["Argentine Fascist Party","tpmovements/argentine-fascist-party.html",["Argentine Fascist Party","Partido Fascista Argentino","Ottavio Dinale","PFA"]],
+      ["Army Comrades Association","tpmovements/army-comrades-association.html",["Army Comrades Association","Cumann Chomrádaithe an Airm","Ned Cronin","ACA","Blueshirts"]],
+      ["Arrow Cross Party - Hungarist Movement","tpmovements/hungarist-movement.html",["Arrow Cross Party","Hungarist Movement","Ferenc Szálasi","Nyilaskeresztes Párt","Hungarista Mozgalom","Szalasi","Hungarism"]],
+      ["Association \"Third Way\"","tpmovements/association-third-way.html",["Association \"Third Way\"","Stowarzyszenie \"Trzecia Droga\"","Filip Marcin Paluch"]],
+      ["Association for Tradition and Culture \"Niklot\"","tpmovements/association-for-tradition-and-culture-niklot.html",["Association for Tradition and Culture \"Niklot\"","Stowarzyszenie na rzecz Tradycji i Kultury „Niklot”","Tomasz Szczepański","Niklot"]],
+      ["Athens Autonomous","tpmovements/athens-autonomous.html",["Athens Autonomous","Αθήνα Αυτόνομη"]],
+      ["Authentic Party","tpmovements/authentic-party.html",["Authentic Party","Partido Auténtico","Ramón Grau","Carlos Prío Socarrás","PA"]],
+      ["Authentic Phalanx","tpmovements/authentic-phalanx.html",["Authentic Phalanx","Falange Auténtica","Antonio Pérez Bencomo","Falangism"]],
+      ["Balli Kombëtar","tpmovements/balli-kombetar.html",["Balli Kombëtar","National Front","Mid'hat Frashëri","Ali Këlcyra"]],
+      ["Black Front","tpmovements/black-front.html",["Black Front","Schwarze Front","Otto Strasser","Strasserism"]],
+      ["Black Lily","tpmovements/black-lily.html",["Black Lily","Lys Noir","Rodolphe Crevelle"]],
+      ["Bolivian Socialist Falange","tpmovements/falange-socialista-boliviana.html",["Bolivian Socialist Falange","Falange Socialista Boliviana","Falange","Óscar Únzaga de la Vega","Bolivia","FSB"]],
+      ["Brazilian Integralist Action","tpmovements/brazilian-integralist-action.html",["Brazilian Integralist Action","Ação Integralista Brasileira","Plínio Salgado","AIB","Brazilian Integralism"]],
+      ["Brazilian Labour Party","tpmovements/brazilian-labour-party.html",["Brazilian Labour Party","Partido Trabalhista Brasileiro","PTB","Getúlio Vargas","Getulism","Democratic Labour Party"]],
+      ["Breton National Party","tpmovements/breton-national-party.html",["Breton National Party","Strollad Broadel Breizh","Olier Mordrel","PNB"]],
+      ["British Union of Fascists","tpmovements/BUF.html",["British Union of Fascists","BUF","Oswald Mosley","Mosleyism","New Party","Union Movement"]],
+      ["Camp of Great Poland","tpmovements/camp-of-great-poland.html",["Camp of Great Poland","Obóz Wielkiej Polski","Roman Dmowski","OWP","Dmowskism"]],
+      ["Carlist Party","tpmovements/carlist-party.html",["Carlist Party","Partido Carlista","Carlos Hugo, Duke of Parma","Traditionalist Communion"]],
+      ["Carlist Party of Euskal Herria","tpmovements/euskadi-carlism.html",["Carlist Party of Euskal Herria","Euskalherriko Karlista Alderdia","EKA","Carlos Hugo, Duke of Parma","Basque Federalism"]],
+      ["Carpatho-Ruthenian Labour Party of Small Peasants and Landless","tpmovements/carpatho-ruthenian-labour-party-of-small-peasants-and-landless.html",["Carpatho-Ruthenian Labour Party of Small Peasants and Landless","Карпаторусская Трудовая Партия Малоземельных и Безземельных","Andrey Gagatko"]],
+      ["CasaPound","tpmovements/casapound.html",["CasaPound","CasaPound Italia","Gianluca Iannone","CPI"]],
+      ["Castilian Boards of Hispanic Action","tpmovements/castilian-boards-of-hispanic-action.html",["Castilian Boards of Hispanic Action","Juntas Castellanas de Actuación Hispánica","Onésimo Redondo","JCAH"]],
+      ["Catalan Patriotic Movement","tpmovements/catalan-patriotic-movement.html",["Catalan Patriotic Movement","Moviment Patriòtic Català","Carlos Francisoud"]],
+      ["Centre Party","tpmovements/centre-party.html",["Centre Party","Eric Campbell"]],
+      ["Christian Social Party","tpmovements/christian-social-party.html",["csp","dollfuss","christian social party","christlichsoziale partei","karl lueger","lueger"]],
+      ["Concordia Association of Manchukuo","tpmovements/concordia-association-of-manchukuo.html",["Concordia Association of Manchukuo","ᠮᠠᠨᠵᡠᡤᡠᡵᡠᠨᠰᡳᡝᡥᠣᡥᡠᡳ","Yamaguchi Juji","Ozawa Kaisaku","Kyōwakai"]],
+      ["Councils of National-Syndicalist Offensive","tpmovements/JONS.html",["JONS","jonsism","Onésimo Redondo","Ramiro Ledesma Ramos","National Syndicalist","JCAH","Falangism"]],
+      ["Cross of Fire","tpmovements/cross-of-fire.html",["Cross of Fire","Croix de Feu","François de La Rocque","CF"]],
+      ["Crusade of Romanianism","tpmovements/crusade-of-romanianism.html",["Crusade of Romanianism","Cruciada Românismului","Mihai Stelescu"]],
+      ["Czech National Social Party","tpmovements/czech-national-social-party.html",["Czech National Social Party","Česká Strana Národně Sociální","ČSNS","CSNS","Josef Klečák","Alois Simonides","Edvard Beneš"]],
+      ["Czech National Socialist Party","tpmovements/czech-national-socialist-party.html",["Czech National Socialist Party","Česká Strana Národně Socialistická","Jiří Stanislav"]],
+      ["Danish People's Party","tpmovements/DA.html",["Danish People's Party","Dansk Folkeparti","Victor Pürschel","Denmark","National Socialist Workers' Party of Denmark"]],
+      ["Democratic Alliance","tpmovements/democratic-alliance.html",["Democratic Alliance","Демократически Сговор","Aleksandar Tsankov","Naroden Sgovor"]],
+      ["Democratic Justice Party","tpmovements/democratic-justice-party.html",["Democratic Justice Party","민주정의당","Chun Doo-hwan","DJP"]],
+      ["Democratic Nationalist Party","tpmovements/democratic-nationalist-party.html",["Democratic Nationalist Party","Partidul Naționalist Democrat","PND","Nicolae Iorga","Moldavia","Alexandru C. Cuza"]],
+      ["Democratic Republican Party","tpmovements/democratic-republican-party.html",["Democratic Republican Party","민주공화당","Kim Jong-pil","DRP"]],
+      ["Ecuadorian Nationalist Revolutionary Action","tpmovements/ecuadorian-nationalist-revolutionary-action.html",["Ecuadorian Nationalist Revolutionary Action","Acción Revolucionaria Nacionalista Ecuatoriana","Vicente Haro"]],
+      ["Eternal Europe","tpmovements/eternal-europe.html",["Eternal Europe","Αιώνια Ευρώπη"]],
+      ["Ethnocacerist Movement","tpmovements/ethnocacerist-movement.html",["Ethnocacerist Movement","Movimiento Etnocacerista","Isaac Humala","Antauro Humala","Ollanta Humala","Ethnocacerism"]],
+      ["European Social Movement","tpmovements/european-social-movement.html",["European Social Movement","Europäische Soziale Bewegung","Per Engdahl","ESM"]],
+      ["Falanga","tpmovements/falanga.html",["Falanga","Bartosz Bekier"]],
+      ["Fatherland and Liberty Nationalist Front","tpmovements/fatherland-and-liberty-nationalist-front.html",["Fatherland and Liberty Nationalist Front","Frente Nacionalista Patria y Libertad","Pablo Rodríguez Grez","FNPL"]],
+      ["Fatherland Front","tpmovements/fatherland-front.html",["Fatherland Front","Engelbert Dollfuß","Engelbert Dollfuss","Austrofascism","Vaterländische Front","Dollfuss","Heimwehr"]],
+      ["Fatherland League","tpmovements/fatherland-league.html",["Fatherland League","Fedrelandslaget","Joakim Lehmkuhl","Fridtjof Nansen","Christian Michelsen"]],
+      ["Fatherland Socialist Party","tpmovements/fatherland-socialist-party.html",["Fatherland Socialist Party","Фыдыбӕстӕ","Vadim Baskayev"]],
+      ["Flemish National Union","tpmovements/flemish-national-union.html",["Flemish National Union","Vlaamsch Nationaal Verbond","Staf De Clercq","VNV"]],
+      ["Francist Movement","tpmovements/francist-movement.html",["Francist Movement","Mouvement Franciste","Marcel Bucard","Francism"]],
+      ["Freethinkers' Party","tpmovements/freethinkers-party.html",["Freethinkers' Party","Κόμμα των Ελευθεροφρόνων","Ioannis Metaxas","Metaxism"]],
+      ["French Action","tpmovements/action-francaise.html",["French Action","Action Française","Charles Maurras","Maurice Pujo","Henri Vaugeois","George de Villebois-Mareuil","Maurrassisme"]],
+      ["French Popular Party","tpmovements/french-popular-party.html",["French Popular Party","Parti Populaire Français","Jacques Doriot","Paul Marion","Henri Barbé","PPF","Doriotism"]],
+      ["French Renewal","tpmovements/french-renewal.html",["French Renewal","Renouveau Français","Thibaut de Chassey"]],
+      ["French Social Party","tpmovements/french-social-party.html",["French Social Party","Parti Social Français","François de La Rocque","PSF"]],
+      ["Front Line","tpmovements/front-line.html",["Front Line","Πρώτη Γραμμή","Konstantinos Plevris"]],
+      ["Front Party","tpmovements/front-party.html",["Front Party","Frontpartij","Adiel de Beuckelaere"]],
+      ["Futurist Political Party","tpmovements/futurist-political-party.html",["Futurist Political Party","Partito Politico Futurista","Filippo Tommaso Marinetti","Futurism"]],
+      ["Galician National-Popular Assembly","tpmovements/galician-national-popular-assembly.html",["Galician National-Popular Assembly","Asemblea Nacional-Popular Galega","AN-PG"]],
+      ["Galician National-Popular Bloc","tpmovements/galician-national-popular-bloc.html",["Galician National-Popular Bloc","Bloque Nacional-Popular Galego","BNPG"]],
+      ["Galician Nationalist Bloc","tpmovements/galician-nationalist-bloc.html",["Galician Nationalist Bloc","Bloque Nacionalista Galego","BNG"]],
+      ["Galician Nationalist Vanguard","tpmovements/galician-nationalist-vanguard.html",["Galician Nationalist Vanguard","Vangarda Nazonalista Galega","VNG"]],
+      ["Galician Workers' Front","tpmovements/galician-workers-front.html",["Galician Workers' Front","Fronte Obreira Galega","FOGA"]],
+      ["Galicianist Youth Federation","tpmovements/galicianist-youth-federation.html",["Galicianist Youth Federation","Federación de Mocedades Galeguistas","FMG"]],
+      ["Galiza Ceibe-National Liberation Organization","tpmovements/galiza-ceibe-national-liberation-organization.html",["Galiza Ceibe-National Liberation Organization","Galiza Ceibe-Organización de Liberación Nacional","Xosé Luís Méndez Ferrín","GC-OLN"]],
+      ["German National People's Party","tpmovements/german-national-peoples-party.html",["German National People's Party","Deutschnationale Volkspartei","Oskar Hergt","DNVP"]],
+      ["German Social Union","tpmovements/german-social-union.html",["German Social Union","Deutsch-Soziale Union","Otto Strasser","Strasserism","Black Front","DSU"]],
+      ["Golden Square","tpmovements/golden-square.html",["Golden Square","المربع الذهبي","Salah al-Din al-Sabbagh","Kamil Shabib","Fahmi Said","Mahmud Salman"]],
+      ["Guard of the National Conscience","tpmovements/guard-of-the-national-conscience.html",["Guard of the National Conscience","Garda Conștiinței Naționale","Constantin Pancu","GCN"]],
+      ["Hlinka's Slovak People's Party","tpmovements/HSLS.html",["Hlinka's Slovak People's Party","HSLS","SLS","Andrej Hlinka","Jozef Tiso","Hlinkova slovenská ľudová strana"]],
+      ["Home Guard","tpmovements/home-guard.html",["Home Guard","Heimwehr","Richard Steidle"]],
+      ["Identitarian Movement","tpmovements/identitarian-movement.html",["Identitarian Movement","Fabrice Robert","Guillaume Luyt","Philippe Vardon"]],
+      ["Imperial Rule Assistance Association","tpmovements/imperial-rule-assistance-association.html",["Imperial Rule Assistance Association","大政翼贊會","Fumimaro Konoe","IRAA","Taisei Yokusankai"]],
+      ["Independent Spanish Phalanx","tpmovements/independent-spanish-phalanx.html",["Independent Spanish Phalanx","Falange Española Independiente","FEI","Sigfredo Hillers de Luque","Norberto Pedro Pico Sanabria"]],
+      ["Independent Workers' Party (German Socialists)","tpmovements/UAP.html",["Independent Workers' Party","UAP","German Socialists","Strasserism","Neue Rechte","German Social Union","Unabhängige Arbeiter-Partei"]],
+      ["Iron Guard","tpmovements/iron-guard.html",["iron guard","legionarism","corneliu zelea codreanu","horia sima","codreanu","garda de fier"]],
+      ["Italian Fasces of Combat","tpmovements/italian-fasces-of-combat.html",["Italian Fasces of Combat","Fasci Italiani di Combattimento","Benito Mussolini","Giuseppe Ungaretti","Filippo Tommaso Marinetti","FIC","Mussolinism"]],
+      ["Italian Nationalist Association","tpmovements/italian-nationalist-association.html",["Italian Nationalist Association","Associazione Nazionalista Italiana","Enrico Corradini","ANI"]],
+      ["Italian Social Movement","tpmovements/italian-social-movement.html",["Italian Social Movement","Movimento Sociale Italiano","Giorgio Almirante","MSI","Almirantism"]],
+      ["Japan Socialist Party","tpmovements/japan-socialist-party.html",["Japan Socialist Party","日本社会党","JSP","Asanuma","Inejirō Asanuma","Tetsu Katayama","Right Socialist Party of Japan"]],
+      ["Jewish Socialist Workers Party","tpmovements/jewish-socialist-workers-party.html",["Jewish Socialist Workers Party","Социалистическая еврейская рабочая партия","Chaim Zhitlowsky","SERP"]],
+      ["Justicialist Party","tpmovements/justicialist-party.html",["justicialist party","partido justicialista","pj","peronism","perónism","peronist","juan perón","juan peron","eva perón","eva peron"]],
+      ["Kataeb Party - Lebanese Social Democratic Party","tpmovements/kataeb.html",["Kataeb Party","Lebanese Phalanx Party","Pinetree","Pierre Gemayel","Lebanon","Lebanese Social Democratic Party","حزب الكتائب اللبنانية - الحزب الديمقراطي الاجتماعي اللبناني"]],
+      ["Kodoha","tpmovements/kodoha.html",["Kodoha","皇道派","Sadao Araki","Kōdōha","Imperial Way Faction"]],
+      ["Kokumin Domei","tpmovements/kokumin-domei.html",["Kokumin Domei","国民同盟","Adachi Kenzō","Seigō Nakano","Akira Kazami","Kokumin Dōmei"]],
+      ["Kuomintang","tpmovements/kuomitang.html",["Kuomintang","中國國民黨","Chiang Kai-shek","KMT","Chiangism"]],
+      ["Kuomintang (Wang Jingwei)","tpmovements/left-kuomitang.html",["Kuomintang (Wang Jingwei)","國民黨（汪精衛）","Wang Jingwei","KMT"]],
+      ["Labour Party (Argentina)","tpmovements/labour-party-argentina.html",["Labour Party (Argentina)","Partido Laborista","Juan Perón","PL","Peronism"]],
+      ["Labourist Popular Socialist Party","tpmovements/labourist-popular-socialist-party.html",["Labourist Popular Socialist Party","Трудовая Народно Социалистическая Партия","Alexey Peshekhonov","Nikolai Annensky","Venedikt Miakotin","Trudoviks","NSP"]],
+      ["Lapua Movement","tpmovements/lapua-movement.html",["Lapua Movement","Lapuanliike","Vihtori Kosola","Iivari Koivisto","Vihtori Herttua","Lapua"]],
+      ["Le Faisceau","tpmovements/le-faisceau.html",["le faisceau","faisceau","georges valois","valois","the fasces","fasces"]],
+      ["Leagues of Revolutionary Action","tpmovements/leagues-of-revolutionary-action.html",["Leagues of Revolutionary Action","Fasci d'Azione Rivoluzionaria","Benito Mussolini","FAR"]],
+      ["Liberation Rally","tpmovements/liberation-rally.html",["Liberation Rally","هيئة التحرير","Gamal Abdel Nasser","Revolutionary Command Council","Nasserism"]],
+      ["Libyan Arab Socialist Union","tpmovements/libyan-arab-socialist-union.html",["Libyan Arab Socialist Union","الإتحاد الإشتراكي العربي الليبي","Muammar Gaddafi","ASU","Gaddafism"]],
+      ["Lithuanian Nationalist Union","tpmovements/lithuanian-nationalist-union.html",["Lithuanian Nationalist Union","Lietuvių Tautininkų Sąjunga","LTS","Antanas Smetona","Augustinas Voldemaras","Juozas Tumas-Vaižgantas"]],
+      ["Lusitanian Integralism","tpmovements/integralismo-lusitano.html",["Lusitanian Integralism","Integralismo Lusitano","José Hipólito Vaz Raposo","Luís de Almeida Braga","António de Sousa Sardinha","Alberto de Monsaraz","Francisco Rolão Preto","National Syndicalist Movement"]],
+      ["Mexican Democratic Party","tpmovements/mexican-democratic-party.html",["Mexican Democratic Party","Partido Demócrata Mexicano","Ignacio González Gollaz","PDM","Sinarchism"]],
+      ["Mladorossy","tpmovements/mladorossy.html",["Mladorossy","Младороссы","Alexander Kazembek","Young Russians"]],
+      ["Movement for the Grassroots","tpmovements/movement-for-the-grassroots.html",["Movement for the Grassroots","Movemento Pola Base"]],
+      ["Movement of Polish Nationalists Zadruga","tpmovements/zadruga.html",["Movement of Polish Nationalists Zadruga","Zadruga","Jan Stachniuk","Paganism","Niklot"]],
+      ["National Advance","tpmovements/national-advance.html",["National Advance","Avanzada Nacional","Pablo Rodríguez Grez","AN","Pinochetism"]],
+      ["National Agrarian Party","tpmovements/national-agrarian-party.html",["National Agrarian Party","Partidul Național Agrar","Octavian Goga","PNA"]],
+      ["National Alliance of Russian Solidarists","tpmovements/national-alliance-of-russian-solidarists.html",["National Alliance of Russian Solidarists","Народно-Трудовой Союз Российских Солидаристов","Duke Sergei of Leuchtenberg","NTS","Solidarism"]],
+      ["National Christian Defense League","tpmovements/national-christian-defense-league.html",["National Christian Defense League","Liga Apărării Național Creștine","A. C. Cuza","Corneliu Zelea Codreanu","Corneliu Șumuleanu","Ion Tarnoschi","Ion Zelea Codreanu","Nicolae Paulescu","LANC","Cuzism"]],
+      ["National Christian Party","tpmovements/national-christian-party.html",["National Christian Party","Partidul Național Creștin","Octavian Goga","Alexandru C. Cuza","PNC"]],
+      ["National Corps","tpmovements/national-corps.html",["National Corps","Національний Корпус","Andriy Biletsky"]],
+      ["National Democratic Party","tpmovements/national-democratic-party.html",["National Democratic Party","Stronnictwo Narodowo Demokratyczne","Roman Dmowski","Jan Ludwik Popławski","Zygmunt Balicki","SND","Endecja","Dmowskism"]],
+      ["National Distributist Party","tpmovements/national-distributist-party.html",["National Distributist Party","Fraser Hill"]],
+      ["National Fasces","tpmovements/national-fasces.html",["National Fasces","Fasci Nazionali","Cesare Forni"]],
+      ["National Fascist Community","tpmovements/national-fascist-community.html",["National Fascist Community","Národní Obec Fašistická","NOF","Radola Gajda","Gajdism","Zapadoslavia"]],
+      ["National Fascist Party","tpmovements/PNF.html",["National Fascist Party","Partito Nazionale Fascista","Benito Mussolini","PNF","Mussolinism"]],
+      ["National Fascist Party (Argentina)","tpmovements/national-fascist-party-argentina.html",["National Fascist Party (Argentina)","Partido Nacional Fascista","Ottavio Dinale","PNF"]],
+      ["National Fascist Union","tpmovements/national-fascist-union.html",["National Fascist Union","Unión Nacional Fascista","Nimio de Anquín","UNF"]],
+      ["National Federation of the Yellows of France","tpmovements/national-federation-of-the-yellows-of-france.html",["National Federation of the Yellows of France","Fédération nationale des Jaunes de France","Pierre Biétry"]],
+      ["National Front (Italy)","tpmovements/national-front-italy.html",["National Front (Italy)","Fronte Nazionale","Junio Valerio Borghese","FN"]],
+      ["National Front (Switzerland)","tpmovements/national-front-switzerland.html",["National Front (Switzerland)","Nationale Front","Hans Vonwyl","Ernst Biedermann","Robert Tobler","NF"]],
+      ["National Gathering","tpmovements/nasjonal-samling.html",["National Gathering","Nasjonal Samling","Vidkun Quisling","Quisling","Norway","Nordisk Folkereisning"]],
+      ["National Guilds League","tpmovements/national-guilds-league.html",["National Guilds League","G. D. H. Cole"]],
+      ["National League","tpmovements/national-league.html",["National League","Liga Narodowa","Roman Dmowski","Jan Ludwik Popławski","Zygmunt Balicki","LN"]],
+      ["National League of Sweden","tpmovements/national-league-of-sweden.html",["National League of Sweden","Sveriges Nationella Förbund","Archibald Douglas","Rickman von der Lancken","SNF"]],
+      ["National Party","tpmovements/national-party.html",["National Party","Stronnictwo Narodowe","Endencja","Obóz Wielkiej Polski","Roman Dmowski","Tadeusz Bielecki"]],
+      ["National Party - Greeks","tpmovements/national-party-greeks.html",["National Party - Greeks","Εθνικό Κόμμα – Έλληνες","Ilias Kasidiaris"]],
+      ["National Party \"Fatherland\"","tpmovements/national-party-fatherland.html",["National Party \"Fatherland\"","Stronnictwo Narodowe „Ojczyzna”","Bogusław Rybicki","Bogusław Jeznach","SN"]],
+      ["National Party (1989)","tpmovements/national-party-1989.html",["National Party (1989)","Stronnictwo Narodowe (1989)","Jan Ostoja Matłachowski","SN"]],
+      ["National Party of Europe","tpmovements/national-party-of-europe.html",["National Party of Europe","Oswald Mosley","NPE","Mosleyism"]],
+      ["National Political Movement \"Sacred Band\"","tpmovements/national-political-movement-sacred-band.html",["National Political Movement \"Sacred Band\"","Εθνικό Πολιτικό Κίνημα Ιερός Λόχος"]],
+      ["National Political Union","tpmovements/national-political-union.html",["National Political Union","Εθνική Πολιτική Ένωσις","Georgios Papadopoulos"]],
+      ["National Popular Rally","tpmovements/national-popular-rally.html",["National Popular Rally","Rassemblement National Populaire","Marcel Déat","RNP","Neosocialism"]],
+      ["National Radical Camp","tpmovements/onr.html",["onr","national radical camp","rnr","mosdorf","piasecki","rossman","obóz narodowo radykalny"]],
+      ["National Radical Camp 'ABC'","tpmovements/onr-abc.html",["ONR","ABC","Rossman","National Radical Camp ABC","Henryk Rossman","Obóz Narodowo Radykalny"]],
+      ["National Radical Camp (1993)","tpmovements/national-radical-camp-1993.html",["National Radical Camp (1993)","Obóz Narodowo Radykalny (1993)","Artur Gawroński","ONR"]],
+      ["National Radical Movement 'Falanga'","tpmovements/onr-falanga.html",["ONR","Falanga","Bolesław Piasecki","National Radical Movement","RNR-Falanga","Obóz Narodowo Radykalny"]],
+      ["National Radical Movement for Renewal","tpmovements/national-radical-movement-for-renewal.html",["National Radical Movement for Renewal","Narodowo Radykalny Ruch Uzdrowienia","Józef Kowal-Lipiński","NRRU"]],
+      ["National Radical Party","tpmovements/national-radical-party.html",["National Radical Party","Nemzeti Radikális Párt","Endre Bajcsy-Zsilinszky"]],
+      ["National Rebirth of Poland","tpmovements/national-rebirth-of-poland.html",["National Rebirth of Poland","Narodowe Odrodzenie Polski","Bogdan Byrzykowski","NOP"]],
+      ["National Renaissance Front","tpmovements/national-renaissance-front.html",["National Renaissance Front","Frontul Renașterii Naționale","Carol II of Romania","FRN"]],
+      ["National Social Movement","tpmovements/national-social-movement.html",["National Social Movement","Народно Социално Движение","Aleksandar Tsankov","NSD","Tsankovism"]],
+      ["National Socialist German Workers' Party","tpmovements/national-socialist-german-workers-party.html",["National Socialist German Workers' Party","Nationalsozialistische Deutsche Arbeiterpartei","Anton Drexler","Dietrich Eckart","Gottfried Feder","Karl Harrer","NSDAP","Hitlerism"]],
+      ["National Socialist Movement in the Netherlands","tpmovements/national-socialist-movement-in-the-netherlands.html",["National Socialist Movement in the Netherlands","Nationaal Socialistische Beweging in Nederland","Anton Mussert","Cornelis van Geelkerken","NSB","Mussertism"]],
+      ["National Socialist Movement of Chile","tpmovements/national-socialist-movement-of-chile.html",["National Socialist Movement of Chile","Movimiento Nacional Socialista de Chile","Jorge González von Marées","Carlos Keller","Francisco Javier Díaz Valderrama","MNS","Nacismo"]],
+      ["National Socialist Union of Finland","tpmovements/national-socialist-union-of-finland.html",["National Socialist Union of Finland","Suomen Kansallissosialistinen Liitto","Yrjö Oskar Ruutu","SKSL"]],
+      ["National Socialist Workers' Party","tpmovements/NSPR.html",["National Socialist Workers' Party","NSPR","Wacław Kozielski","Józef Grałła","Narodowo Socjalistyczna Partia Robotnicza","NatSoc"]],
+      ["National Socialists - Left of the 21st Century","tpmovements/national-socialists-left-of-the-21st-century.html",["National Socialists - Left of the 21st Century","Národní Socialisté – Levice 21. Století","Jiří Paroubek"]],
+      ["National Synarchist Union","tpmovements/national-synarchist-union.html",["National Synarchist Union","Unión Nacional Sinarquista","José Antonio Urquiza","UNS","Sinarchism"]],
+      ["National Syndicalist Movement","tpmovements/national-syndicalist-movement.html",["National Syndicalist Movement","Movimento Nacional Sindicalista","Francisco Rolão Preto","MNS"]],
+      ["National Union (Portugal)","tpmovements/national-union-portugal.html",["National Union (Portugal)","União Nacional","António de Oliveira Salazar","UN","Salazarism"]],
+      ["National Union (United Arab Republic)","tpmovements/national-union-united-arab-republic.html",["National Union (United Arab Republic)","الاتحاد القومي","Gamal Abdel Nasser","NU","Nasserism"]],
+      ["National Union for Social Justice","tpmovements/NUSJ.html",["National Union for Social Justice","NUSJ","Charles Edward Coughlin","Coughlin","Father Coughlin","Catholicism","Distributism"]],
+      ["National Union of Greece","tpmovements/national-union-of-greece.html",["National Union of Greece","Εθνική Ένωσις Ελλάδος","Georgios Kosmidis","EEE"]],
+      ["National Workers' Party","tpmovements/national-workers-party.html",["National Workers' Party","Narodowa Partia Robotnicza","Karol Popiel","Ludwik Waszkiewicz","Adam Chądzyński","NPR"]],
+      ["Nationalist Front of Mexico","tpmovements/nationalist-front-of-mexico.html",["Nationalist Front of Mexico","Frente Nacionalista de México","Juan Carlos López Lee","FNM"]],
+      ["New Force","tpmovements/new-force.html",["New Force","Forza Nuova","Roberto Fiore","Massimo Morsello","FN"]],
+      ["New Galician Left","tpmovements/new-galician-left.html",["New Galician Left","Nova Esquerda Galega","NEG"]],
+      ["New Order (France)","tpmovements/new-order-france.html",["New Order (France)","Ordre Nouveau","Jean-François Galvaire"]],
+      ["New Order (Portugal)","tpmovements/new-order-portugal.html",["New Order (Portugal)","Ordem Nova","Gilberto Santos e Castro"]],
+      ["New Order Scholarship Center","tpmovements/new-order-scholarship-center.html",["New Order Scholarship Center","Centro Studi Ordine Nuovo","Pino Rauti","CSON","Rautism"]],
+      ["New Party","tpmovements/new-party.html",["New Party","Oswald Mosley","Mosleyism"]],
+      ["New Right Committee","tpmovements/new-right-committee.html",["New Right Committee","Jonathan Bowden","Troy Southgate","Jonothon Boulter"]],
+      ["New Swedish Movement","tpmovements/new-swedish-movement.html",["New Swedish Movement","Nysvenska Rörelsen","Per Engdahl","NSR"]],
+      ["Occident","tpmovements/occident.html",["Occident","Pierre Sidos"]],
+      ["Organisation of Yugoslav Nationalists","tpmovements/organisation-of-yugoslav-nationalists.html",["Organisation of Yugoslav Nationalists","Organizacija Jugoslavenskih Nacionalista","Niko Bartulović","Ljubo Leontić","Milan Pribićević","ORJUNA"]],
+      ["Pan-Iranist Party","tpmovements/pan-iranist-party.html",["Pan-Iranist Party","حزب پان‌ایرانیست","Mohsen Pezeshkpour","Dariush Forouhar","Pan-Iranism"]],
+      ["Party of National Socialists","tpmovements/party-of-national-socialists.html",["Party of National Socialists","Partia Narodowych Socjalistów","Kazimierz Dagnan","PNS"]],
+      ["Party of National Unity","tpmovements/party-of-national-unity.html",["Party of National Unity","Strana Národní Jednoty","Rudolf Beran","Karel Kramář","Radola Gajda"]],
+      ["Party of Popular Representation","tpmovements/party-of-popular-representation.html",["Party of Popular Representation","Partido de Representação Popular","Plínio Salgado","PRP","Brazilian Integralism"]],
+      ["Party of the Cuban People - Orthodox","tpmovements/party-of-the-cuban-people-orthodox.html",["Party of the Cuban People - Orthodox","Partido del Pueblo Cubano - Ortodoxos","Eduardo Chibás","Emilio Ochoa"]],
+      ["Party of the Iranian Nation","tpmovements/party-of-the-iranian-nation.html",["Party of the Iranian Nation","حزب ملت ایران","Dariush Forouhar"]],
+      ["Patriotic Alliance","tpmovements/patriotic-alliance.html",["Patriotic Alliance","Πατριωτική Συμμαχία","Dimitrios Zaphiropoulos"]],
+      ["Patriotic People's Movement","tpmovements/patriotic-peoples-movement.html",["Patriotic People's Movement","Isänmaallinen Kansanliike","Erkki Räikkönen","Vilho Annala","Bruno Salmiala","Herman Gummerus","IKL"]],
+      ["Patriotic People's Movement (1993)","tpmovements/patriotic-peoples-movement-1993.html",["Patriotic People's Movement (1993)","Isänmaallinen Kansallis-Liitto","Matti Järviharju","IKL"]],
+      ["People's Socialist Party","tpmovements/peoples-socialist-party.html",["People's Socialist Party","Narodno Socialistična Stranka","Anton Pesek","NSS"]],
+      ["Pillar of the Nation Society","tpmovements/pillar-of-the-nation-society.html",["Pillar of the Nation Society","国柱会","Tanaka Chigaku","Kokuchūkai","Nichirenism"]],
+      ["Political Circle \"Zveno\"","tpmovements/zveno.html",["zveno","political circle zveno","kimon georgiev","damyan velchev","dimo kazasov","people's union zveno"]],
+      ["Popular Association - Golden Dawn","tpmovements/popular-association-golden-dawn.html",["Popular Association - Golden Dawn","Λαϊκός Σύνδεσμος – Χρυσή Αυγή","Nikolaos Michaloliakos","XA","Golden Dawn"]],
+      ["Popular Force Party","tpmovements/popular-force-party.html",["Popular Force Party","Partido Fuerza Popular","Gildardo González Sánchez","Jesús A. Castro","PFP"]],
+      ["Popular Freedom Alliance","tpmovements/popular-freedom-alliance.html",["Popular Freedom Alliance","Alianza Popular Libertadora","Supporters of Carlos Ibáñez del Campo","APL","Ibañism"]],
+      ["Popular National Union","tpmovements/popular-national-union.html",["Popular National Union","Związek Ludowo Narodowy","Roman Dmowski","Stanisław Grabski","ZLN"]],
+      ["Popular Socialist Vanguard","tpmovements/popular-socialist-vanguard.html",["Popular Socialist Vanguard","Vanguardia Popular Socialista","Jorge González von Marées","VPS","Ibañism"]],
+      ["Portuguese Socialist Party","tpmovements/portuguese-socialist-party.html",["Portuguese Socialist Party","Partido Socialista Português","Azedo Gneco","PSP"]],
+      ["Proudhon Circle","tpmovements/proudhon-circle.html",["Proudhon Circle","Cercle Proudhon","Georges Valois","Édouard Berth"]],
+      ["Ragnarok Circle","tpmovements/ragnarok-circle.html",["Ragnarok Circle"]],
+      ["Red Banner","tpmovements/red-banner.html",["Red Banner","Guión Rojo","Juan Natalicio González"]],
+      ["Renewal-Nationalist Brotherhood","tpmovements/renewal-nationalist-brotherhood.html",["Renewal-Nationalist Brotherhood","Anova-Irmandade Nacionalista","Anova"]],
+      ["Republican Fascist Party","tpmovements/republican-fascist-party.html",["Republican Fascist Party","Partito Fascista Repubblicano","Benito Mussolini","PFR","Mussolinism"]],
+      ["Republican Syndicalist Party","tpmovements/republican-syndicalist-party.html",["Republican Syndicalist Party","Parti Républicain Syndicaliste","Georges Valois"]],
+      ["Research and Study Group for European Civilization (GRECE)","tpmovements/research-and-study-group-for-european-civilization-grece.html",["Research and Study Group for European Civilization (GRECE)","Groupement de Recherche et d'Études pour la Civilisation Européenne","Alain de Benoist","Dominique Venner","Giorgio Locchi","Maurice Rollet","Pierre Vial","Jean-Claude Valla","and 34 others","GRECE","Nouvelle Droite"]],
+      ["Revolutionary Mexicanist Action","tpmovements/revolutionary-mexicanist-action.html",["Revolutionary Mexicanist Action","Acción Revolucionaria Mexicanista","Nicolás Rodríguez Carrasco","ARM","Gold Shirts","Camisas Doradas"]],
+      ["Revolutionary National Syndicalist Movement","tpmovements/revolutionary-national-syndicalist-movement.html",["Revolutionary National Syndicalist Movement","Movimiento Revolucionario Nacional Sindicalista","Ramón Callís Arrigorriaga","Osvaldo Lira","MRNS"]],
+      ["Rexist Party","tpmovements/rexist-party.html",["Rexist Party","Parti Rexiste","Léon Degrelle","Rex","Rexism"]],
+      ["Romanian Front","tpmovements/romanian-front.html",["Romanian Front","Frontul Românesc","Alexandru Vaida-Voevod","FR"]],
+      ["Ruthenian National Autonomous Party","tpmovements/ruthenian-national-autonomous-party.html",["Ruthenian National Autonomous Party","Руська Національно-Автономна Партія","Stefan Fentsyk"]],
+      ["Scottish Democratic Fascist Party","tpmovements/SDFP.html",["SDFP","Scottish Democratic Fascist Party","William Weir Gilmour","Hume Sleigh","Scotland"]],
+      ["Self-Defence of the Republic of Poland","tpmovements/samoobrona.html",["Self-Defence of the Republic of Poland","Samoobrona Rzeczpospolitej Polskiej","SRP","Andrzej Lepper","Lepper"]],
+      ["Socialist Party of France - Jean Jaurès Union","tpmovements/jean-jaurès-union.html",["Socialist Party of France - Jean Jaurès Union","Jean Jaurès","Marcel Déat","Paul Ramadier","Adrien Marquet","Neosocialism"]],
+      ["Socialist Peasants' Party","tpmovements/socialist-peasants-party.html",["Socialist Peasants' Party","Partidul Socialist Țărănesc","Mihai Ralea","PSȚ"]],
+      ["Socialist Republican Union","tpmovements/socialist-republican-union.html",["Socialist Republican Union","Union Socialiste Républicaine","Marcel Déat"]],
+      ["Spanish Falange of the CNSO (1976)","tpmovements/spanish-falange-of-the-cnso-1976.html",["Spanish Falange of the CNSO (1976)","Falange Española de las JONS (1976)","Raimundo Fernández-Cuesta","FE-JONS"]],
+      ["Spanish Phalanx","tpmovements/falangaesp.html",["JAPDR","Falange Española","Spanish Phalanx","José Antonio Primo de Rivera","Jose Antonio Primo de Rivera","Primo de Rivera","Falangism","Alfonso García Valdecasas","Julio Ruiz de Alda"]],
+      ["Spanish Phalanx of the CNSO","tpmovements/spanish-phalanx-of-the-cnso.html",["Spanish Phalanx of the CNSO","Falange Española de las Juntas de Ofensiva Nacional Sindicalista","José Antonio Primo de Rivera","Ramiro Ledesma","Onésimo Redondo","FE de las JONS","Falangism"]],
+      ["Spanish Phalanx of the CNSO (Authentic)","tpmovements/spanish-phalanx-of-the-cnso-authentic.html",["Spanish Phalanx of the CNSO (Authentic)","Falange Española de las JONS (Auténtica)","Narciso Perales","Pedro Conde Soladana","Enrique Antigüedad","FE-JONS(A)"]],
+      ["Stormtroopers","tpmovements/stormtroopers.html",["Stormtroopers","Szturmowcy","Grzegorz Ćwik"]],
+      ["Swedish Socialist Gathering","tpmovements/SSS.html",["SSS","Lindholm","Swedish Socialist Gathering","Sven Olov Lindholm","Svensk Socialistisk Samling","SNSP"]],
+      ["Syrian Social Nationalist Party","tpmovements/syrian-social-nationalist-party.html",["Syrian Social Nationalist Party","الحزب السوري القومي الاجتماعي","Antoun Saadeh","SSNP","Saadism"]],
+      ["Syrian Social Nationalist Party - Intifada Wing","tpmovements/syrian-social-nationalist-party-intifada-wing.html",["Syrian Social Nationalist Party - Intifada Wing","الحزب السوري القومي الاجتماعي – جناح الانتفاضة","George Abd al-Masih","SSNP"]],
+      ["Tacuara Nationalist Movement","tpmovements/tacuara-nationalist-movement.html",["Tacuara Nationalist Movement","Movimiento Nacionalista Tacuara","José Joe Baxter","Alberto Ezcurra Uriburu","Eduardo Rosa","Óscar Denovi","MNT"]],
+      ["Tatenokai (Shield Society)","tpmovements/tatenokai-shield-society.html",["Tatenokai (Shield Society)","楯の会","Yukio Mishima","Shield Society"]],
+      ["The French Work","tpmovements/the-french-work.html",["The French Work","L'Œuvre Française","Pierre Sidos"]],
+      ["The Identitarians (Identitarian Bloc)","tpmovements/the-identitarians-identitarian-bloc.html",["The Identitarians (Identitarian Bloc)","Les Identitaires (Bloc identitaire)","Fabrice Robert","Guillaume Luyt","Philippe Vardon"]],
+      ["The National Legion","tpmovements/DNL.html",["The National Legion","Den Nasjonale Legion","National Legion","Nasjonale Legion","Karl Meyer"]],
+      ["The Phalanx","tpmovements/the-phalanx.html",["The Phalanx","La Falange","Gustavo Morales","FE"]],
+      ["Third Position","tpmovements/third-position.html",["Third Position","Terza Posizione","Giuseppe Dimitri","Roberto Fiore","Gabriele Adinolfi","TP"]],
+      ["Thunder Cross","tpmovements/thunder-cross.html",["Thunder Cross","Pērkonkrusts","Gustavs Celmiņš"]],
+      ["Tohokai","tpmovements/tohokai.html",["Tohokai","東方会","Seigō Nakano","Tōhōkai"]],
+      ["Traditionalist Spanish Phalanx","tpmovements/traditionalist-spanish-phalanx.html",["Traditionalist Spanish Phalanx","Falange Española Tradicionalista y de las JONS","Francisco Franco","FET y de las JONS","Francoism"]],
+      ["Tricolour Flame","tpmovements/tricolour-flame.html",["Tricolour Flame","Fiamma Tricolore","Pino Rauti","MSFT","Rautism"]],
+      ["Ukrainian National Party","tpmovements/ukrainian-national-party.html",["Ukrainian National Party","Українська Національна Партія","Volodymyr Zalozetsky-Sas","UNP"]],
+      ["Union for the Defense of Tradesmen and Artisans","tpmovements/UDCA.html",["Union for the Defense of Tradesmen and Artisans","Union de Défense des Commerçants et Artisans","Pierre Poujade","Poujadism"]],
+      ["Union Movement","tpmovements/union-movement.html",["Union Movement","Oswald Mosley","UM","Mosleyism"]],
+      ["Union of Bulgarian National Legions","tpmovements/union-of-bulgarian-national-legions.html",["Union of Bulgarian National Legions","Съюз на Българските Национални Легиони","Hristo Lukov","SBNL"]],
+      ["Union of Dutch National Solidarists","tpmovements/union-of-dutch-national-solidarists.html",["Union of Dutch National Solidarists","Verbond van Dietsche Nationaal Solidaristen","Joris Van Severen","Verdinaso"]],
+      ["Union of Participants in the Estonian War of Independence","tpmovements/VAPS.html",["Union of Participants in the Estonian War of Independence","VAPS","vapsid","Andres Larka","Artur Sirk","Eesti Vabadussõjalaste Liit"]],
+      ["Union Party","tpmovements/union-party.html",["Union Party","William Lemke","Francis Townsend","Charles Coughlin","Gerald L. K. Smith","Coughlinism"]],
+      ["United Jewish Socialist Workers Party","tpmovements/united-jewish-socialist-workers-party.html",["United Jewish Socialist Workers Party","פֿאַראײניקטע ייִדישע סאָציאַליסטישע אַרבעטער־פּאַרטיי","Chaim Zhitlowsky","Fareynikte"]],
+      ["United National Independence Party","tpmovements/UNIP.html",["United National Independence Party","UNIP","Mainza Chona","Trevor Mwamba","Protestant","Zambia","Kenneth Kaunda"]],
+      ["Unity Party","tpmovements/unity-party.html",["Unity Party","Egységes Párt","István Bethlen"]],
+      ["Ustashe - Croatian Revolutionary Movement","tpmovements/ustase.html",["Ustashe - Croatian Revolutionary Movement","Ustaša – Hrvatski Revolucionarni Pokret","Ustase","Ustasa","Croatian Socialism","Ante Pavelić"]],
+      ["Valencian Regional Right","tpmovements/valencian-regional-right.html",["Valencian Regional Right","Derecha Regional Valenciana","José Duato Chapa","Manuel Simó Marín","Ignasi Villalonga","DRV"]],
+      ["Young Egypt Party","tpmovements/young-egypt-party.html",["Young Egypt Party","حزب مصر الفتاة","Ahmed Hussein","Fathi Radwan"]],
+      ["Young Nation","tpmovements/young-nation.html",["Young Nation","Jeune Nation","Pierre Sidos"]],
+      ["Young Patriots","tpmovements/young-patriots.html",["Young Patriots","Jeunesses Patriotes","Pierre-Charles Taittinger"]],
+      ["Yugoslav National Movement","tpmovements/zbor.html",["ZBOR","Yugoslav National Movement","Dimitrije Ljotić","Yugoslavia","Ljotić","Југословенски Народни Покрет"]],
+      ["Yugoslav Radical Union","tpmovements/yugoslav-radical-union.html",["Yugoslav Radical Union","Југословенска Радикална Заједница","Milan Stojadinović","JRZ"]],
+      ["Zikist Movement","tpmovements/zikist-movement.html",["Zikist Movement","Kolawole Balogun","M.C.K. Ajuluchukwu","Abiodun Aloba","Nduka Eze","Zikism"]]
+    ],
+    "Associated Movements": [
+      ["Absolute Monarchism","miscmovements/absolute-monarchism.html",["Absolute Monarchism","Jean Bodin","Thomas Hobbes"]],
+      ["Americanism","miscmovements/americanism.html",["Americanism","John Witherspoon"]],
+      ["British Fascists (British Fascisti)","miscmovements/british-fascists-british-fascisti.html",["British Fascists (British Fascisti)","British Fascisti","Rotha Lintorn-Orman","BF"]],
+      ["Bukharinism","miscmovements/bukharinism.html",["Bukharinism","Бухаринизм","Nikolai Ivanovich Bukharin"]],
+      ["Chavismo","miscmovements/chavismo.html",["Chavismo","Hugo Chávez","Nicolás Maduro"]],
+      ["Dirigisme","miscmovements/dirigisme.html",["Dirigisme","Jean-Baptiste Colbert","Charles de Gaulle"]],
+      ["Endocommunism","miscmovements/endocommunism.html",["Endocommunism","Endokomuna","Mieczysław Moczar","Grzegorz Korczyński","Moczarism"]],
+      ["Eurasianism","miscmovements/eurasianism.html",["Eurasianism","Евразийство","Aleksandr Dugin","Duginism"]],
+      ["Franco Freda Thought","miscmovements/franco-freda-thought.html",["Franco Freda Thought","Franco Freda"]],
+      ["Francoism","miscmovements/francoism.html",["Francoism","Franquismo","Francisco Franco"]],
+      ["Gaullism","miscmovements/gaullism.html",["Gaullism","Charles de Gaulle"]],
+      ["Golden Dawn","miscmovements/golden-dawn.html",["Golden Dawn","Χρυσή Αυγή","Nikolaos Michaloliakos"]],
+      ["Green Armies","miscmovements/green-armies.html",["Green Armies","Alexander Antonov","Nykyfor Hryhoriv"]],
+      ["Guevarism","miscmovements/guevarism.html",["Guevarism","Guevarismo","Che Guevara"]],
+      ["Hindutva","miscmovements/hindutva.html",["Hindutva","हिन्दुत्व","Vinayak Damodar Savarkar"]],
+      ["Ion Dragoumis Thought","miscmovements/ion-dragoumis-thought.html",["Ion Dragoumis Thought","Ion Dragoumis"]],
+      ["Jucheism","miscmovements/jucheism.html",["Jucheism","주체사상","Kim Il Sung","Juche","Kimilsungism"]],
+      ["Kahanism","miscmovements/kahanism.html",["Kahanism","כהניזם","Meir Kahane","Kach"]],
+      ["Kemalism","miscmovements/kemalism.html",["Kemalism","Kemalizm","Mustafa Kemal Atatürk","Atatürkism"]],
+      ["Khomeinism","miscmovements/khomeinism.html",["Khomeinism","خمینی‌گرایی","Ruhollah Khomeini"]],
+      ["Komfut","miscmovements/komfut.html",["Komfut","Комфут","Vladimir Mayakovsky","Communist Futurism"]],
+      ["Lehi","miscmovements/lehi.html",["Lehi","לח\"י","Avraham Stern","Stern Gang"]],
+      ["Limonovism","miscmovements/limonovism.html",["Limonovism","Лимоновщина","Eduard Limonov","National Bolshevism"]],
+      ["Longism","miscmovements/longism.html",["Longism","Huey Pierce Long Jr."]],
+      ["MAGA","miscmovements/maga.html",["MAGA","Make America Great Again","Donald Trump","Trumpism"]],
+      ["Maoism","miscmovements/maoism.html",["Maoism","毛泽东思想","Mao Zedong","Mao Zedong Thought"]],
+      ["Michael Koth Thought","miscmovements/michael-koth-thought.html",["Michael Koth Thought","Michael Koth"]],
+      ["Mutualism","miscmovements/mutualism.html",["Mutualism","Pierre-Joseph Proudhon"]],
+      ["National Bolshevism","miscmovements/national-bolshevism.html",["National Bolshevism","Nationalbolschewismus","Ernst Niekisch","Karl Otto Paetel","Nazbol"]],
+      ["National Communism","miscmovements/national-communism.html",["National Communism","Serhii Mazlakh","Vasyl' Shakhrai"]],
+      ["Nazism","miscmovements/nazism.html",["Nazism","Nationalsozialismus","Adolf Hitler","Anton Drexler","Hitlerism","National Socialism"]],
+      ["Organization of Ukrainian Nationalists","miscmovements/organization-of-ukrainian-nationalists.html",["Organization of Ukrainian Nationalists","Організація Українських Націоналістів","Yevhen Konovalets","Stepan Bandera","Andriy Melnyk","OUN","Banderism"]],
+      ["Paetelism","miscmovements/paetelism.html",["Paetelism","Karl Otto Paetel"]],
+      ["Patriot Front","miscmovements/patriot-front.html",["Patriot Front","Thomas Rousseau"]],
+      ["Patriotic Union","miscmovements/patriotic-union.html",["Patriotic Union","Unión Patriótica","Miguel Primo de Rivera","UP"]],
+      ["Piłsudskism","miscmovements/pilsudskism.html",["Piłsudskism","Piłsudczyzna","Józef Piłsudski","Sanacja"]],
+      ["Pinochetism","miscmovements/pinochetism.html",["Pinochetism","Augusto Pinochet"]],
+      ["Putinism","miscmovements/putinism.html",["Putinism","Vladimir Putin"]],
+      ["Red Fascism","miscmovements/red-fascism.html",["Red Fascism","Otto Rühle","Wilhelm Reich"]],
+      ["Sankarism","miscmovements/sankarism.html",["Sankarism","Sankarisme","Thomas Sankara"]],
+      ["Scottish Protestant League","miscmovements/scottish-protestant-league.html",["Scottish Protestant League","Alexander Ratcliffe","SPL"]],
+      ["Stalinism","miscmovements/stalinism.html",["Stalinism","Сталинизм","Joseph Stalin"]],
+      ["State Capitalism","miscmovements/state-capitalism.html",["State Capitalism","Johan van Oldenbarnevelt"]],
+      ["Titoism","miscmovements/titoism.html",["Titoism","Titoizam","Josip Broz Tito"]],
+      ["Traditionalist Communion","miscmovements/traditionalist-communion.html",["Traditionalist Communion","Comunión Tradicionalista","Manuel Fal Conde","CT","Carlism"]],
+      ["Tseghakronism","miscmovements/tseghakronism.html",["Tseghakronism","Ցեղակրոն","Garegin Nzhdeh","Nzhdehism"]],
+      ["Ulmanism","miscmovements/ulmanism.html",["Ulmanism","Kārlis Ulmanis"]],
+      ["White Movement","miscmovements/white-movement.html",["White Movement","Белое движение","Alexander Kolchak"]],
+      ["White Swastika Patriots","miscmovements/white-swastika-patriots.html",["White Swastika Patriots","Altankhuugiin Ariunbold"]],
+      ["Yockeyism","miscmovements/yockeyism.html",["Yockeyism","Francis Parker Yockey"]]
+    ],
+    "Ideologies": [
+      ["Agrarian Socialism","tpideologies/agrarian-socialism.html",["Agrarian Socialism"]],
+      ["Arab Socialism","tpideologies/arab-socialism.html",["Arab Socialism","الاشتراكية العربية"]],
+      ["Ba'athism","tpideologies/baathism.html",["Ba'athism","البعثية","Baathism","Michel Aflaq"]],
+      ["Big Tent","tpideologies/big-tent.html",["Big Tent","Catch-all"]],
+      ["Brazilian Integralism","tpideologies/brazilian-integralism.html",["Brazilian Integralism","Integralismo","Plínio Salgado"]],
+      ["Catholic Integralism","tpideologies/catholic-integralism.html",["Catholic Integralism","Integralism"]],
+      ["Christian Corporatism","tpideologies/christian-corporatism.html",["Christian Corporatism"]],
+      ["Christian Socialism","tpideologies/christian-socialism.html",["Christian Socialism"]],
+      ["Corporatism","tpideologies/corporatism.html",["Corporatism","Corporativism"]],
+      ["Croatian Socialism","tpideologies/croatian-socialism.html",["Croatian Socialism","Hrvatski socijalizam"]],
+      ["Distributism","tpideologies/distributism.html",["Distributism","G. K. Chesterton","Hilaire Belloc"]],
+      ["Falangism","tpideologies/falangism.html",["Falangism","Falangismo","José Antonio Primo de Rivera"]],
+      ["Fascism","tpideologies/fascism.html",["Fascism","Fascismo","Benito Mussolini"]],
+      ["Fiumanism","tpideologies/fiumanism.html",["Fiumanism","Fiumanesimo","Gabriele D'Annunzio"]],
+      ["Georgism","tpideologies/georgism.html",["Georgism","Henry George"]],
+      ["Getulism","tpideologies/getulism.html",["Getulism","Getulismo","Getúlio Vargas"]],
+      ["Guild Socialism","tpideologies/guild-socialism.html",["Guild Socialism","G. D. H. Cole"]],
+      ["Ivan Ilyin Thought","tpideologies/ivan-ilyin-thought.html",["Ivan Ilyin Thought","Иван Ильин"]],
+      ["Jonsism","tpideologies/jonsism.html",["Jonsism","JONS","Ramiro Ledesma Ramos"]],
+      ["Maurrassisme","tpideologies/maurrassisme.html",["Maurrassisme","Maurrassism","Charles Maurras"]],
+      ["Monarchism","tpideologies/monarchism.html",["Monarchism"]],
+      ["Nacionalismo","tpideologies/nacionalismo.html",["Nacionalismo"]],
+      ["Nasserism","tpideologies/nasserism.html",["Nasserism","الناصرية","Gamal Abdel Nasser"]],
+      ["National Democracy","tpideologies/national-democracy.html",["National Democracy","Endecja","Narodowa Demokracja"]],
+      ["National Solidarism","tpideologies/national-solidarism.html",["National Solidarism","Solidarism"]],
+      ["National Synarchism","tpideologies/national-synarchism.html",["National Synarchism","Sinarquismo","Sinarchism"]],
+      ["National Syndicalism","tpideologies/national-syndicalism.html",["National Syndicalism","Nacionalsindicalismo"]],
+      ["Neosocialism","tpideologies/neosocialism.html",["Neosocialism","Néo-socialisme","Marcel Déat"]],
+      ["Nichirenism","tpideologies/nichirenism.html",["Nichirenism","日蓮主義","Tanaka Chigaku"]],
+      ["Niekischism","tpideologies/niekischism.html",["Niekischism","Ernst Niekisch"]],
+      ["Nouvelle Droite","tpideologies/nouvelle-droite.html",["Nouvelle Droite","New Right","Alain de Benoist"]],
+      ["Para-Fascism","tpideologies/para-fascism.html",["Para-Fascism","Parafascism"]],
+      ["Perónism","tpideologies/peronism.html",["Perónism","Peronism","Peronismo","Juan Perón"]],
+      ["Phibunism","tpideologies/phibunism.html",["Phibunism","Plaek Phibunsongkhram"]],
+      ["Popular Socialism","tpideologies/popular-socialism.html",["Popular Socialism"]],
+      ["Pseudo-Fascism","tpideologies/pseudo-fascism.html",["Pseudo-Fascism"]],
+      ["Quasimism","tpideologies/quasimism.html",["Quasimism"]],
+      ["Rexism","tpideologies/rexism.html",["Rexism","Rex","Léon Degrelle"]],
+      ["Social Corporatism","tpideologies/social-corporatism.html",["Social Corporatism"]],
+      ["Social Nationalism","tpideologies/social-nationalism.html",["Social Nationalism"]],
+      ["Socialism","tpideologies/socialism.html",["Socialism"]],
+      ["Sosism","tpideologies/sosism.html",["Sosism"]],
+      ["Strasserism","tpideologies/strasserism.html",["Strasserism","Strasserismus","Otto Strasser"]],
+      ["Valoisism","tpideologies/valoisism.html",["Valoisism","Georges Valois"]],
+      ["Wang Jingwei Thought","tpideologies/wang-jingwei-thought.html",["Wang Jingwei Thought","汪精衛","Wang Jingwei"]],
+      ["Yellow Socialism","tpideologies/yellow-socialism.html",["Yellow Socialism","Socialisme jaune","Pierre Biétry"]]
+    ],
+    "Figures": [
+      ["A. K. Chesterton","people/a-k-chesterton.html",["A. K. Chesterton","Arthur Kenneth Chesterton"]],
+      ["Abas Ermenji","people/abas-ermenji.html",["Abas Ermenji","Balli Kombëtar"]],
+      ["Abdul-Karim Qasim","people/abdul-karim-qasim.html",["Abdul-Karim Qasim"]],
+      ["Adam Doboszyński","people/adam-doboszynski.html",["Adam Doboszyński","Camp of Great Poland","National Party"]],
+      ["Agustín Aznar Gerner","people/agustin-aznar-gerner.html",["Agustín Aznar Gerner"]],
+      ["Albert Viljam Hagelin","people/albert-viljam-hagelin.html",["Albert Viljam Hagelin"]],
+      ["Albert Wiesener","people/albert-wiesener.html",["Albert Wiesener"]],
+      ["Alberto Pasqualini","people/alberto-pasqualini.html",["Alberto Pasqualini"]],
+      ["Alceste De Ambris","people/alceste-de-ambris.html",["Alceste De Ambris"]],
+      ["Aleksandar Seitz","people/aleksandar-seitz.html",["Aleksandar Seitz"]],
+      ["Aleksandar Tsankov","people/aleksandar-tsankov.html",["Aleksandar Tsankov"]],
+      ["Alessandro Pavolini","people/alessandro-pavolini.html",["Alessandro Pavolini"]],
+      ["Alexander Kazembek","people/alexander-kazembek.html",["Alexander Kazembek"]],
+      ["Alexander Mach","people/alexander-mach.html",["Alexander Mach"]],
+      ["Alexander Raven Thomson","people/alexander-raven-thomson.html",["Alexander Raven Thomson"]],
+      ["Alexis Pelat","people/alexis-pelat.html",["Alexis Pelat"]],
+      ["Alf Whist","people/alf-whist.html",["Alf Whist"]],
+      ["Alfonso García-Valdecasas","people/alfonso-garcia-valdecasas.html",["Alfonso García-Valdecasas"]],
+      ["Alfredo Rocco","people/alfredo-rocco.html",["Alfredo Rocco"]],
+      ["Ali Këlcyra","people/ali-kelcyra.html",["Ali Këlcyra","Balli Kombëtar"]],
+      ["Anastasy Vonsiatsky","people/anastasy-vonsiatsky.html",["Anastasy Vonsiatsky","Anastasy Andreyevich Vonsiatsky","Russian Fascist Organization","All-Russian Fascist Organization"]],
+      ["André Rainsart","people/andre-rainsart.html",["André Rainsart"]],
+      ["Andrej Hlinka","people/andrej-hlinka.html",["Andrej Hlinka","Catholic People's Party","Slovak National Party","Hlinka's Slovak People's Party"]],
+      ["Andres Larka","people/andres-larka.html",["Andres Larka"]],
+      ["Andriy Biletsky","people/andriy-biletsky.html",["Andriy Biletsky"]],
+      ["Andrzej Lepper","people/andrzej-lepper.html",["Andrzej Lepper","Polish United Workers' Party","Self-Defence of the Republic of Poland"]],
+      ["Antanas Smetona","people/antanas-smetona.html",["Antanas Smetona"]],
+      ["Antauro Humala Tasso","people/antauro-humala-tasso.html",["Antauro Humala Tasso"]],
+      ["Ante Pavelić","people/ante-pavelic.html",["Ante Pavelić"]],
+      ["António de Oliveira Salazar","people/antonio-de-oliveira-salazar.html",["António de Oliveira Salazar","National Union"]],
+      ["Antoun Saadeh","people/antoun-saadeh.html",["Antoun Saadeh"]],
+      ["Armand Călinescu","people/armand-calinescu.html",["Armand Călinescu"]],
+      ["Artur Sirk","people/artur-sirk.html",["Artur Sirk"]],
+      ["Asen Kantardzhiev","people/asen-kantardzhiev.html",["Asen Kantardzhiev"]],
+      ["Augustinas Voldemaras","people/augustinas-voldemaras.html",["Augustinas Voldemaras"]],
+      ["Axel Heiberg Stang","people/axel-heiberg-stang.html",["Axel Heiberg Stang"]],
+      ["Béla Imrédy","people/bela-imredy.html",["Béla Imrédy","Unity Party","Party of Hungarian Renewal"]],
+      ["Benito Mussolini","people/benito-mussolini.html",["Benito Mussolini"]],
+      ["Bolesław Piasecki","people/bolesaw-piasecki.html",["Bolesław Piasecki","Camp of Great Poland","National Party","National Radical Camp"]],
+      ["Camille Laurens","people/camille-laurens.html",["Camille Laurens"]],
+      ["Carlos Francisoud Araguas","people/carlos-francisoud-araguas.html",["Carlos Francisoud Araguas"]],
+      ["Carlos Hugo, Duke of Parma","people/carlos-hugo-duke-of-parma.html",["Carlos Hugo, Duke of Parma"]],
+      ["Carlos Ibarguren","people/carlos-ibarguren.html",["Carlos Ibarguren"]],
+      ["Carlos Prío Socarrás","people/carlos-prio-socarras.html",["Carlos Prío Socarrás","Partido Auténtico"]],
+      ["Cesare Maria De Vecchi","people/cesare-maria-de-vecchi.html",["Cesare Maria De Vecchi"]],
+      ["Charles Edward Coughlin","people/charles-edward-coughlin.html",["Charles Edward Coughlin"]],
+      ["Charles Helou","people/charles-helou.html",["Charles Helou"]],
+      ["Charles Maurras","people/charles-maurras.html",["Charles Maurras","Charles-Marie-Photius Maurras","Ligue de la patrie française","Action Française"]],
+      ["Chiang Kai-shek","people/chiang-kai-shek.html",["Chiang Kai-shek"]],
+      ["Constantin Argetoianu","people/constantin-argetoianu.html",["Constantin Argetoianu"]],
+      ["Corneliu Zelea Codreanu","people/corneliu-zelea-codreanu.html",["Corneliu Zelea Codreanu"]],
+      ["Damyan Velchev","people/damyan-velchev.html",["Damyan Velchev"]],
+      ["Dariush Forouhar","people/dariush-forouhar.html",["Dariush Forouhar"]],
+      ["Diana Mosley","people/diana-mosley.html",["Diana Mosley","Diana Freeman-Mitford"]],
+      ["Dimitrije Ljotić","people/dimitrije-ljotic.html",["Dimitrije Ljotić"]],
+      ["Dimo Kazasov","people/dimo-kazasov.html",["Dimo Kazasov"]],
+      ["Dino Grandi","people/dino-grandi.html",["Dino Grandi"]],
+      ["Edvard Beneš","people/edvard-benes.html",["Edvard Beneš"]],
+      ["Edward J. Cronin","people/edward-j-cronin.html",["Edward J. Cronin","Fine Gael","Army Comrades Association"]],
+      ["Eivind Blehr","people/eivind-blehr.html",["Eivind Blehr"]],
+      ["Emil Fey","people/emil-fey.html",["Emil Fey"]],
+      ["Emilio Settimelli","people/emilio-settimelli.html",["Emilio Settimelli"]],
+      ["Engelbert Dollfuß","people/engelbert-dollfu.html",["Engelbert Dollfuß"]],
+      ["Enrico Corradini","people/enrico-corradini.html",["Enrico Corradini"]],
+      ["Eoin O'Duffy","people/eoin-oduffy.html",["Eoin O'Duffy","Owen Duffy","Sinn Féin","Cumann na nGaedheal","National Corporate Party","Army Comrades Association"]],
+      ["Erhard Kliese","people/erhard-kliese.html",["Erhard Kliese"]],
+      ["Ernesto Giménez Caballero","people/ernesto-gimenez-caballero.html",["Ernesto Giménez Caballero"]],
+      ["Ernst Röhm","people/ernst-rohm.html",["Ernst Röhm"]],
+      ["Ernst Rüdiger Starhemberg","people/ernst-rudiger-starhemberg.html",["Ernst Rüdiger Starhemberg"]],
+      ["Fahmi Said","people/fahmi-said.html",["Fahmi Said"]],
+      ["Filippo Tommaso Marinetti","people/filippo-tommaso-marinetti.html",["Filippo Tommaso Marinetti"]],
+      ["Francisco Rolão Preto","people/francisco-rolao-preto.html",["Francisco Rolão Preto"]],
+      ["François de La Rocque","people/francois-de-la-rocque.html",["François de La Rocque"]],
+      ["François Debeauvais","people/francois-debeauvais.html",["François Debeauvais"]],
+      ["Frederik Prytz","people/frederik-prytz.html",["Frederik Prytz"]],
+      ["G. D. H. Cole","people/g-d-h-cole.html",["G. D. H. Cole"]],
+      ["G. K. Chesterton","people/g-k-chesterton.html",["G. K. Chesterton","Gilbert Keith Chesterton"]],
+      ["Gabriele D'Annunzio","people/gabriele-dannunzio.html",["Gabriele D'Annunzio"]],
+      ["Gamal Abdel Nasser","people/gamal-abdel-nasser.html",["Gamal Abdel Nasser"]],
+      ["Gearóid Ó Cuinneagáin","people/gearoid-o-cuinneagain.html",["Gearóid Ó Cuinneagáin","John Gerald Cunningham","Córas na Poblachta","Conradh na Gaeilge","Ailtirí na hAiséirghe"]],
+      ["Georges Naccache","people/georges-naccache.html",["Georges Naccache"]],
+      ["Georges Saadeh","people/georges-saadeh.html",["Georges Saadeh"]],
+      ["Georges Valois","people/georges-valois.html",["Georges Valois","Alfred-Georges Gressent"]],
+      ["Georgios Kosmidis","people/georgios-kosmidis.html",["Georgios Kosmidis"]],
+      ["Georgios Papadopoulos","people/georgios-papadopoulos.html",["Georgios Papadopoulos"]],
+      ["Getúlio Vargas","people/getulio-vargas.html",["Getúlio Vargas","Getúlio Dornelles Vargas"]],
+      ["Gheorghe Cantacuzino-Grănicerul","people/gheorghe-cantacuzino-granicerul.html",["Gheorghe Cantacuzino-Grănicerul"]],
+      ["Gheorghe Clime","people/gheorghe-clime.html",["Gheorghe Clime"]],
+      ["Giovanni Gentile","people/giovanni-gentile.html",["Giovanni Gentile"]],
+      ["Giuseppe Bottai","people/giuseppe-bottai.html",["Giuseppe Bottai"]],
+      ["Giuseppe Ungaretti","people/giuseppe-ungaretti.html",["Giuseppe Ungaretti"]],
+      ["Gregor Strasser","people/gregor-strasser.html",["Gregor Strasser"]],
+      ["Grigory Semyonov","people/grigory-semyonov.html",["Grigory Semyonov","Grigory Mikhaylovich Semyonov"]],
+      ["Guido Zernatto","people/guido-zernatto.html",["Guido Zernatto"]],
+      ["Guillaume Faye","people/guillaume-faye.html",["Guillaume Faye"]],
+      ["Gulbrand Lunde","people/gulbrand-lunde.html",["Gulbrand Lunde"]],
+      ["Gustavo Barroso","people/gustavo-barroso.html",["Gustavo Barroso","Gustavo Adolfo Luiz Dodt da Cunha Barroso"]],
+      ["Gustavs Celmiņš","people/gustavs-celmins.html",["Gustavs Celmiņš"]],
+      ["Gyula Gömbös","people/gyula-gombos.html",["Gyula Gömbös","Independent Smallholders, Agrarian Workers and Civic Party","Unity Party","Hungarian National Independence Party"]],
+      ["Hafez al-Assad","people/hafez-al-assad.html",["Hafez al-Assad","Arab Socialist Ba'ath Party (Syria Region)"]],
+      ["Hans Skarphagen","people/hans-skarphagen.html",["Hans Skarphagen"]],
+      ["Hans Solgaard Jacobsen","people/hans-solgaard-jacobsen.html",["Hans Solgaard Jacobsen"]],
+      ["Henri Vaugeois","people/henri-vaugeois.html",["Henri Vaugeois"]],
+      ["Henry George","people/henry-george.html",["Henry George"]],
+      ["Henryk Rossman","people/henryk-rossman.html",["Henryk Rossman","Camp of Great Poland","National Party","National Radical Camp"]],
+      ["Hilaire Belloc","people/hilaire-belloc.html",["Hilaire Belloc","Joseph Hilaire Pierre René Belloc"]],
+      ["Horia Sima","people/horia-sima.html",["Horia Sima"]],
+      ["Hristo Lukov","people/hristo-lukov.html",["Hristo Lukov"]],
+      ["Ikki Kita","people/ikki-kita.html",["Ikki Kita","Kokkashugi"]],
+      ["Inejirō Asanuma","people/inejiro-asanuma.html",["Inejirō Asanuma"]],
+      ["Ioannis Metaxas","people/ioannis-metaxas.html",["Ioannis Metaxas","Freethinkers' Party"]],
+      ["Ion Gavrilă Ogoranu","people/ion-gavrila-ogoranu.html",["Ion Gavrilă Ogoranu"]],
+      ["Ion I. Moța","people/ion-i-mota.html",["Ion I. Moța"]],
+      ["Italo Balbo","people/italo-balbo.html",["Italo Balbo"]],
+      ["Ivan Ilyin","people/ivan-ilyin.html",["Ivan Ilyin"]],
+      ["Izzat Ibrahim al-Douri","people/izzat-ibrahim-al-douri.html",["Izzat Ibrahim al-Douri","Arab Socialist Ba'ath Party (Iraq Region)"]],
+      ["Jacques Bainville","people/jacques-bainville.html",["Jacques Bainville"]],
+      ["Jacques Doriot","people/jacques-doriot.html",["Jacques Doriot"]],
+      ["James Strachey Barnes","people/james-strachey-barnes.html",["James Strachey Barnes"]],
+      ["Jan Jodzewicz","people/jan-jodzewicz.html",["Jan Jodzewicz"]],
+      ["Jan Karlík","people/jan-karlik.html",["Jan Karlík"]],
+      ["Jan Mosdorf","people/jan-mosdorf.html",["Jan Mosdorf","Camp of Great Poland","National Party","National Radical Camp"]],
+      ["Jan Rys-Rozsévač","people/jan-rys-rozsevac.html",["Jan Rys-Rozsévač"]],
+      ["Jan Stachniuk","people/jan-stachniuk.html",["Jan Stachniuk","Zadruga Movement"]],
+      ["Jean Denis","people/jean-denis.html",["Jean Denis"]],
+      ["Jean-Marie Le Pen","people/jean-marie-le-pen.html",["Jean-Marie Le Pen"]],
+      ["Jerzy Czerwiński","people/jerzy-czerwinski.html",["Jerzy Czerwiński"]],
+      ["Jiří Stříbrný","people/jiri-stribrny.html",["Jiří Stříbrný"]],
+      ["Joakim Lehmkuhl","people/joakim-lehmkuhl.html",["Joakim Lehmkuhl"]],
+      ["João Goulart","people/joao-goulart.html",["João Goulart","João Belchior Marques Goulart"]],
+      ["João Pinto da Costa Leite","people/joao-pinto-da-costa-leite.html",["João Pinto da Costa Leite"]],
+      ["Johan Andreas Lippestad","people/johan-andreas-lippestad.html",["Johan Andreas Lippestad"]],
+      ["Johan Bernhard Hjort","people/johan-bernhard-hjort.html",["Johan Bernhard Hjort"]],
+      ["John Beckett","people/john-beckett.html",["John Beckett","John Warburton Beckett"]],
+      ["Jonas Lie","people/jonas-lie.html",["Jonas Lie"]],
+      ["Jonathan Bowden","people/jonathan-bowden.html",["Jonathan Bowden","Jonathan David Anthony Bowden","Conservative Party","Freedom Party","British National Party","New Right Committee"]],
+      ["Jorge Luna Yépes","people/jorge-luna-yepes.html",["Jorge Luna Yépes"]],
+      ["Joris van Severen","people/joris-van-severen.html",["Joris van Severen"]],
+      ["José Antonio Primo de Rivera","people/jose-antonio-primo-de-rivera.html",["José Antonio Primo de Rivera"]],
+      ["José Hipólito Raposo","people/jose-hipolito-raposo.html",["José Hipólito Raposo"]],
+      ["Józef Grałła","people/jozef-graa.html",["Józef Grałła","National Socialist Workers' Party"]],
+      ["Józef Kowal-Lipiński","people/jozef-kowal-lipinski.html",["Józef Kowal-Lipiński","Polish Socialist Party","National Christian Union of Labour","Radical Movement for Renewal"]],
+      ["Jozef Tiso","people/jozef-tiso.html",["Jozef Tiso","Catholic People's Party","Hlinka's Slovak People's Party"]],
+      ["Juan Antonio Ansaldo","people/juan-antonio-ansaldo.html",["Juan Antonio Ansaldo"]],
+      ["Juan Aparicio López","people/juan-aparicio-lopez.html",["Juan Aparicio López"]],
+      ["Juan Emiliano Carulla","people/juan-emiliano-carulla.html",["Juan Emiliano Carulla"]],
+      ["Julio Meinvielle","people/julio-meinvielle.html",["Julio Meinvielle"]],
+      ["Julio Ruiz de Alda","people/julio-ruiz-de-alda.html",["Julio Ruiz de Alda"]],
+      ["Julius Evola","people/julius-evola.html",["Julius Evola"]],
+      ["Kálmán Darányi","people/kalman-daranyi.html",["Kálmán Darányi","Unity Party"]],
+      ["Kamil Shabib","people/kamil-shabib.html",["Kamil Shabib"]],
+      ["Karol Sidor","people/karol-sidor.html",["Karol Sidor"]],
+      ["Kazimierz Dagnan","people/kazimierz-dagnan.html",["Kazimierz Dagnan","National Workers' Union","Polish National Organization","National Workers' Party","Party of National Socialists","Polish People's Party"]],
+      ["Kenneth Kaunda","people/kenneth-kaunda.html",["Kenneth Kaunda"]],
+      ["Kimon Georgiev","people/kimon-georgiev.html",["Kimon Georgiev"]],
+      ["Kjeld Stub Irgens","people/kjeld-stub-irgens.html",["Kjeld Stub Irgens"]],
+      ["Konstantin Rodzaevsky","people/konstantin-rodzaevsky.html",["Konstantin Rodzaevsky","Konstantin Vladimirovich Rodzaevsky","Russian Fascist Organization","All-Russian Fascist Organization","All-Russian Fascist Party"]],
+      ["Kurt Schuschnigg","people/kurt-schuschnigg.html",["Kurt Schuschnigg"]],
+      ["Ladislav Kobsinek","people/ladislav-kobsinek.html",["Ladislav Kobsinek"]],
+      ["Léon Daudet","people/leon-daudet.html",["Léon Daudet"]],
+      ["Léon de Montesquiou","people/leon-de-montesquiou.html",["Léon de Montesquiou","Léon Odon Marie Anatole de Montesquiou-Fezensac"]],
+      ["Léon Degrelle","people/leon-degrelle.html",["Léon Degrelle"]],
+      ["Leonel Brizola","people/leonel-brizola.html",["Leonel Brizola","Leonel de Moura Brizola"]],
+      ["Leopoldo Lugones","people/leopoldo-lugones.html",["Leopoldo Lugones"]],
+      ["Lev Okhotin","people/lev-okhotin.html",["Lev Okhotin","Lev Pavlovich Okhotin"]],
+      ["Luigi Federzoni","people/luigi-federzoni.html",["Luigi Federzoni"]],
+      ["Maffeo Pantaleoni","people/maffeo-pantaleoni.html",["Maffeo Pantaleoni"]],
+      ["Mahmud Salman","people/mahmud-salman.html",["Mahmud Salman"]],
+      ["Mainza Chona","people/mainza-chona.html",["Mainza Chona"]],
+      ["Manuel Torres Bueno","people/manuel-torres-bueno.html",["Manuel Torres Bueno"]],
+      ["Marcel Bucard","people/marcel-bucard.html",["Marcel Bucard"]],
+      ["Marcel Déat","people/marcel-deat.html",["Marcel Déat"]],
+      ["Marcello Caetano","people/marcello-caetano.html",["Marcello Caetano"]],
+      ["Mario Carli","people/mario-carli.html",["Mario Carli"]],
+      ["Mário de Figueiredo","people/mario-de-figueiredo.html",["Mário de Figueiredo"]],
+      ["Mario Gutiérrez","people/mario-gutierrez.html",["Mario Gutiérrez","Mario R. Gutiérrez Gutiérrez","Bolivian Socialist Falange"]],
+      ["Marko Nani","people/marko-nani.html",["Marko Nani"]],
+      ["Massimo Bontempelli","people/massimo-bontempelli.html",["Massimo Bontempelli"]],
+      ["Matías Montero","people/matias-montero.html",["Matías Montero"]],
+      ["Maurice Pujo","people/maurice-pujo.html",["Maurice Pujo"]],
+      ["Michael Collins","people/michael-collins.html",["Michael Collins","Mícheál Ó Coileáin","Irish Republican Brotherhood","Sinn Féin"]],
+      ["Michel Aflaq","people/michel-aflaq.html",["Michel Aflaq","Arab Socialist Ba'ath Party"]],
+      ["Michele Bianchi","people/michele-bianchi.html",["Michele Bianchi"]],
+      ["Mid'hat Frashëri","people/midhat-frasheri.html",["Mid'hat Frashëri","Balli Kombëtar"]],
+      ["Miguel Reale","people/miguel-reale.html",["Miguel Reale"]],
+      ["Mihail Stelescu","people/mihail-stelescu.html",["Mihail Stelescu"]],
+      ["Mikhail Matkovsky","people/mikhail-matkovsky.html",["Mikhail Matkovsky"]],
+      ["Milan Stojadinović","people/milan-stojadinovic.html",["Milan Stojadinović"]],
+      ["Mile Budak","people/mile-budak.html",["Mile Budak"]],
+      ["Mircea Eliade","people/mircea-eliade.html",["Mircea Eliade"]],
+      ["Mladen Lorković","people/mladen-lorkovic.html",["Mladen Lorković"]],
+      ["Mohsen Pezeshkpour","people/mohsen-pezeshkpour.html",["Mohsen Pezeshkpour"]],
+      ["Morvan Lebesque","people/morvan-lebesque.html",["Morvan Lebesque"]],
+      ["Muammar Gaddafi","people/muammar-gaddafi.html",["Muammar Gaddafi"]],
+      ["Neil Francis Hawkins","people/neil-francis-hawkins.html",["Neil Francis Hawkins"]],
+      ["Nicolae Paulescu","people/nicolae-paulescu.html",["Nicolae Paulescu"]],
+      ["Nikolai Nikiforov","people/nikolai-nikiforov.html",["Nikolai Nikiforov"]],
+      ["Nisshō Inoue","people/nissho-inoue.html",["Nisshō Inoue","League of Blood"]],
+      ["Nwafor Orizu","people/nwafor-orizu.html",["Nwafor Orizu"]],
+      ["Olier Mordrel","people/olier-mordrel.html",["Olier Mordrel"]],
+      ["Onésimo Redondo Ortega","people/onesimo-redondo-ortega.html",["Onésimo Redondo Ortega"]],
+      ["Óscar Únzaga","people/oscar-unzaga.html",["Óscar Únzaga","Óscar Únzaga de la Vega","Bolivian Socialist Falange"]],
+      ["Osita Agwuna","people/osita-agwuna.html",["Osita Agwuna"]],
+      ["Oswald Mosley","people/oswald-mosley.html",["Oswald Mosley","Sir Oswald Ernald Mosley, 6th Baronet"]],
+      ["Oswald Spengler","people/oswald-spengler.html",["Oswald Spengler"]],
+      ["Otomar Kubala","people/otomar-kubala.html",["Otomar Kubala"]],
+      ["Otto Strasser","people/otto-strasser.html",["Otto Strasser"]],
+      ["Otto Wagener","people/otto-wagener.html",["Otto Wagener"]],
+      ["Per Engdahl","people/per-engdahl.html",["Per Engdahl"]],
+      ["Per Imerslund","people/per-imerslund.html",["Per Imerslund"]],
+      ["Philippe Pétain","people/philippe-petain.html",["Philippe Pétain"]],
+      ["Pierre Biétry","people/pierre-bietry.html",["Pierre Biétry"]],
+      ["Pierre Gemayel","people/pierre-gemayel.html",["Pierre Gemayel"]],
+      ["Pierre Poujade","people/pierre-poujade.html",["Pierre Poujade"]],
+      ["Pierre Sidos","people/pierre-sidos.html",["Pierre Sidos"]],
+      ["Pietro Marsich","people/pietro-marsich.html",["Pietro Marsich"]],
+      ["Pilar Primo de Rivera","people/pilar-primo-de-rivera.html",["Pilar Primo de Rivera"]],
+      ["Plaek Phibunsongkhram","people/plaek-phibunsongkhram.html",["Plaek Phibunsongkhram"]],
+      ["Plínio Salgado","people/plinio-salgado.html",["Plínio Salgado"]],
+      ["Radola Gajda","people/radola-gajda.html",["Radola Gajda","Rudolf Geidl","National Fascist Community","Party of National Unity"]],
+      ["Radu Gyr","people/radu-gyr.html",["Radu Gyr"]],
+      ["Rafael Sánchez Mazas","people/rafael-sanchez-mazas.html",["Rafael Sánchez Mazas"]],
+      ["Ragnar Skancke","people/ragnar-skancke.html",["Ragnar Skancke"]],
+      ["Raimundo Padilha","people/raimundo-padilha.html",["Raimundo Padilha","Raimundo Delmiriano Padilha"]],
+      ["Ramiro Ledesma Ramos","people/ramiro-ledesma-ramos.html",["Ramiro Ledesma Ramos"]],
+      ["Ramón Grau","people/ramon-grau.html",["Ramón Grau","Partido Auténtico"]],
+      ["Rodolphe Crevelle","people/rodolphe-crevelle.html",["Rodolphe Crevelle"]],
+      ["Rolf Jørgen Fuglesang","people/rolf-jrgen-fuglesang.html",["Rolf Jørgen Fuglesang"]],
+      ["Roman Dmowski","people/roman-dmowski.html",["Roman Dmowski","National Democratic Party","Camp of Great Poland","National Party"]],
+      ["Sadao Araki","people/sadao-araki.html",["Sadao Araki"]],
+      ["Saddam Hussein","people/saddam-hussein.html",["Saddam Hussein","Arab Socialist Ba'ath Party (Iraq Region)"]],
+      ["Salah al-Din al-Bitar","people/salah-al-din-al-bitar.html",["Salah al-Din al-Bitar","Arab Socialist Ba'ath Party"]],
+      ["Salah al-Din al-Sabbagh","people/salah-al-din-al-sabbagh.html",["Salah al-Din al-Sabbagh"]],
+      ["Salah Jadid","people/salah-jadid.html",["Salah Jadid","Arab Socialist Ba'ath Party (Syria Region)"]],
+      ["Salvador Abascal","people/salvador-abascal.html",["Salvador Abascal"]],
+      ["Samuel George Hobson","people/samuel-george-hobson.html",["Samuel George Hobson"]],
+      ["Seigo Nakano","people/seigo-nakano.html",["Seigo Nakano","Tohokai"]],
+      ["Sergei Nikolaevich de Leuchtenberg","people/sergei-nikolaevich-de-leuchtenberg.html",["Sergei Nikolaevich de Leuchtenberg"]],
+      ["Sérgio Nunes de Magalhães Júnior","people/sergio-nunes-de-magalhaes-junior.html",["Sérgio Nunes de Magalhães Júnior"]],
+      ["Sergio Panunzio","people/sergio-panunzio.html",["Sergio Panunzio"]],
+      ["Shumei Okawa","people/shumei-okawa.html",["Shumei Okawa","Sakurakai"]],
+      ["Slavko Kvaternik","people/slavko-kvaternik.html",["Slavko Kvaternik"]],
+      ["Stein Barth-Heyerdahl","people/stein-barth-heyerdahl.html",["Stein Barth-Heyerdahl"]],
+      ["Sven Olov Lindholm","people/sven-olov-lindholm.html",["Sven Olov Lindholm"]],
+      ["Sverre Riisnæs","people/sverre-riisns.html",["Sverre Riisnæs"]],
+      ["Tadeusz Bielecki","people/tadeusz-bielecki.html",["Tadeusz Bielecki","Camp of Great Poland","National Party"]],
+      ["Tadeusz Gluziński","people/tadeusz-gluzinski.html",["Tadeusz Gluziński","Popular National Union","National Party","National Radical Camp"]],
+      ["Thibaut de Buretel de Chassey","people/thibaut-de-buretel-de-chassey.html",["Thibaut de Buretel de Chassey"]],
+      ["Thomas F. O'Higgins","people/thomas-f-ohiggins.html",["Thomas F. O'Higgins"]],
+      ["Thomas Rousseau","people/thomas-rousseau.html",["Thomas Rousseau"]],
+      ["Thorstein Fretheim","people/thorstein-fretheim.html",["Thorstein Fretheim"]],
+      ["Tommy Moran","people/tommy-moran.html",["Tommy Moran"]],
+      ["Tormod Hustad","people/tormod-hustad.html",["Tormod Hustad"]],
+      ["Ugo Spirito","people/ugo-spirito.html",["Ugo Spirito"]],
+      ["Václav Klofáč","people/vaclav-klofac.html",["Václav Klofáč"]],
+      ["Vadim Baskayev","people/vadim-baskayev.html",["Vadim Baskayev"]],
+      ["Valerian Trifa","people/valerian-trifa.html",["Valerian Trifa"]],
+      ["Valeriu Gafencu","people/valeriu-gafencu.html",["Valeriu Gafencu"]],
+      ["Vasil Andoni","people/vasil-andoni.html",["Vasil Andoni","Balli Kombëtar"]],
+      ["Vasile Marin","people/vasile-marin.html",["Vasile Marin"]],
+      ["Victor Matthys","people/victor-matthys.html",["Victor Matthys"]],
+      ["Victor Mogens","people/victor-mogens.html",["Victor Mogens"]],
+      ["Vidkun Quisling","people/vidkun-quisling.html",["Vidkun Quisling"]],
+      ["Viktor Baidalakov","people/viktor-baidalakov.html",["Viktor Baidalakov"]],
+      ["Viktor Lutze","people/viktor-lutze.html",["Viktor Lutze"]],
+      ["Vojtech Tuka","people/vojtech-tuka.html",["Vojtech Tuka"]],
+      ["Volodymyr Zalozetsky-Sas","people/volodymyr-zalozetsky-sas.html",["Volodymyr Zalozetsky-Sas"]],
+      ["Vyacheslav Gobozov","people/vyacheslav-gobozov.html",["Vyacheslav Gobozov"]],
+      ["Wacław Kozielski","people/wacaw-kozielski.html",["Wacław Kozielski","National Party","National Socialist Workers' Party"]],
+      ["Wang Jingwei","people/wang-jingwei.html",["Wang Jingwei"]],
+      ["Wojciech Wasiutyński","people/wojciech-wasiutynski.html",["Wojciech Wasiutyński"]],
+      ["Wolfgang Strauß","people/wolfgang-strau.html",["Wolfgang Strauß"]],
+      ["Yukio Mishima","people/yukio-mishima.html",["Yukio Mishima"]],
+      ["Zdeněk Zástěra","people/zdenek-zastera.html",["Zdeněk Zástěra"]]
+    ],
+  };
+
+  window.TP_PAGES = Object.entries(groups).flatMap(([cat, pages]) =>
+    pages.map(([title, url, keywords]) => ({ title, url, cat, keywords }))
+  );
+})();
