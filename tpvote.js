@@ -10,9 +10,11 @@
   @media (min-width:641px){#tpv{position:fixed;z-index:90;top:80px;right:8px;margin:0;padding:.4rem;box-shadow:0 4px 16px rgba(0,0,0,.18);width:clamp(180px,calc((100vw - 1260px)/2 - 24px),270px);height:min(520px,calc(100vh - 95px))}#tpv.min{height:auto}}
   #tpv.min>:not(.hide){display:none}
   #tpv .hide{float:right;margin:0;font-size:1rem;line-height:1}
-  @container (max-width:220px){#tpv .pair{grid-template-columns:1fr}#tpv .pick{height:135px}#tpv img,#tpv .ph{width:56px;height:56px}#tpv ol{padding-left:1.6rem}}
+  @container (max-width:220px){#tpv .pair{grid-template-columns:1fr}#tpv .pick{min-height:115px;font-size:.78rem}#tpv img,#tpv .ph{width:56px;height:56px}#tpv ol{padding-left:1.6rem}}
+  #tpv .col{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:0}
+  #tpv .info{font-size:.72rem;border:1px solid var(--border);border-radius:999px;padding:.05rem .6rem;text-decoration:none}
   #tpv .pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.6rem 0}
-  #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;height:200px;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
+  #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;width:100%;flex:1;min-height:170px;line-height:1.25;hyphens:auto;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
   #tpv .pick:hover{transform:scale(1.04);border-color:var(--accent)}
   #tpv img,#tpv .ph{width:80px;height:80px;object-fit:contain;flex-shrink:0}
   #tpv .ph{display:flex;align-items:center;justify-content:center;font-size:1.6rem;border:1px dashed var(--border);border-radius:8px}
@@ -90,10 +92,13 @@
       const pair = el("div", "", "pair");
       [0, 1].forEach(side => {
         const p = items[queue[side]];
-        const b = el("button", "", "pick notranslate", pair);
+        const col = el("div", "", "col", pair);
+        const b = el("button", "", "pick notranslate", col);
         b.type = "button";
         logo(p, el("span", "🏳️", "ph", b));
-        el("span", p.title, "", b);
+        el("span", p.title, "", b).style.fontSize = p.title.length > 40 ? ".85em" : "";
+        const info = el("a", "ⓘ Read about it", "info", col);
+        info.href = p.url; info.target = "_blank"; info.rel = "noopener";
         b.onclick = () => { state.picks += side; save(); draw(); };
       });
       const bar = el("progress"); bar.max = total; bar.value = done;
