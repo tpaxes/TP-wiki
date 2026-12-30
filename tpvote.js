@@ -7,7 +7,9 @@
   #tpv{box-sizing:border-box;width:270px;height:410px;margin:1rem auto;overflow:auto;padding:.7rem;background:var(--bg-card);color:var(--text);border:1px solid var(--border);text-align:center;font-size:.85rem;font-family:var(--font-family)}
   #tpv::before{content:"Party Duel";display:block;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.4rem}
   #tpv{container-type:inline-size;max-width:calc(100% - 16px)}
-  @media (min-width:1500px){#tpv{position:fixed;top:80px;right:8px;margin:0;padding:.4rem;width:min(270px,calc((100vw - 1260px)/2 - 24px));height:min(520px,calc(100vh - 95px))}}
+  @media (min-width:641px){#tpv{position:fixed;z-index:90;top:80px;right:8px;margin:0;padding:.4rem;box-shadow:0 4px 16px rgba(0,0,0,.18);width:clamp(180px,calc((100vw - 1260px)/2 - 24px),270px);height:min(520px,calc(100vh - 95px))}#tpv.min{height:auto}}
+  #tpv.min>:not(.hide){display:none}
+  #tpv .hide{float:right;margin:0;font-size:1rem;line-height:1}
   @container (max-width:220px){#tpv .pair{grid-template-columns:1fr}#tpv .pick{height:135px}#tpv img,#tpv .ph{width:56px;height:56px}#tpv ol{padding-left:1.6rem}}
   #tpv .pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.6rem 0}
   #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;height:200px;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
@@ -111,5 +113,18 @@
     });
   }
 
+  // Small button that folds the box away when it covers something
+  const redraw = draw;
+  let folded = false;
+  try { folded = localStorage.getItem("tp-vote-min") === "1"; } catch (e) {}
+  function fold() {
+    box.classList.toggle("min", folded);
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "small hide"; b.textContent = folded ? "+" : "–";
+    b.setAttribute("aria-label", folded ? "Show game" : "Hide game");
+    b.onclick = () => { folded = !folded; try { localStorage.setItem("tp-vote-min", folded ? "1" : "0"); } catch (e) {} draw(); };
+    box.prepend(b);
+  }
+  draw = function () { redraw(); fold(); };
   draw();
 })();
