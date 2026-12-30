@@ -7,14 +7,17 @@
   #tpv{box-sizing:border-box;width:270px;height:410px;margin:1rem auto;overflow:auto;padding:.7rem;background:var(--bg-card);color:var(--text);border:1px solid var(--border);text-align:center;font-size:.85rem;font-family:var(--font-family)}
   #tpv::before{content:"Party Duel";display:block;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.4rem}
   #tpv{container-type:inline-size;max-width:calc(100% - 16px)}
-  @media (min-width:641px){#tpv{position:fixed;z-index:90;top:80px;right:8px;margin:0;padding:.4rem;box-shadow:0 4px 16px rgba(0,0,0,.18);width:clamp(180px,calc((100vw - 1260px)/2 - 24px),270px);height:min(520px,calc(100vh - 95px))}#tpv.min{height:auto}}
+  #tpside{display:flex;flex-direction:column;align-items:center;gap:10px}
+  #tpside #tpv{height:auto;flex:none;margin:0}
+  @media (max-width:640px){#tpside{margin:1rem auto}}
+  @media (min-width:641px){#tpside{position:fixed;z-index:90;top:80px;right:8px;width:clamp(180px,calc((100vw - 1260px)/2 - 24px),270px);max-height:calc(100vh - 95px);overflow-y:auto}#tpv{padding:.4rem;box-shadow:0 4px 16px rgba(0,0,0,.18)}#tpside #tpv{width:100%}}
   #tpv.min>:not(.hide){display:none}
   #tpv .hide{float:right;margin:0;font-size:1rem;line-height:1}
   @container (max-width:220px){#tpv .pair{grid-template-columns:1fr}#tpv .pick{min-height:115px;font-size:.78rem}#tpv img,#tpv .ph{width:56px;height:56px}#tpv ol{padding-left:1.6rem}}
   #tpv .col{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:0}
-  #tpv .info{font-size:.72rem;border:1px solid var(--border);border-radius:999px;padding:.05rem .6rem;text-decoration:none}
+  #tpv .info{font-size:.72rem;border:1px solid var(--border);border-radius:999px;padding:.05rem .6rem;text-decoration:none;white-space:nowrap}
   #tpv .pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.6rem 0}
-  #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;width:100%;flex:1;min-height:170px;line-height:1.25;hyphens:auto;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
+  #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;width:100%;flex:1;min-height:150px;line-height:1.25;hyphens:auto;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
   #tpv .pick:hover{transform:scale(1.04);border-color:var(--accent)}
   #tpv img,#tpv .ph{width:80px;height:80px;object-fit:contain;flex-shrink:0}
   #tpv .ph{display:flex;align-items:center;justify-content:center;font-size:1.6rem;border:1px dashed var(--border);border-radius:8px}
@@ -25,7 +28,14 @@
 
   const box = document.createElement("aside");
   box.id = "tpv";
-  document.body.insertBefore(box, document.querySelector(".site-footer"));
+  // Shared side rail: later games can be appended to #tpside and stack below
+  let side = document.getElementById("tpside");
+  if (!side) {
+    side = document.createElement("div");
+    side.id = "tpside";
+    document.body.insertBefore(side, document.querySelector(".site-footer"));
+  }
+  side.appendChild(box);
 
   // Saved as: seed.count.picks (one character per vote)
   function load() {
@@ -97,7 +107,7 @@
         b.type = "button";
         logo(p, el("span", "🏳️", "ph", b));
         el("span", p.title, "", b).style.fontSize = p.title.length > 40 ? ".85em" : "";
-        const info = el("a", "ⓘ Read about it", "info", col);
+        const info = el("a", "ⓘ Read", "info", col);
         info.href = p.url; info.target = "_blank"; info.rel = "noopener";
         b.onclick = () => { state.picks += side; save(); draw(); };
       });
