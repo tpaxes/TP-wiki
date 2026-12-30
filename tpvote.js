@@ -4,10 +4,9 @@
   if (items.length < 2) return;
 
   const css = `
-  #tpv,#tpvOpen{position:fixed;right:12px;z-index:90;font-family:var(--font-family)}
-  #tpvOpen{bottom:12px;border:0;border-radius:999px;padding:.6rem 1rem;background:var(--accent);color:var(--bg-card);cursor:pointer;font:inherit}
-  #tpv{bottom:64px;width:260px;height:390px;max-height:calc(100vh - 130px);overflow:auto;padding:.7rem;background:var(--bg-card);color:var(--text);border:1px solid var(--border);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.2);text-align:center;font-size:.85rem}
-  #tpv[hidden]{display:none}
+  #tpv{box-sizing:border-box;width:270px;height:410px;margin:1rem auto;overflow:auto;padding:.7rem;background:var(--bg-card);color:var(--text);border:1px solid var(--border);text-align:center;font-size:.85rem;font-family:var(--font-family)}
+  #tpv::before{content:"Party Duel";display:block;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.4rem}
+  @media (min-width:1850px){#tpv{position:fixed;top:90px;right:calc((100vw - 1260px)/2 - 285px);margin:0}}
   #tpv .pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.6rem 0}
   #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;height:200px;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
   #tpv .pick:hover{transform:scale(1.04);border-color:var(--accent)}
@@ -18,10 +17,9 @@
   #tpv progress{width:100%}`;
   document.head.appendChild(document.createElement("style")).textContent = css;
 
-  const open = document.body.appendChild(document.createElement("button"));
-  open.id = "tpvOpen"; open.type = "button"; open.textContent = "⚔️ Party Duel";
-  const box = document.body.appendChild(document.createElement("div"));
+  const box = document.createElement("aside");
   box.id = "tpv";
+  document.body.insertBefore(box, document.querySelector(".site-footer"));
 
   // Saved as: seed.count.picks (one character per vote)
   function load() {
@@ -109,18 +107,7 @@
       if (!confirm("Erase your votes and start again?")) return;
       state.seed = 1 + Math.floor(Math.random() * 2147483646); state.picks = ""; save(); draw();
     });
-    button("Close", () => toggle(false));
   }
 
-  function toggle(show) {
-    box.hidden = !show;
-    if (show) draw();
-    try { localStorage.setItem("tp-vote-open", show ? "1" : "0"); } catch (e) {}
-  }
-  open.onclick = () => toggle(box.hidden);
-
-  // Opens by itself only when the margin is wide enough to hold it
-  let saved = null;
-  try { saved = localStorage.getItem("tp-vote-open"); } catch (e) {}
-  toggle(saved !== "0" && window.innerWidth >= 1820);
+  draw();
 })();
