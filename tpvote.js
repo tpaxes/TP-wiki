@@ -6,6 +6,9 @@
   const css = `
   #tpv{box-sizing:border-box;width:270px;height:410px;margin:1rem auto;overflow:auto;padding:.7rem;background:var(--bg-card);color:var(--text);border:1px solid var(--border);text-align:center;font-size:.85rem;font-family:var(--font-family)}
   #tpv::before{content:"Party Duel";display:block;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.4rem}
+  @media (min-width:900px) and (max-width:1849px){#tpv{flex:0 0 250px;width:250px;align-self:flex-start;position:sticky;top:70px;margin:1rem .6rem}}
+  @media (min-width:641px) and (max-width:899px){.page-wrapper{flex-wrap:wrap}#tpv{flex:0 0 100%}}
+  @media (max-width:640px){#tpv{align-self:center}}
   @media (min-width:1850px){#tpv{position:fixed;top:90px;right:calc((100vw - 1260px)/2 - 285px);margin:0}}
   #tpv .pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.6rem 0}
   #tpv .pick{display:flex;flex-direction:column;align-items:center;gap:.4rem;min-width:0;height:200px;padding:.5rem;border:2px solid var(--border);border-radius:10px;background:var(--bg-sidebar);color:var(--text);cursor:pointer;font:inherit;overflow:hidden;overflow-wrap:anywhere;transition:transform .15s}
@@ -19,7 +22,7 @@
 
   const box = document.createElement("aside");
   box.id = "tpv";
-  document.body.insertBefore(box, document.querySelector(".site-footer"));
+  document.querySelector(".page-wrapper").appendChild(box);
 
   // Saved as: seed.count.picks (one character per vote)
   function load() {
